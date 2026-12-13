@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T18:40:00+09:00",
+ "as_of": "2026-12-13T20:00:00+09:00",
  "events": [
   {
    "id": "timeetf",
@@ -24,7 +24,7 @@
     "match": 19.8,
     "odds": 23.9
    },
-   "checked": 0,
+   "checked": 1,
    "won": 0
   },
   {
@@ -50,7 +50,7 @@
     "match": 17.6,
     "odds": 25.7
    },
-   "checked": 0,
+   "checked": 1,
    "won": 0
   },
   {
@@ -75,6 +75,32 @@
     "effort": 9.9,
     "match": 11.0,
     "odds": 25.0
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "busan-bisco",
+   "title": "부산시설공단 SNS 만족도·2027 희망 콘텐츠 설문조사",
+   "org": "부산시설공단",
+   "cat": "free",
+   "field": "부산·문화",
+   "deadline": "2026-12-15T23:59",
+   "announce": "2026-12-16",
+   "announce_note": "",
+   "prize": "커피 2잔+티라미수 세트(1.5만원 상당) 100명",
+   "prize_total": 1500000,
+   "winners": 100,
+   "condition": "네이버폼 17문항(객관식·주관식) + 이름·연락처·동의. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/6LDZK9KhPMO",
+   "effort": 6,
+   "match": 0.8,
+   "ev": 80.0,
+   "ev_parts": {
+    "amount": 31.8,
+    "effort": 9.8,
+    "match": 17.6,
+    "odds": 20.8
    },
    "checked": 1,
    "won": 0
@@ -158,6 +184,58 @@
    "won": 0
   },
   {
+   "id": "busan-bpa",
+   "title": "2026년도 부산항 10대 성과 대국민 투표",
+   "org": "부산항만공사",
+   "cat": "free",
+   "field": "부산·물류",
+   "deadline": "2026-12-16T23:59",
+   "announce": "2026-12-21",
+   "announce_note": "",
+   "prize": "커피 기프티콘 100명",
+   "prize_total": 450000,
+   "winners": 100,
+   "condition": "구글폼에서 15개 성과 후보 중 3개 선택 + 휴대전화 번호. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "effort": 3,
+   "match": 0.8,
+   "ev": 77.4,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.9,
+    "match": 17.6,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "rice-quiz",
+   "title": "2026 쌀력고사 듣기평가 이벤트",
+   "org": "한국쌀산업연합회",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-14T23:59",
+   "announce": "2026-12-17",
+   "announce_note": "",
+   "prize": "네이버페이 5,000원권 1,000명",
+   "prize_total": 5000000,
+   "winners": 1000,
+   "condition": "구글폼 4문항 정답 ②/④/④/한국쌀산업연합회 → '응모할게요' 선택 → 번호 입력. ✔ 12/13 제출 완료(100점)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+   "effort": 4,
+   "match": 0.2,
+   "ev": 76.8,
+   "ev_parts": {
+    "amount": 34.5,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 28.0
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "rapa",
    "title": "2026 지역 중소기업 숏폼 영상 공모전 「우리 지역 알짜 챔피언」",
    "org": "중소벤처기업부 · 중소기업기술정보진흥원 · 한국전파진흥협회",
@@ -184,6 +262,32 @@
    "won": 0
   },
   {
+   "id": "mois-sse",
+   "title": "쉽게 배우는 사회연대경제 공익캠페인 (3개 콘텐츠)",
+   "org": "행정안전부 × 다음",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-20T23:59",
+   "announce": "2026-12-24",
+   "announce_note": "",
+   "prize": "치킨·피자·커피 기프티콘 총 360명 (3개 콘텐츠 각각 추첨)",
+   "prize_total": 3600000,
+   "winners": 360,
+   "condition": "①사회연대경제 능력고사 5문항 ②타입 테스트 8문항 ③4조각 퍼즐 — 각 콘텐츠마다 이름·연락처 제출. 세 콘텐츠 모두 ✔ 12/13 참여 완료(①100점). 발표 12/24 오전 11시",
+   "url": "https://campaign.daum-kg.net/2026sse/",
+   "effort": 15,
+   "match": 0.3,
+   "ev": 76.3,
+   "ev_parts": {
+    "amount": 33.7,
+    "effort": 9.5,
+    "match": 6.6,
+    "odds": 26.5
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "seoul",
    "title": "2026 서울시 10대 뉴스 시민 투표",
    "org": "서울특별시 (다음 공익캠페인)",
@@ -206,7 +310,7 @@
     "match": 6.6,
     "odds": 26.4
    },
-   "checked": 0,
+   "checked": 1,
    "won": 0
   },
   {
@@ -259,6 +363,32 @@
     "odds": 27.0
    },
    "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "tp-survey",
+   "title": "사학연금 홍보성과측정 종합 설문조사",
+   "org": "사학연금공단",
+   "cat": "free",
+   "field": "금융·연금",
+   "deadline": "2026-12-16T23:59",
+   "announce": "2026-12-22",
+   "announce_note": "",
+   "prize": "투썸플레이스 아이스 아메리카노 R 300명",
+   "prize_total": 1350000,
+   "winners": 300,
+   "condition": "구글폼 6쪽 설문(인지도·채널·만족도·주관식) + 이름·연락처·동의. ✔ 12/13 제출 완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "effort": 10,
+   "match": 0.3,
+   "ev": 73.5,
+   "ev_parts": {
+    "amount": 31.5,
+    "effort": 9.7,
+    "match": 6.6,
+    "odds": 25.7
+   },
+   "checked": 1,
    "won": 0
   },
   {
@@ -418,6 +548,32 @@
    "won": 0
   },
   {
+   "id": "incheon-pa",
+   "title": "인천항만공사 홈페이지 이용자 만족도 조사",
+   "org": "인천항만공사",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-13T23:59",
+   "announce": "2026-12-17",
+   "announce_note": "12/17(목) 일괄 발송",
+   "prize": "스타벅스 카페 아메리카노 Tall 200명",
+   "prize_total": 900000,
+   "winners": 200,
+   "condition": "로그인 없이 공식 설문(srv.sthp.kr/survey/20260453)에서 Q1~Q11 + 주관식 2문항 응답 후 이름·연락처 제출. 12/13 23:59 마감. ✔ 12/13 제출 완료",
+   "url": "https://srv.sthp.kr/survey/20260453/",
+   "effort": 8,
+   "match": 0.2,
+   "ev": 68.6,
+   "ev_parts": {
+    "amount": 30.6,
+    "effort": 9.7,
+    "match": 4.4,
+    "odds": 23.9
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "smartcity",
    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 (아이디어 부문)",
    "org": "국토교통부 · 스마트도시협회",
@@ -491,6 +647,84 @@
     "effort": 4.0,
     "match": 22.0,
     "odds": 7.2
+   },
+   "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "food-history",
+   "title": "식품이력 퀴즈 이벤트 (이력제품 찾아보자)",
+   "org": "식품안전정보원",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-14T23:30",
+   "announce": "2026-12-18",
+   "announce_note": "",
+   "prize": "아이스 아메리카노 쿠폰 100명",
+   "prize_total": 450000,
+   "winners": 100,
+   "condition": "네이버폼 1문항 정답 ① 948012220271031 + 이름·연락처·동의. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/HrPu3fyxJx1",
+   "effort": 3,
+   "match": 0.2,
+   "ev": 64.2,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "kinac-newsletter",
+   "title": "2026년 KINAC 뉴스레터 서비스 경험·만족도 설문조사",
+   "org": "한국원자력통제기술원",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-18T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 — 마감 후 개별 연락",
+   "prize": "BHC치킨 3만원권 10명 · 교보문고 2만원권 10명 · 네이버페이 1만원권 50명",
+   "prize_total": 1000000,
+   "winners": 70,
+   "condition": "네이버폼 16문항 + 개인정보 동의·이름·연락처. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/8K10AYdT4q",
+   "effort": 8,
+   "match": 0.2,
+   "ev": 64.2,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.7,
+    "match": 4.4,
+    "odds": 19.2
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "chungbuk-tour",
+   "title": "C-투어버스 노선은? 퀴즈 이벤트",
+   "org": "충청북도 (충북나드리)",
+   "cat": "free",
+   "field": "여행·지역",
+   "deadline": "2026-12-20T23:30",
+   "announce": "2026-12-23",
+   "announce_note": "",
+   "prize": "네이버페이 상품권 1만원권 60명",
+   "prize_total": 600000,
+   "winners": 60,
+   "condition": "보류 — 인스타그램 @chungbuktravel 팔로우 + 팔로우 화면 캡처 첨부가 참여 조건이고 응모 폼도 네이버 로그인을 요구해 로그인 없이 참여 불가. 진행하려면 계정 팔로우·캡처 첨부가 필요",
+   "url": "https://tour.chungbuk.go.kr/www/selectBbsNttView.do?bbsNo=6&key=93&nttNo=23945",
+   "effort": 6,
+   "match": 0.2,
+   "ev": 62.4,
+   "ev_parts": {
+    "amount": 29.7,
+    "effort": 9.8,
+    "match": 4.4,
+    "odds": 18.5
    },
    "checked": 0,
    "won": 0
