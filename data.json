@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T20:00:00+09:00",
+ "as_of": "2026-12-13T20:05:00+09:00",
  "events": [
   {
    "id": "timeetf",
@@ -309,6 +309,32 @@
     "effort": 9.9,
     "match": 6.6,
     "odds": 26.4
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "gyeyang-tour",
+   "title": "함께 만드는 계양 관광, 계양구 관광 활성화 설문 이벤트",
+   "org": "인천광역시 계양구",
+   "cat": "free",
+   "field": "지자체·관광",
+   "deadline": "2026-12-16T23:30",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 (경품은 개별 연락으로 발송)",
+   "prize": "퀴즈 6문항 만점자 네이버페이 포인트 1만원 100명 · 설문 참여자 투썸플레이스 아메리카노 200명",
+   "prize_total": 1900000,
+   "winners": 300,
+   "condition": "네이버폼 설문(관광 인지도·방문 경험·정책 선호 12문항) + 지역 명소 퀴즈 6문항. 퀴즈 만점자와 설문 참여자 모두 추첨 대상이며 로그인·본인인증 없이 이름과 휴대전화만 입력. 응모 마감 12/16(수) 23:30.",
+   "url": "https://form.naver.com/response/1zoq55zrvGV",
+   "effort": 6,
+   "match": 0.3,
+   "ev": 74.4,
+   "ev_parts": {
+    "amount": 32.3,
+    "effort": 9.8,
+    "match": 6.6,
+    "odds": 25.7
    },
    "checked": 1,
    "won": 0
@@ -805,6 +831,32 @@
     "odds": 10.8
    },
    "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "catholic-poll",
+   "title": "[가톨릭 POLL] 연말, 누구에게 따뜻한 마음을 전하고 싶으신가요?",
+   "org": "가톨릭신문 (서울대교구 가톨릭굿뉴스 공동기획)",
+   "cat": "free",
+   "field": "종교·생활",
+   "deadline": "2026-12-16T23:59",
+   "announce": "2026-12-27",
+   "announce_note": "12/27자 신문 지면 게재 · 개별 안내",
+   "prize": "커피 쿠폰 추첨 (경품 규모·당첨 인원 공고에 미기재)",
+   "prize_total": 450000,
+   "winners": null,
+   "condition": "네이버폼 설문 8문항(연말 나눔 의향·대상·방법·신앙 영향) 응답 후 연락처 입력 + 개인정보 수집·이용 동의(필수). 로그인 없이 참여, 마감 12/16 24:00. 당첨 인원 미공지라 EV 확률 항은 0으로 계산(4,500원 상당 100명 가정한 규모 45만원만 반영).",
+   "url": "https://form.naver.com/response/AZD56H6v5ni",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 45.6,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 0.0
+   },
+   "checked": 1,
    "won": 0
   },
   {
