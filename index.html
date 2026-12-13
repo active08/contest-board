@@ -526,7 +526,10 @@ details.about b{color:var(--ink)}
         item[field] = next?1:0;
         if(field==="won" && next) item.checked = 1;
         if(field==="won" && !next && !store.get(id,"checked")) item.checked = 0;
-        if(field==="checked") store.set(id, "checked", next);
+        if(field==="checked"){
+          store.set(id, "checked", next);
+          if(!next && item.won){ item.won = 0; store.set(id, "won", false); }
+        }
         if(field==="won") store.set(id, "won", next);
         applyCardState(card, item);
       }
