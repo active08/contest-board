@@ -23,6 +23,10 @@ git commit -m "data: $(TZ=Asia/Seoul date +%Y-%m-%d) 08:15 갱신"
 git push origin main
 ```
 
+`sync_data.py`는 세 가지 입력을 모두 받습니다: `api/load` 본문 그대로, CLI 래퍼 전체,
+큰 응답을 파일로 빼 둔 경우(`data.saved_to` 경로를 스스로 찾아 읽습니다).
+결과가 파일로 저장되었다는 안내가 나오면 그 경로를 그대로 넘겨도 됩니다.
+
 - `data.json`은 `as_of`(기준 시각), `events`(이벤트 배열)만 담습니다.
   이벤트 필드는 `id, title, org, cat, field, deadline, announce, announce_note, prize,
   prize_total, winners, condition, url, effort, match, ev, ev_parts, checked, won` 입니다.

@@ -10,6 +10,7 @@
     python3 sync_data.py /tmp/load.json
 """
 import json
+import os
 import sys
 
 KEEP = ["id", "title", "org", "cat", "field", "deadline", "announce", "announce_note",
@@ -22,15 +23,15 @@ def unwrap(obj):
     if isinstance(obj, dict):
         if "events" in obj:
             return obj
-        for key in ("data", "body", "result", "answer"):
+        for key in ("body", "data", "result", "answer"):
             if key in obj:
                 found = unwrap(obj[key])
                 if found:
                     return found
-        body = obj.get("body")
-        if isinstance(body, str):
+        saved = saved_path(obj)
+        if saved:
             try:
-                return unwrap(json.loads(body))
+                return unwrap(open(saved, encoding="utf-8").read())
             except Exception:
                 return None
     elif isinstance(obj, str):
@@ -38,6 +39,20 @@ def unwrap(obj):
             return unwrap(json.loads(obj))
         except Exception:
             return None
+    return None
+
+
+def saved_path(obj):
+    """CLI가 큰 응답을 파일로 빼 두었으면 그 경로를 찾아냅니다 (data.saved_to)."""
+    if not isinstance(obj, dict):
+        return None
+    for source in (obj, obj.get("data")):
+        if isinstance(source, dict):
+            p = source.get("saved_to") or source.get("saved_to_path")
+            if isinstance(p, str) and p:
+                for cand in (p, os.path.join("/workspace", p), os.path.join(os.getcwd(), p)):
+                    if os.path.exists(cand):
+                        return cand
     return None
 
 
