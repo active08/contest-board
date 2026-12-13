@@ -25,6 +25,7 @@
     "odds": 22.5
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -51,6 +52,7 @@
     "odds": 26.3
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -77,6 +79,7 @@
     "odds": 23.9
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -103,6 +106,7 @@
     "odds": 25.7
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -129,6 +133,7 @@
     "odds": 25.0
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -155,6 +160,7 @@
     "odds": 20.8
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -181,6 +187,7 @@
     "odds": 28.0
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -207,6 +214,7 @@
     "odds": 28.0
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -233,6 +241,7 @@
     "odds": 26.9
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -259,6 +268,7 @@
     "odds": 28.0
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -285,6 +295,7 @@
     "odds": 20.8
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -311,6 +322,7 @@
     "odds": 28.0
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -337,6 +349,7 @@
     "odds": 14.5
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -363,6 +376,7 @@
     "odds": 26.5
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -389,6 +403,7 @@
     "odds": 26.4
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -415,6 +430,7 @@
     "odds": 25.7
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -441,6 +457,7 @@
     "odds": 15.2
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -467,6 +484,7 @@
     "odds": 27.0
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -493,6 +511,7 @@
     "odds": 25.7
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -519,6 +538,7 @@
     "odds": 23.8
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -545,6 +565,7 @@
     "odds": 24.4
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -571,6 +592,7 @@
     "odds": 17.6
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -597,6 +619,7 @@
     "odds": 25.9
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -623,6 +646,7 @@
     "odds": 23.9
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -649,6 +673,7 @@
     "odds": 13.5
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -675,6 +700,7 @@
     "odds": 10.8
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -701,6 +727,7 @@
     "odds": 23.8
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -727,6 +754,7 @@
     "odds": 20.8
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -753,6 +781,7 @@
     "odds": 23.9
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -779,6 +808,7 @@
     "odds": 20.7
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -805,6 +835,7 @@
     "odds": 21.1
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -831,6 +862,7 @@
     "odds": 8.8
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -857,6 +889,7 @@
     "odds": 10.8
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -883,6 +916,7 @@
     "odds": 20.7
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -909,6 +943,7 @@
     "odds": 7.2
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -935,6 +970,7 @@
     "odds": 20.8
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -961,6 +997,7 @@
     "odds": 19.2
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -987,6 +1024,7 @@
     "odds": 18.5
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1013,6 +1051,7 @@
     "odds": 17.6
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -1039,6 +1078,7 @@
     "odds": 0.0
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1065,6 +1105,7 @@
     "odds": 16.7
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1091,6 +1132,7 @@
     "odds": 15.3
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -1117,6 +1159,7 @@
     "odds": 11.5
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -1143,6 +1186,7 @@
     "odds": 10.8
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1169,6 +1213,7 @@
     "odds": 10.3
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1195,6 +1240,7 @@
     "odds": 0.0
    },
    "checked": 1,
+   "checked_at": "2026-12-13",
    "won": 0
   },
   {
@@ -1221,6 +1267,7 @@
     "odds": 0.0
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1247,6 +1294,7 @@
     "odds": 6.2
    },
    "checked": 0,
+   "checked_at": null,
    "won": 0
   }
  ]
