@@ -169,6 +169,7 @@ main{display:grid;gap:10px}
 .tag.cat-auth{background:var(--blue-soft);color:var(--blue)}
 .tag.money{background:var(--paper-2);color:var(--ink)}
 .tag.ev{background:var(--card);border:1px solid var(--line);color:var(--ink-2);font-family:"Barlow Condensed",Pretendard;font-size:11.5px}
+.tag.applied{background:var(--green);color:#fff;font-weight:800;letter-spacing:.01em;padding:3px 8px}
 
 .prize{margin:9px 0 0;font-size:13px;font-weight:650;color:var(--ink);display:flex;gap:6px;align-items:flex-start}
 .prize i{font-style:normal;flex:0 0 auto}
@@ -324,6 +325,10 @@ details.about b{color:var(--ink)}
     }
     return e.announce_note || "발표 미정";
   }
+  function fmtChecked(e){
+    const m = String(e.checked_at||"").match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return "✓ " + (m ? m[2]+"-"+m[3]+" " : "") + "응모 완료";
+  }
   function hostOf(url){
     try{ return new URL(url).host.replace(/^www\./,""); }
     catch(e){ const m = String(url||"").match(/^https?:\/\/([^\/]+)/); return m ? m[1].replace(/^www\./,"") : "원문"; }
@@ -347,6 +352,13 @@ details.about b{color:var(--ink)}
         else localStorage.setItem(KEY+field+":"+id, "0");
       }catch(e){}
     },
+    /* 응모 완료 날짜처럼 '1/0'이 아닌 값을 쓰는 키 */
+    setText(id, field, val){
+      try{
+        if(val) localStorage.setItem(KEY+field+":"+id, String(val));
+        else localStorage.removeItem(KEY+field+":"+id);
+      }catch(e){}
+    },
     clear(){
       try{
         const del = [];
@@ -366,7 +378,10 @@ details.about b{color:var(--ink)}
       let won = lw === null ? (e.won ? 1 : 0) : (lw === "1" ? 1 : 0);
       let checked = lc === null ? (e.checked ? 1 : 0) : (lc === "1" ? 1 : 0);
       if(won) checked = 1;
-      return {...e, checked, won};
+      let checked_at = store.getRaw(e.id, "checked_at") || e.checked_at || null;
+      if(checked && !checked_at) checked_at = todayKST();
+      if(!checked) checked_at = null;
+      return {...e, checked, won, checked_at};
     });
   }
 
@@ -463,6 +478,7 @@ details.about b{color:var(--ink)}
         <button class="won-btn" data-toggle="won" aria-pressed="${e.won?"true":"false"}">당첨</button>
       </div>
       <div class="tags">
+        <span class="tag applied" data-applied${e.checked?"":" hidden"}>${esc(fmtChecked(e))}</span>
         <span class="tag ${dcls}">${dl}</span>
         <span class="tag cat-${esc(e.cat)}">${CAT[e.cat]?CAT[e.cat].short:""}</span>
         <span class="tag">${esc(e.field||"")}</span>
@@ -532,10 +548,21 @@ details.about b{color:var(--ink)}
       const item = events.find(x=>x.id===id);
       if(item){
         item[field] = next?1:0;
-        if(field==="won" && next) item.checked = 1;
-        if(field==="won" && !next){ item.checked = 0; store.set(id, "checked", false); }
+        if(field==="won" && next){
+          item.checked = 1;
+          if(!item.checked_at){
+            item.checked_at = todayKST();
+            store.setText(id, "checked_at", item.checked_at);
+          }
+        }
+        if(field==="won" && !next){
+          item.checked = 0; store.set(id, "checked", false);
+          item.checked_at = null; store.setText(id, "checked_at", null);
+        }
         if(field==="checked"){
           store.set(id, "checked", next);
+          item.checked_at = next ? todayKST() : null;
+          store.setText(id, "checked_at", item.checked_at);
           if(!next && item.won){ item.won = 0; store.set(id, "won", false); }
         }
         if(field==="won") store.set(id, "won", next);
@@ -551,8 +578,10 @@ details.about b{color:var(--ink)}
     card.classList.toggle("done", !!item.checked);
     const tk = card.querySelector('[data-toggle="checked"]');
     const wn = card.querySelector('[data-toggle="won"]');
+    const ap = card.querySelector("[data-applied]");
     if(tk) tk.setAttribute("aria-pressed", item.checked?"true":"false");
     if(wn) wn.setAttribute("aria-pressed", item.won?"true":"false");
+    if(ap){ ap.hidden = !item.checked; ap.textContent = fmtChecked(item); }
   }
 
   $("#searchBtn").addEventListener("click", ()=>{

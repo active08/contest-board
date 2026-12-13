@@ -29,7 +29,8 @@ git push origin main
 
 - `data.json`은 `as_of`(기준 시각), `events`(이벤트 배열)만 담습니다.
   이벤트 필드는 `id, title, org, cat, field, deadline, announce, announce_note, prize,
-  prize_total, winners, condition, url, effort, match, ev, ev_parts, checked, won` 입니다.
+  prize_total, winners, condition, url, effort, match, ev, ev_parts, checked, checked_at, won` 입니다.
+- `checked_at`은 응모를 마쳤다고 체크한 날짜(`YYYY-MM-DD`, KST)입니다. 카드에 `12-13 응모 완료`로 표시됩니다.
 - `checked`/`won`은 현황판의 기록용 값이라 그대로 옮겨 둡니다. 다만 이 웹 페이지에서
   누른 체크는 브라우저(localStorage)에만 저장되고 서버 기록과는 별개입니다.
 - 이 저장소는 공개입니다. 이름·연락처·이메일 같은 개인정보나 내부 경로를 넣지 마세요.

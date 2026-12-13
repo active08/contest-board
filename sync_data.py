@@ -4,6 +4,7 @@
 
 공개 저장소에 올라가는 파일이므로 표시용 필드만 남기고,
 내부 경로·개인정보가 섞일 수 있는 값(added_at, updated_at, source, expired)은 버립니다.
+checked_at은 '응모 완료 날짜'(YYYY-MM-DD)로 카드에 표시되므로 남깁니다.
 
 사용 예:
     mini-app call <미니앱id> GET api/load > /tmp/load.json
@@ -15,7 +16,7 @@ import sys
 
 KEEP = ["id", "title", "org", "cat", "field", "deadline", "announce", "announce_note",
         "prize", "prize_total", "winners", "condition", "url", "effort", "match",
-        "ev", "ev_parts", "checked", "won"]
+        "ev", "ev_parts", "checked", "checked_at", "won"]
 
 
 def unwrap(obj):
