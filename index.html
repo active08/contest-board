@@ -244,7 +244,7 @@ details.about b{color:var(--ink)}
 
   <div class="note" id="note">
     <i>💾</i>
-    <span><b>체크·당첨 표시는 이 브라우저에만 저장</b>돼요. 앱 안의 현황판과는 자동으로 맞춰지지 않습니다. <button id="resetLocal" type="button">기록 지우기</button><span id="flash" hidden></span></span>
+    <span><b>앱 현황판 기록을 그대로 불러와 보여 줍니다.</b> 여기서 누른 체크·당첨은 이 브라우저에만 저장되고 앱과 실시간으로 맞춰지지는 않습니다. <button id="resetLocal" type="button">기록 지우기</button><span id="flash" hidden></span></span>
   </div>
 
   <main id="cards"></main>
@@ -276,6 +276,7 @@ details.about b{color:var(--ink)}
   ];
   const KEY = "contestBoard.v1.";
   let events = [];
+  let rawEvents = [];
   let asOf = "";
   const state = {tab:"rec", cat:"all", sort:"ev", q:""};
 
@@ -334,13 +335,16 @@ details.about b{color:var(--ink)}
 
   /* ---------- local store (per item, browser only) ---------- */
   const store = {
+    getRaw(id, field){
+      try{ return localStorage.getItem(KEY+field+":"+id); }catch(e){ return null; }
+    },
     get(id, field){
-      try{ return localStorage.getItem(KEY+field+":"+id) === "1"; }catch(e){ return false; }
+      return this.getRaw(id, field) === "1";
     },
     set(id, field, val){
       try{
         if(val) localStorage.setItem(KEY+field+":"+id, "1");
-        else localStorage.removeItem(KEY+field+":"+id);
+        else localStorage.setItem(KEY+field+":"+id, "0");
       }catch(e){}
     },
     clear(){
@@ -354,10 +358,14 @@ details.about b{color:var(--ink)}
       }catch(e){}
     }
   };
+  /* 이 브라우저에서 누른 값이 있으면 그 값, 없으면 data.json(앱 현황판)의 값을 그대로 쓴다 */
   function applyLocal(){
     events = events.map(e=>{
-      const won = store.get(e.id,"won") ? 1 : 0;
-      const checked = (won || store.get(e.id,"checked")) ? 1 : 0;
+      const lw = store.getRaw(e.id, "won");
+      const lc = store.getRaw(e.id, "checked");
+      let won = lw === null ? (e.won ? 1 : 0) : (lw === "1" ? 1 : 0);
+      let checked = lc === null ? (e.checked ? 1 : 0) : (lc === "1" ? 1 : 0);
+      if(won) checked = 1;
       return {...e, checked, won};
     });
   }
@@ -525,7 +533,7 @@ details.about b{color:var(--ink)}
       if(item){
         item[field] = next?1:0;
         if(field==="won" && next) item.checked = 1;
-        if(field==="won" && !next && !store.get(id,"checked")) item.checked = 0;
+        if(field==="won" && !next){ item.checked = 0; store.set(id, "checked", false); }
         if(field==="checked"){
           store.set(id, "checked", next);
           if(!next && item.won){ item.won = 0; store.set(id, "won", false); }
@@ -564,7 +572,8 @@ details.about b{color:var(--ink)}
       return;
     }
     store.clear();
-    events = events.map(e=>({...e, checked:0, won:0}));
+    events = rawEvents.map(e=>({...e}));
+    applyLocal();
     btn.dataset.armed=""; btn.textContent="기록 지우기";
     renderAll();
   });
@@ -577,7 +586,8 @@ details.about b{color:var(--ink)}
       const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
       if(!r.ok) throw new Error("HTTP "+r.status);
       const j = await r.json();
-      events = Array.isArray(j.events) ? j.events.slice() : [];
+      rawEvents = Array.isArray(j.events) ? j.events.map(e=>({...e})) : [];
+      events = rawEvents.slice();
       asOf = j.as_of || "";
       applyLocal();
       renderAll();
