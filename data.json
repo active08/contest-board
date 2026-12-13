@@ -1,6 +1,58 @@
 {
- "as_of": "2026-12-13T20:05:00+09:00",
+ "as_of": "2026-12-13T20:40:00+09:00",
  "events": [
+  {
+   "id": "visitbusan-warm",
+   "title": "올 겨울, 나에게 필요한 부산처방은? (비짓부산)",
+   "org": "부산관광공사 (Visit Busan)",
+   "cat": "free",
+   "field": "부산·관광",
+   "deadline": "2027-01-04T23:59",
+   "announce": "2027-01-07",
+   "announce_note": "",
+   "prize": "부산 온기 꾸러미(부기 파우치·때타월·핸드메이드 비누·괄사) 150명",
+   "prize_total": 4500000,
+   "winners": 150,
+   "condition": "특화페이지에서 처방(온천·미식·야경) 1개와 소개 장소 1곳+이유 작성 후 이름·연락처·배송지 입력. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/1I1QjQVzdER",
+   "effort": 5,
+   "match": 1.0,
+   "ev": 88.5,
+   "ev_parts": {
+    "amount": 34.2,
+    "effort": 9.8,
+    "match": 22.0,
+    "odds": 22.5
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "reb-tech-quiz",
+   "title": "부동산테크 리뉴얼 기념 시세 퀴즈",
+   "org": "한국부동산원",
+   "cat": "free",
+   "field": "부동산·금융",
+   "deadline": "2026-12-13T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 — 당첨자 개별 통보",
+   "prize": "GS25 모바일상품권 1만원 350명",
+   "prize_total": 3500000,
+   "winners": 350,
+   "condition": "부동산테크 팝업에서 시세 퀴즈 정답(3,700)과 휴대전화 번호만 입력. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+   "effort": 2,
+   "match": 0.7,
+   "ev": 85.3,
+   "ev_parts": {
+    "amount": 33.7,
+    "effort": 9.9,
+    "match": 15.4,
+    "odds": 26.3
+   },
+   "checked": 1,
+   "won": 0
+  },
   {
    "id": "timeetf",
    "title": "TIME ETF 연금 투자 고민, 연금 AGENT에게 털어놓기",
@@ -153,6 +205,32 @@
     "effort": 9.8,
     "match": 6.6,
     "odds": 28.0
+   },
+   "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "ebs-survey",
+   "title": "EBS 2026 고객만족도 설문조사 이벤트",
+   "org": "한국교육방송공사(EBS)",
+   "cat": "auth",
+   "field": "공공·방송",
+   "deadline": "2026-12-28T23:59",
+   "announce": null,
+   "announce_note": "12월 말 발표",
+   "prize": "네이버페이 포인트 5,000원 400명",
+   "prize_total": 2000000,
+   "winners": 400,
+   "condition": "보류 — '설문조사참여하기' 클릭 시 '로그인 후 이용가능 합니다'로 EBS 로그인 요구. 무인증 불가.",
+   "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
+   "effort": 6,
+   "match": 0.4,
+   "ev": 77.9,
+   "ev_parts": {
+    "amount": 32.4,
+    "effort": 9.8,
+    "match": 8.8,
+    "odds": 26.9
    },
    "checked": 0,
    "won": 0
@@ -418,6 +496,32 @@
    "won": 0
   },
   {
+   "id": "mois-safety-vote",
+   "title": "2027 집중안전점검 대상시설 국민 투표",
+   "org": "행정안전부 (국민생각함)",
+   "cat": "auth",
+   "field": "정책·안전",
+   "deadline": "2026-12-23T23:59",
+   "announce": null,
+   "announce_note": "2027년 1월 중 개별 문자 발송",
+   "prize": "모바일 편의점 쿠폰(1만원 이내) 200여 명",
+   "prize_total": 2000000,
+   "winners": 200,
+   "condition": "보류 — 국민생각함 설문이 '로그인 후 참여' 팝업으로 막혀 회원가입·본인인증 없이는 응모 불가. 설문 후 '이벤트 참여'에서 연락처 입력 필요.",
+   "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000113",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 72.7,
+   "ev_parts": {
+    "amount": 32.4,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 23.8
+   },
+   "checked": 0,
+   "won": 0
+  },
+  {
    "id": "dreammaru",
    "title": "꿈마루 홈페이지 개편 기념 이벤트 3종",
    "org": "경기도일자리재단 (경기여성창업플랫폼 꿈마루)",
@@ -441,6 +545,32 @@
     "odds": 24.4
    },
    "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "reb-tech-tip",
+   "title": "부동산테크 리뉴얼 기념 '옥의 티 찾기'",
+   "org": "한국부동산원",
+   "cat": "free",
+   "field": "부동산·금융",
+   "deadline": "2026-12-13T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 — 당첨자 개별 통보",
+   "prize": "배달의민족 상품권 3만원 50명",
+   "prize_total": 1500000,
+   "winners": 50,
+   "condition": "불편사항 제보(제목·개선의견)와 휴대전화 3분할 입력 후 '이벤트 참여'. 로그인 불필요. ✔ 12/13 제출 완료 (시세 퀴즈와 별도 응모)",
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do",
+   "effort": 4,
+   "match": 0.6,
+   "ev": 72.4,
+   "ev_parts": {
+    "amount": 31.8,
+    "effort": 9.8,
+    "match": 13.2,
+    "odds": 17.6
+   },
+   "checked": 1,
    "won": 0
   },
   {
@@ -548,6 +678,32 @@
    "won": 0
   },
   {
+   "id": "seodaemun-madang",
+   "title": "2026 하반기 <서대문마당> 구독자 만족도 조사",
+   "org": "서울 서대문구",
+   "cat": "free",
+   "field": "지자체·소식지",
+   "deadline": "2026-12-16T23:30",
+   "announce": "2026-12-18",
+   "announce_note": "",
+   "prize": "모바일 상품권 5,000원 200명",
+   "prize_total": 1000000,
+   "winners": 200,
+   "condition": "네이버폼 10문항 + 개인정보 동의(2종). Q1은 '정확히 2개' 선택해야 제출됨. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/6f6gFOGSHuS",
+   "effort": 6,
+   "match": 0.2,
+   "ev": 68.9,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.8,
+    "match": 4.4,
+    "odds": 23.8
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "nhcard",
    "title": "NH농협카드 유튜브 영상 시청 소감 댓글 이벤트",
    "org": "NH농협카드",
@@ -600,6 +756,58 @@
    "won": 0
   },
   {
+   "id": "nia-winone",
+   "title": "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문",
+   "org": "한국지능정보사회진흥원(NIA)",
+   "cat": "free",
+   "field": "데이터·공공",
+   "deadline": "2026-12-27T23:59",
+   "announce": "2026-12-30",
+   "announce_note": "",
+   "prize": "모바일 상품권 5,000원 상당 100명",
+   "prize_total": 500000,
+   "winners": 100,
+   "condition": "구글폼 6페이지(만족도·서술형 3문항) + 이름·연락처·성별·연령·직업. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+   "effort": 8,
+   "match": 0.4,
+   "ev": 68.5,
+   "ev_parts": {
+    "amount": 29.3,
+    "effort": 9.7,
+    "match": 8.8,
+    "odds": 20.7
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "jiyuk-n",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "org": "한국문화원연합회 (지역N문화)",
+   "cat": "free",
+   "field": "문화·지역",
+   "deadline": "2026-12-16T23:59",
+   "announce": "2026-12-18",
+   "announce_note": "",
+   "prize": "카카오톡 선물하기 3만원 10명 · 이디야 아메리카노 100명",
+   "prize_total": 750000,
+   "winners": 110,
+   "condition": "구글폼 5페이지(만족도·서술형) + 이름·연락처. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+   "effort": 7,
+   "match": 0.3,
+   "ev": 67.7,
+   "ev_parts": {
+    "amount": 30.2,
+    "effort": 9.8,
+    "match": 6.6,
+    "odds": 21.1
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "smartcity",
    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 (아이디어 부문)",
    "org": "국토교통부 · 스마트도시협회",
@@ -647,6 +855,32 @@
     "effort": 9.8,
     "match": 17.6,
     "odds": 10.8
+   },
+   "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "kwdi-2026",
+   "title": "KWDI 인스타그램 팔로우 & 응원 댓글 이벤트",
+   "org": "한국여성정책연구원(KWDI)",
+   "cat": "auth",
+   "field": "정책·생활",
+   "deadline": "2026-12-13T23:59",
+   "announce": "2026-12-18",
+   "announce_note": "",
+   "prize": "투썸플레이스 아메리카노 R 100명",
+   "prize_total": 500000,
+   "winners": 100,
+   "condition": "보류 — @kwdipage 팔로우 + 댓글 캡처 2장 첨부가 참여 조건이라 SNS 조건 없는 무인증 응모 불가.",
+   "url": "https://www.instagram.com/p/DgtyhYDiIiu/",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 66.4,
+   "ev_parts": {
+    "amount": 29.3,
+    "effort": 9.8,
+    "match": 6.6,
+    "odds": 20.7
    },
    "checked": 0,
    "won": 0
@@ -756,6 +990,32 @@
    "won": 0
   },
   {
+   "id": "anyang-news",
+   "title": "2026 시민이 뽑은 안양시 10대 뉴스",
+   "org": "경기도 안양시",
+   "cat": "free",
+   "field": "지자체·생활",
+   "deadline": "2026-12-14T00:00",
+   "announce": null,
+   "announce_note": "폼·공고에 발표일 미기재",
+   "prize": "메가커피 기프티콘 50명",
+   "prize_total": 225000,
+   "winners": 50,
+   "condition": "네이버폼에서 18개 후보 중 10개 선택 + 성별·연령·거주지·연락처. 로그인 불필요. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/E81AltezcIg",
+   "effort": 3,
+   "match": 0.2,
+   "ev": 59.4,
+   "ev_parts": {
+    "amount": 27.5,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 17.6
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "ksdc",
    "title": "2026 KSDC DB 활용 사례 공모전",
    "org": "한국사회과학데이터센터",
@@ -808,6 +1068,58 @@
    "won": 0
   },
   {
+   "id": "eochon-2nd",
+   "title": "국가어항 2차 인식도 설문조사",
+   "org": "한국어촌어항공단",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-20T18:00",
+   "announce": "2026-12-27",
+   "announce_note": "",
+   "prize": "모바일 커피쿠폰 30명",
+   "prize_total": 135000,
+   "winners": 30,
+   "condition": "네이버폼 2페이지(17문항) + 연락처·동의. 로그인 불필요. 공고상 35명 안내와 폼 표기 30명이 달라 30명으로 반영. ✔ 12/13 제출 완료",
+   "url": "https://form.naver.com/response/4NCnNLpiDSS",
+   "effort": 7,
+   "match": 0.3,
+   "ev": 58.1,
+   "ev_parts": {
+    "amount": 26.4,
+    "effort": 9.8,
+    "match": 6.6,
+    "odds": 15.3
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
+   "id": "jpdc-samdaso",
+   "title": "<삼다소담> 웹진 73호 구독 이벤트",
+   "org": "제주특별자치도개발공사",
+   "cat": "free",
+   "field": "지자체·웹진",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-24",
+   "announce_note": "",
+   "prize": "네이버페이 5만원 1명·3만원 2명·3천원 10명 (총 13명)",
+   "prize_total": 140000,
+   "winners": 13,
+   "condition": "웹진(webzine.jpdc.co.kr) 이메일 구독 후 구글폼 제출. 로그인 불필요. ✔ 12/13 구독·제출 완료",
+   "url": "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 54.4,
+   "ev_parts": {
+    "amount": 26.5,
+    "effort": 9.8,
+    "match": 6.6,
+    "odds": 11.5
+   },
+   "checked": 1,
+   "won": 0
+  },
+  {
    "id": "kma",
    "title": "내일도 지구 맑음 퀴즈 (35회차)",
    "org": "기상청",
@@ -829,6 +1141,32 @@
     "effort": 9.9,
     "match": 4.4,
     "odds": 10.8
+   },
+   "checked": 0,
+   "won": 0
+  },
+  {
+   "id": "gjcity-vote",
+   "title": "2026 적극행정·경영혁신 우수사례 국민투표",
+   "org": "광주도시관리공사 (국민생각함)",
+   "cat": "auth",
+   "field": "정책·공공",
+   "deadline": "2026-12-17T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재",
+   "prize": "모바일 커피쿠폰 5,000원 10명",
+   "prize_total": 50000,
+   "winners": 10,
+   "condition": "보류 — 국민생각함 투표는 로그인(회원가입·본인인증) 필수로 확인되어 무인증 불가.",
+   "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000455",
+   "effort": 2,
+   "match": 0.2,
+   "ev": 48.8,
+   "ev_parts": {
+    "amount": 24.2,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 10.3
    },
    "checked": 0,
    "won": 0
