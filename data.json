@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T20:40:00+09:00",
+ "as_of": "2026-12-14T08:15:00+09:00",
  "events": [
   {
    "id": "visitbusan-warm",
@@ -26,6 +26,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "busan-police-2027",
+   "title": "2027년 부산경찰 치안정책 수립 설문조사",
+   "org": "부산경찰청",
+   "cat": "free",
+   "field": "부산·설문",
+   "deadline": "2026-12-17T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "경찰 블록·스탠리 텀블러·2027 탁상달력 등 (300명)",
+   "prize_total": 4500000,
+   "winners": 300,
+   "condition": "부산 시민 대상 6개 분야 설문, 네이버폼 참여. 로그인 불필요.",
+   "url": "https://naver.me/551FmNiR",
+   "effort": 4,
+   "match": 0.8,
+   "ev": 87.4,
+   "ev_parts": {
+    "amount": 34.2,
+    "effort": 9.9,
+    "match": 17.6,
+    "odds": 25.7
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -107,6 +134,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "busan-bukgu-hope",
+   "title": "2026년 구정소식지 <희망북구> 독자 만족도 조사",
+   "org": "부산광역시 북구",
+   "cat": "free",
+   "field": "부산·설문",
+   "deadline": "2026-12-15T23:30",
+   "announce": "2026-12-18",
+   "announce_note": "부산 북구 공식 SNS 발표",
+   "prize": "모바일 상품권 5,000원 (200명)",
+   "prize_total": 1000000,
+   "winners": 200,
+   "condition": "부산 북구청 인스타그램 프로필 링크트리 설문 진입. 네이버 등 로그인 필요 여부 원문 확인 필요.",
+   "url": "https://busanzine.com/9165",
+   "effort": 5,
+   "match": 0.8,
+   "ev": 82.2,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.8,
+    "match": 17.6,
+    "odds": 23.9
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -839,6 +893,33 @@
    "won": 0
   },
   {
+   "id": "busan-knn-ai-video",
+   "title": "2026 부산 미래 직업·평생교육 AI 영상 공모전",
+   "org": "부산과학기술대학교·KNN",
+   "cat": "high",
+   "field": "부산·AI영상",
+   "deadline": "2026-12-23T23:59",
+   "announce": "",
+   "announce_note": "2027년 1월 예정",
+   "prize": "총 상금 210만 원 (1등 100만 원 등 4팀)",
+   "prize_total": 2100000,
+   "winners": 4,
+   "condition": "대상 제한 없음. 생성형 AI 활용 15~60초 FHD(16:9) MP4 영상 구글폼 제출.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScrhD-fXxG_UOZhonHeG1hUWP0PvVDLc8O6MzzVHzXUbGVhqA/viewform",
+   "effort": 120,
+   "match": 1.0,
+   "ev": 67.7,
+   "ev_parts": {
+    "amount": 32.5,
+    "effort": 6.0,
+    "match": 22.0,
+    "odds": 7.2
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "smartcity",
    "title": "2026 국가시범도시 AI 아이디어·기술 공모전 (아이디어 부문)",
    "org": "국토교통부 · 스마트도시협회",
@@ -941,6 +1022,33 @@
     "effort": 4.0,
     "match": 22.0,
     "odds": 7.2
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "koddi-awareness",
+   "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
+   "org": "한국장애인개발원",
+   "cat": "free",
+   "field": "생활·설문",
+   "deadline": "2026-12-14T23:59",
+   "announce": "",
+   "announce_note": "2026년 12월 중 당첨자 개별 발송",
+   "prize": "배달의민족 상품권 10,000원 (50명)",
+   "prize_total": 500000,
+   "winners": 50,
+   "condition": "국민 누구나, 네이버폼 13문항 응답(약 4분). 로그인 불필요.",
+   "url": "https://naver.me/FyArQCoP",
+   "effort": 4,
+   "match": 0.4,
+   "ev": 65.7,
+   "ev_parts": {
+    "amount": 29.3,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 17.7
    },
    "checked": 0,
    "checked_at": null,
