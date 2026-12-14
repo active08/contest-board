@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14T08:15:00+09:00",
+ "as_of": "2026-12-15T08:15:00+09:00",
  "events": [
   {
    "id": "visitbusan-warm",
@@ -134,6 +134,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "tax-tribunal-vote",
+   "title": "조세심판원 2026년 우수심판례 대국민 투표 이벤트",
+   "org": "조세심판원(국무총리실)",
+   "cat": "free",
+   "field": "금융·세무",
+   "deadline": "2026-12-17T23:59",
+   "announce": "2026-12-24",
+   "announce_note": "blog.naver.com/primeministerkr/224508907183",
+   "prize": "상품권 50만 원(1명)·교보문고 5만 원(10명)·네이버페이 1만 원(100명)",
+   "prize_total": 2000000,
+   "winners": 111,
+   "condition": "로그인 불필요. 조세심판례 15건 중 2건 선택 + 선정 이유 작성(100자 이상 시 상위 경품 응모). 발표는 투표 종료 후 1주일 이내.",
+   "url": "https://naver.me/FZoPSXw2",
+   "effort": 4,
+   "match": 0.9,
+   "ev": 83.4,
+   "ev_parts": {
+    "amount": 32.4,
+    "effort": 9.9,
+    "match": 19.8,
+    "odds": 21.3
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -293,6 +320,33 @@
     "effort": 9.8,
     "match": 8.8,
     "odds": 26.9
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "mogef-survey",
+   "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+   "org": "성평등가족부",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-20T23:59",
+   "announce": "2026-12-24",
+   "announce_note": "",
+   "prize": "커피·제과 상품권 1만 원권 상당 (300명)",
+   "prize_total": 3000000,
+   "winners": 300,
+   "condition": "로그인·본인인증 불필요. 구글폼 설문 응답(13문항) 및 연락처 입력. 발표 12/24.",
+   "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 77.7,
+   "ev_parts": {
+    "amount": 33.3,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 25.7
    },
    "checked": 0,
    "checked_at": null,
@@ -704,6 +758,33 @@
    "won": 0
   },
   {
+   "id": "arte-survey",
+   "title": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT",
+   "org": "한국문화예술교육진흥원",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-15T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "네이버페이 포인트 1만 원권 (100명)",
+   "prize_total": 1000000,
+   "winners": 100,
+   "condition": "로그인 불필요. 네이버폼 설문 응답 + 개인정보 동의 제출. 오늘(12/15) 마감, 추후 개별 안내.",
+   "url": "https://naver.me/GhwFpP8X",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 70.4,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 20.8
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "ybm",
    "title": "YBM 수능 영어 부스터 AI영상 공모전",
    "org": "YBM",
@@ -947,6 +1028,33 @@
    "won": 0
   },
   {
+   "id": "busan-youth-online",
+   "title": "부산 청소년활동 온라인 참여 이벤트",
+   "org": "부산광역시청소년활동진흥센터",
+   "cat": "free",
+   "field": "부산·생활",
+   "deadline": "2026-12-16T23:59",
+   "announce": "2026-12-17",
+   "announce_note": "",
+   "prize": "편의점 5,000원 상품권 (20명)",
+   "prize_total": 100000,
+   "winners": 20,
+   "condition": "로그인 불필요. 퀴즈 정답(② e청소년) + 연락처 입력. 발표 12/17.",
+   "url": "https://form.naver.com/response/D1AUxGjLdeP",
+   "effort": 2,
+   "match": 0.8,
+   "ev": 66.9,
+   "ev_parts": {
+    "amount": 25.7,
+    "effort": 9.9,
+    "match": 17.6,
+    "odds": 13.7
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "bcgf",
    "title": "부산신용보증재단 SNS 만족도 조사 이벤트",
    "org": "부산신용보증재단",
@@ -995,6 +1103,33 @@
     "effort": 9.8,
     "match": 6.6,
     "odds": 20.7
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "ggcouncil-survey",
+   "title": "경기도의회 홈페이지 만족도 설문조사",
+   "org": "경기도의회",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-30",
+   "announce_note": "",
+   "prize": "커피 기프티콘 (100명)",
+   "prize_total": 450000,
+   "winners": 100,
+   "condition": "로그인·SNS 미션 없음. 네이버폼 23문항 응답. 발표 12/30 공지.",
+   "url": "https://naver.me/xNpwhC4H",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 66.3,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.8,
+    "match": 6.6,
+    "odds": 20.8
    },
    "checked": 0,
    "checked_at": null,
