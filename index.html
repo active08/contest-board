@@ -82,7 +82,11 @@ h1 .tr{font-size:19px;flex:0 0 auto;filter:saturate(1.1)}
 .stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:8px 0 14px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 5px 8px;
   text-align:center;min-width:0;box-shadow:var(--shadow);position:relative;overflow:hidden;
-  display:flex;flex-direction:column;justify-content:space-between}
+  display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;font-family:inherit;
+  transition:transform .12s ease,border-color .12s ease}
+.stat:active{transform:scale(.97)}
+.stat.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.stat.hot.on{border-color:var(--hot);box-shadow:0 0 0 1px var(--hot)}
 .stat b{display:block;font-size:20px;line-height:1.15;font-weight:700;margin:3px 0 1px}
 .stat span.lbl{display:block;font-size:10px;line-height:1.25;color:var(--ink-2);white-space:normal;word-break:keep-all}
 .stat em{display:block;font-size:9px;color:var(--ink-3);font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
@@ -222,11 +226,11 @@ details.about b{color:var(--ink)}
   </header>
 
   <section class="stats" aria-label="요약">
-    <div class="stat"><span class="lbl">응모 체크</span><b class="num" id="s-total">0</b><em id="s-total-sub">기록 전</em></div>
-    <div class="stat"><span class="lbl">당첨·수상</span><b class="num" id="s-won">0</b><em id="s-won-sub">결과 기록</em></div>
-    <div class="stat"><span class="lbl">오늘 마감</span><b class="num" id="s-dead">0</b><em id="s-dead-sub">마감 도래</em></div>
-    <div class="stat"><span class="lbl">오늘 발표</span><b class="num" id="s-ann">0</b><em id="s-ann-sub">결과 확인</em></div>
-    <div class="stat hot"><span class="lbl">🔥 신청 추천</span><b class="num" id="s-rec">0</b><em id="s-rec-sub">D-3 이내 0건</em></div>
+    <button type="button" class="stat" data-tab="checked"><span class="lbl">응모 체크</span><b class="num" id="s-total">0</b><em id="s-total-sub">기록 전</em></button>
+    <button type="button" class="stat" data-tab="won"><span class="lbl">당첨·수상</span><b class="num" id="s-won">0</b><em id="s-won-sub">결과 기록</em></button>
+    <button type="button" class="stat" data-tab="dead"><span class="lbl">오늘 마감</span><b class="num" id="s-dead">0</b><em id="s-dead-sub">마감 도래</em></button>
+    <button type="button" class="stat" data-tab="ann"><span class="lbl">오늘 발표</span><b class="num" id="s-ann">0</b><em id="s-ann-sub">결과 확인</em></button>
+    <button type="button" class="stat hot" data-tab="rec"><span class="lbl">🔥 신청 추천</span><b class="num" id="s-rec">0</b><em id="s-rec-sub">D-3 이내 0건</em></button>
   </section>
 
   <nav class="tabs" id="tabs" aria-label="보기"></nav>
@@ -272,6 +276,7 @@ details.about b{color:var(--ink)}
     {id:"dday", label:"주요 D-day"},
     {id:"ann", label:"오늘 발표"},
     {id:"dead", label:"오늘 마감"},
+    {id:"checked", label:"응모 완료"},
     {id:"won", label:"당첨·수상"},
     {id:"all", label:"전체"}
   ];
@@ -394,6 +399,7 @@ details.about b{color:var(--ink)}
     if(id==="dday") return list.filter(e=>e._d<=7).sort((a,b)=>a._d-b._d || b.ev-a.ev);
     if(id==="ann") return events.filter(e=>dateOnly(e.announce)===todayKST()).map(e=>({...e, _d: dday(e)})).sort((a,b)=>b.ev-a.ev);
     if(id==="dead") return list.filter(e=>e._d===0).sort((a,b)=>b.ev-a.ev);
+    if(id==="checked") return events.filter(e=>e.checked).map(e=>({...e, _d: dday(e)})).sort((a,b)=>String(b.checked_at||"").localeCompare(String(a.checked_at||"")) || b.ev-a.ev);
     if(id==="won") return events.filter(e=>e.won).sort((a,b)=>b.ev-a.ev);
     return list.slice();
   }
@@ -424,6 +430,7 @@ details.about b{color:var(--ink)}
 
   function renderTabs(){
     const list = derived();
+    document.querySelectorAll(".stat[data-tab]").forEach(el=>el.classList.toggle("on", el.dataset.tab===state.tab));
     $("#tabs").innerHTML = TABS.map(t=>{
       const c = tabList(t.id, list).length;
       return `<button class="tab${state.tab===t.id?" on":""}${t.hot?" hot":""}" data-tab="${t.id}">${t.label}<span class="c">${c}</span></button>`;
@@ -515,6 +522,7 @@ details.about b{color:var(--ink)}
   function emptyText(list){
     if(state.q) return `"${esc(state.q)}"에 맞는 항목이 없어요.<br>검색어를 짧게 바꿔 보세요.`;
     if(state.tab==="won") return "아직 기록한 당첨이 없어요.<br>카드 오른쪽 <b>당첨</b> 버튼을 누르면 여기에 쌓입니다.";
+    if(state.tab==="checked") return "아직 체크한 응모 내역이 없어요.<br>카드 왼쪽 <b>✓</b> 버튼을 누르면 여기에 모입니다.";
     if(state.tab==="ann"){
       const next = events.filter(e=>e.announce && dateOnly(e.announce)>todayKST())
                          .sort((a,b)=>String(a.announce).localeCompare(String(b.announce)))[0];
