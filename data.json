@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T08:15:00+09:00",
+ "as_of": "2026-12-16T07:45:00+09:00",
  "events": [
   {
    "id": "visitbusan-warm",
@@ -26,6 +26,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "mcst-policy-k-vote-2026",
+   "title": "2026 내가 뽑은 정책소통 K — 4분기 국민심사 투표",
+   "org": "문화체육관광부",
+   "cat": "auth",
+   "field": "정책·투표",
+   "deadline": "2026-12-23T23:59",
+   "announce": "2026-12-29",
+   "announce_note": "",
+   "prize": "갤럭시 워치9 / 갤럭시 버즈4 프로 / 커피 700~1,000명 (참여 5천명 기준 변동)",
+   "prize_total": 3600000,
+   "winners": 701,
+   "condition": "정책소통 혁신사례 확인 후 장관급·차관급 각 1개 투표 — 네이버 폼이 로그인을 요구해 12/16 제출 보류(네이버 로그인 필요). 사례 안내 www.정책소통k.com/contents/excellence.php",
+   "url": "https://form.naver.com/response/4xuXAnzHhCB",
+   "effort": 5,
+   "match": 0.7,
+   "ev": 87.7,
+   "ev_parts": {
+    "amount": 33.7,
+    "effort": 9.8,
+    "match": 15.4,
+    "odds": 28.8
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -83,6 +110,33 @@
    "won": 0
   },
   {
+   "id": "hyundai-tucson-roulette-2026",
+   "title": "현대자동차 투싼 퀴즈·견적 체험 룰렛 이벤트",
+   "org": "현대자동차",
+   "cat": "auth",
+   "field": "자동차·이벤트",
+   "deadline": "2026-12-21T23:59",
+   "announce": null,
+   "announce_note": "룰렛 즉석 당첨 — 공고에 별도 발표일 없음",
+   "prize": "에어팟5 3명 / 배민 100명 / 커피 300명",
+   "prize_total": 3750000,
+   "winners": 403,
+   "condition": "현대차 회원 로그인 + 투싼 퀴즈 + '내 차 만들기' 견적 체험 인증 후 룰렛 — 휴대폰 본인인증·광고 수신 동의 필수, 조기 소진 가능",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
+   "effort": 15,
+   "match": 0.7,
+   "ev": 85.2,
+   "ev_parts": {
+    "amount": 33.8,
+    "effort": 9.5,
+    "match": 15.4,
+    "odds": 26.5
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "timeetf",
    "title": "TIME ETF 연금 투자 고민, 연금 AGENT에게 털어놓기",
    "org": "타임폴리오자산운용",
@@ -107,6 +161,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "skb-bworld-renewal-2026",
+   "title": "B world 리뉴얼 기념 경품 이벤트 (SK브로드밴드)",
+   "org": "SK브로드밴드",
+   "cat": "free",
+   "field": "통신·가전",
+   "deadline": "2026-12-31T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 — 당첨자 개별 연락",
+   "prize": "맥북 에어 M5 512GB / 다이슨 에어랩 / 네이버페이 5만원 / 배민 3만원 (당첨 인원 비공개)",
+   "prize_total": 2500000,
+   "winners": 200,
+   "condition": "이름·연락처만 입력하면 응모 끝 — 본인인증 없음, 만 14세 이상·1인 1회. ✔ 12/16 제출 완료 (조영훈/010-8548-6468)",
+   "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
+   "effort": 2,
+   "match": 0.8,
+   "ev": 84.0,
+   "ev_parts": {
+    "amount": 32.9,
+    "effort": 9.9,
+    "match": 17.6,
+    "odds": 23.6
+   },
+   "checked": 1,
+   "checked_at": "2026-12-16",
    "won": 0
   },
   {
@@ -245,6 +326,33 @@
    "won": 0
   },
   {
+   "id": "chungnam-tv-award-2026",
+   "title": "2026 충남TV 콘텐츠 어워드 BEST 콘텐츠 투표",
+   "org": "충청남도 (충남TV)",
+   "cat": "auth",
+   "field": "지역·투표",
+   "deadline": "2026-12-21T23:59",
+   "announce": "2026-12-24",
+   "announce_note": "공고에는 발표일 미기재, 안내 영상에 12/24로 표기",
+   "prize": "에어팟 프로3 1명 / GS25 5천원권 250명",
+   "prize_total": 1600000,
+   "winners": 251,
+   "condition": "promotionon.kr 에서 BEST 콘텐츠 투표 + 충남TV 유튜브 구독·좋아요 인증 스크린샷 첨부, 이름·연락처 입력 — 유튜브 계정 필요. 안내 영상 youtube.com/watch?v=x13dqNl4R88 (사이트는 일일 트래픽 초과로 10시 이후 접속)",
+   "url": "https://promotionon.kr/",
+   "effort": 10,
+   "match": 0.6,
+   "ev": 79.3,
+   "ev_parts": {
+    "amount": 31.9,
+    "effort": 9.7,
+    "match": 13.2,
+    "odds": 24.5
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "pmo",
    "title": "국무총리실 누리집·SNS 이용 만족도 조사",
    "org": "국무총리실",
@@ -296,6 +404,33 @@
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "bando-thanks-2026",
+   "title": "반도건설 연말 회식비 지원 EVENT (감사 메시지)",
+   "org": "반도건설 (웹진 ARCHIVE B.)",
+   "cat": "free",
+   "field": "건설·이벤트",
+   "deadline": "2026-12-20T23:59",
+   "announce": "2026-12-23",
+   "announce_note": "",
+   "prize": "백화점 상품권 50만원 1명(사연 심사) / 커피 100명(추첨)",
+   "prize_total": 950000,
+   "winners": 101,
+   "condition": "ARCHIVE B. 뉴스레터 구독 + 올해 고마웠던 사람에게 감사 메시지 작성(구글폼). 본인인증 없음. ✔ 12/16 뉴스레터 구독·폼 제출 완료",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScuFI4MGQDfJdeWqIdGJ-hOzA8YGeKpLJfBh0l6h-Wxxwzazg/viewform",
+   "effort": 10,
+   "match": 0.8,
+   "ev": 78.8,
+   "ev_parts": {
+    "amount": 30.7,
+    "effort": 9.7,
+    "match": 17.6,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-16",
    "won": 0
   },
   {
@@ -485,6 +620,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "nk-hana-goldbar-2026",
+   "title": "남북하나재단 만족도 설문 + 골드바 이벤트",
+   "org": "남북하나재단",
+   "cat": "auth",
+   "field": "공공·설문",
+   "deadline": "2026-12-27T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 — 재단 공지 확인",
+   "prize": "골드바 1.875g 1명 / 네이버페이 5천원 100명",
+   "prize_total": 740000,
+   "winners": 101,
+   "condition": "유튜브 '남북하나재단' 채널 구독 인증 스크린샷 첨부 + 만족도 설문(네이버폼) 제출 — 유튜브 계정 로그인 필요. 공지 youtube.com/post/Ugkx0f1dGZ_AkS1usha-Tpm4yE-HlcuGgqRf",
+   "url": "https://form.naver.com/response/9salijqHqxh",
+   "effort": 10,
+   "match": 0.7,
+   "ev": 76.1,
+   "ev_parts": {
+    "amount": 30.2,
+    "effort": 9.7,
+    "match": 15.4,
+    "odds": 20.8
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -704,6 +866,33 @@
    "won": 0
   },
   {
+   "id": "uwon-univ-ipad-2026",
+   "title": "유원대학교 인스타그램 이벤트 (아이패드 A16)",
+   "org": "유원대학교",
+   "cat": "auth",
+   "field": "대학·SNS",
+   "deadline": "2027-01-07T23:59",
+   "announce": "2027-01-13",
+   "announce_note": "",
+   "prize": "아이패드 A16 1명 / 에어팟5 2명 / 편의점 1만원권 20명",
+   "prize_total": 1500000,
+   "winners": 23,
+   "condition": "인스타그램 팔로우+좋아요+리포스트+괄호 안 정답과 응원 댓글 — 인스타 계정 로그인 필요",
+   "url": "https://www.instagram.com/p/DgoJbFmgd9G/",
+   "effort": 5,
+   "match": 0.7,
+   "ev": 71.6,
+   "ev_parts": {
+    "amount": 31.8,
+    "effort": 9.8,
+    "match": 15.4,
+    "odds": 14.6
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "flashh",
    "title": "Flashh 하루 한 줄 커피 이벤트",
    "org": "리스너즈(Flashh)",
@@ -806,6 +995,33 @@
     "effort": 2.0,
     "match": 19.8,
     "odds": 13.5
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "nonghyup-delivery-2026",
+   "title": "농협택배 유튜브 구독·응원댓글 이벤트",
+   "org": "농협택배",
+   "cat": "auth",
+   "field": "물류·SNS",
+   "deadline": "2026-12-21T23:59",
+   "announce": "2026-12-28",
+   "announce_note": "",
+   "prize": "갤럭시 버즈4 3명 / 쿠쿠 에어프라이어 4명 / JBL 스피커 5명 / 미니믹서기 8명",
+   "prize_total": 2240000,
+   "winners": 20,
+   "condition": "농협택배 유튜브 구독 + 영상 시청 + 택배 접수 직원 응원 댓글 — 유튜브 계정 필요",
+   "url": "https://www.youtube.com/watch?v=AD2pybCaeC0",
+   "effort": 8,
+   "match": 0.6,
+   "ev": 69.5,
+   "ev_parts": {
+    "amount": 32.6,
+    "effort": 9.7,
+    "match": 13.2,
+    "odds": 14.0
    },
    "checked": 0,
    "checked_at": null,
@@ -1244,6 +1460,33 @@
    "won": 0
   },
   {
+   "id": "isaac-toast-game-2026",
+   "title": "이삭토스트 토스트 리듬게임 랭킹 이벤트",
+   "org": "이삭토스트",
+   "cat": "auth",
+   "field": "외식·게임",
+   "deadline": "2026-12-22T23:59",
+   "announce": null,
+   "announce_note": "랭킹·베스트 닉네임 이벤트 — 발표일 미기재",
+   "prize": "아이패드 / 닌텐도 스위치2 / 이삭토스트 상품권 등",
+   "prize_total": 1500000,
+   "winners": 10,
+   "condition": "이벤트 페이지에서 토스트 만드는 리듬게임 플레이 후 랭킹 등록(+베스트 닉네임) — 게임 참여 기록 필요",
+   "url": "https://isaacs5.mycafe24.com/",
+   "effort": 15,
+   "match": 0.5,
+   "ev": 63.5,
+   "ev_parts": {
+    "amount": 31.8,
+    "effort": 9.5,
+    "match": 11.0,
+    "odds": 11.2
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "chungbuk-tour",
    "title": "C-투어버스 노선은? 퀴즈 이벤트",
    "org": "충청북도 (충북나드리)",
@@ -1376,6 +1619,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "jworks-cherry-keyboard-2026",
+   "title": "제이웍스 체리 MX 10.1 LP 8K 키보드 인스타 이벤트",
+   "org": "제이웍스",
+   "cat": "auth",
+   "field": "IT·SNS",
+   "deadline": "2026-12-22T23:59",
+   "announce": null,
+   "announce_note": "공고에 발표일 미기재 — 계정 공지 확인",
+   "prize": "체리 MX 10.1 LP 8K 무선 키보드(30만원대) 2명",
+   "prize_total": 600000,
+   "winners": 2,
+   "condition": "인스타그램 팔로우 + 댓글 — 인스타 계정 로그인 필요",
+   "url": "https://www.instagram.com/p/Dgb4t0mvWBW/",
+   "effort": 3,
+   "match": 0.6,
+   "ev": 57.3,
+   "ev_parts": {
+    "amount": 29.7,
+    "effort": 9.9,
+    "match": 13.2,
+    "odds": 4.5
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
