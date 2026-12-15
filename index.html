@@ -392,7 +392,7 @@ details.about b{color:var(--ink)}
   function tabList(id, list){
     if(id==="rec") return recommended(list);
     if(id==="dday") return list.filter(e=>e._d<=7).sort((a,b)=>a._d-b._d || b.ev-a.ev);
-    if(id==="ann") return list.filter(e=>dateOnly(e.announce)===todayKST()).sort((a,b)=>b.ev-a.ev);
+    if(id==="ann") return events.filter(e=>dateOnly(e.announce)===todayKST()).map(e=>({...e, _d: dday(e)})).sort((a,b)=>b.ev-a.ev);
     if(id==="dead") return list.filter(e=>e._d===0).sort((a,b)=>b.ev-a.ev);
     if(id==="won") return events.filter(e=>e.won).sort((a,b)=>b.ev-a.ev);
     return list.slice();
@@ -404,7 +404,7 @@ details.about b{color:var(--ink)}
     const checked = events.filter(e=>e.checked);
     const won = events.filter(e=>e.won);
     const dead = list.filter(e=>e._d===0);
-    const ann = list.filter(e=>dateOnly(e.announce)===todayKST());
+    const ann = events.filter(e=>dateOnly(e.announce)===todayKST());
     const rec = recommended(list);
     const d3 = rec.filter(e=>e._d<=3);
 
@@ -464,8 +464,8 @@ details.about b{color:var(--ink)}
 
   function cardHTML(e){
     const d = e._d;
-    const dl = d===0 ? "D-DAY" : "D-"+d;
-    const dcls = d<=1 ? "dday" : (d<=3 ? "dsoon" : "soon");
+    const dl = d===0 ? "D-DAY" : (d < 0 ? "접수마감" : "D-"+d);
+    const dcls = d<0 ? "soon" : (d<=1 ? "dday" : (d<=3 ? "dsoon" : "soon"));
     const moneyTag = Number(e.prize_total)>0 ? "💰 "+moneyWon(e.prize_total) : "💰 상금 미정";
     const safeUrl = esc(e.url||"#");
     return `<article class="card${e.checked?" done":""}" data-cat="${esc(e.cat)}" data-id="${esc(e.id)}">
@@ -516,8 +516,8 @@ details.about b{color:var(--ink)}
     if(state.q) return `"${esc(state.q)}"에 맞는 항목이 없어요.<br>검색어를 짧게 바꿔 보세요.`;
     if(state.tab==="won") return "아직 기록한 당첨이 없어요.<br>카드 오른쪽 <b>당첨</b> 버튼을 누르면 여기에 쌓입니다.";
     if(state.tab==="ann"){
-      const next = list.filter(e=>e.announce && dateOnly(e.announce)>todayKST())
-                       .sort((a,b)=>String(a.announce).localeCompare(String(b.announce)))[0];
+      const next = events.filter(e=>e.announce && dateOnly(e.announce)>todayKST())
+                         .sort((a,b)=>String(a.announce).localeCompare(String(b.announce)))[0];
       return "오늘 발표 예정인 항목은 없어요." + (next? `<br>다음 발표는 <b>${esc(fmtAnnounce(next))}</b> · ${esc(next.title)}` : "");
     }
     if(state.tab==="dead") return "오늘 마감인 항목은 없어요.<br>D-1·D-2 항목은 <b>주요 D-day</b>에서 볼 수 있어요.";
