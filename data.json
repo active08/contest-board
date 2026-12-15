@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T07:45:00+09:00",
+ "as_of": "2026-12-16T08:15:00+09:00",
  "events": [
   {
    "id": "visitbusan-warm",
@@ -431,6 +431,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
+   "won": 0
+  },
+  {
+   "id": "kmrb-media-2026",
+   "title": "영상물등급위원회 우리 가족 미디어 서약 설문",
+   "org": "영상물등급위원회",
+   "cat": "free",
+   "field": "생활·가족",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-21",
+   "announce_note": "12월 21일 발표",
+   "prize": "네이버페이 포인트 1만원권 206명",
+   "prize_total": 2060000,
+   "winners": 206,
+   "condition": "로그인 없음 · 구글폼 3분(만 14세 이상).",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+   "effort": 3,
+   "match": 0.5,
+   "ev": 78.2,
+   "ev_parts": {
+    "amount": 32.5,
+    "effort": 9.9,
+    "match": 11.0,
+    "odds": 24.0
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -1487,6 +1514,33 @@
    "won": 0
   },
   {
+   "id": "mois-goodprice-2026",
+   "title": "행정안전부 착한가격업소 만족도 조사",
+   "org": "행정안전부",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-16T23:59",
+   "announce": null,
+   "announce_note": "당첨자 개별 안내",
+   "prize": "편의점 5천원권 100명 · 아이스크림 1만원권 3명(우수 의견)",
+   "prize_total": 530000,
+   "winners": 103,
+   "condition": "로그인 없음 · 구글폼 5분(착한가격업소 이용·홈페이지 만족도).",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+   "effort": 5,
+   "match": 0.4,
+   "ev": 63.3,
+   "ev_parts": {
+    "amount": 29.4,
+    "effort": 9.8,
+    "match": 8.8,
+    "odds": 20.9
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "chungbuk-tour",
    "title": "C-투어버스 노선은? 퀴즈 이벤트",
    "org": "충청북도 (충북나드리)",
@@ -1508,6 +1562,33 @@
     "effort": 9.8,
     "match": 4.4,
     "odds": 18.5
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "saemangeum-sns-2026",
+   "title": "새만금개발공사 SNS 만족도 조사",
+   "org": "새만금개발공사",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-20T23:30",
+   "announce": "2026-12-23",
+   "announce_note": "12월 23일 발표",
+   "prize": "BBQ 황금올리브치킨 5명 · 컴포즈 아메리카노 40명",
+   "prize_total": 175000,
+   "winners": 45,
+   "condition": "로그인 없음 · 네이버폼 3분.",
+   "url": "https://form.naver.com/response/HZwQYgDCD8g",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 61.9,
+   "ev_parts": {
+    "amount": 26.9,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 17.2
    },
    "checked": 0,
    "checked_at": null,
