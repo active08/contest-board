@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T08:15:00+09:00",
+ "as_of": "2026-12-16T08:35:00+09:00",
  "events": [
   {
    "id": "visitbusan-warm",
@@ -34,13 +34,13 @@
    "org": "문화체육관광부",
    "cat": "auth",
    "field": "정책·투표",
-   "deadline": "2026-12-23T23:59",
+   "deadline": "2026-12-23T18:00",
    "announce": "2026-12-29",
-   "announce_note": "",
+   "announce_note": "당첨자 개별 연락",
    "prize": "갤럭시 워치9 / 갤럭시 버즈4 프로 / 커피 700~1,000명 (참여 5천명 기준 변동)",
    "prize_total": 3600000,
    "winners": 701,
-   "condition": "정책소통 혁신사례 확인 후 장관급·차관급 각 1개 투표 — 네이버 폼이 로그인을 요구해 12/16 제출 보류(네이버 로그인 필요). 사례 안내 www.정책소통k.com/contents/excellence.php",
+   "condition": "장관급·차관급 각 1개 투표. 네이버 폼 로그인 필요 → 12/16 네이버 계정으로 제출 완료(장관급 중기부 코리아 그랜드 페스티벌 / 차관급 산림청 동서트레일). 심사기간 12/23 18:00까지, 당첨 12/29 개별 연락.",
    "url": "https://form.naver.com/response/4xuXAnzHhCB",
    "effort": 5,
    "match": 0.7,
@@ -51,8 +51,8 @@
     "match": 15.4,
     "odds": 28.8
    },
-   "checked": 0,
-   "checked_at": null,
+   "checked": 1,
+   "checked_at": "2026-12-16",
    "won": 0
   },
   {
