@@ -834,8 +834,8 @@
     "match": 17.6,
     "odds": 16.1
    },
-   "checked": 0,
-   "checked_at": null,
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -1239,8 +1239,8 @@
     "match": 6.6,
     "odds": 22.9
    },
-   "checked": 0,
-   "checked_at": null,
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -1374,8 +1374,8 @@
     "match": 6.6,
     "odds": 22.7
    },
-   "checked": 0,
-   "checked_at": null,
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -1698,8 +1698,8 @@
     "match": 6.6,
     "odds": 20.8
    },
-   "checked": 0,
-   "checked_at": null,
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
