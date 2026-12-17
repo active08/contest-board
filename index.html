@@ -531,6 +531,11 @@ details.about b{color:var(--ink)}
   }
 
   function sortList(list){
+    /* 응모 완료 탭에서는 결과를 기다리는 건을 앞에 둔다 */
+    if(state.tab==="checked" && state.sort==="ev"){
+      const g = (e)=> (e.won || e.lost) ? 1 : 0;
+      return list.slice().sort((a,b)=>g(a)-g(b) || b.ev-a.ev);
+    }
     if(state.sort==="money") return list.slice().sort((a,b)=>(b.prize_total||0)-(a.prize_total||0));
     if(state.sort==="deadline") return list.slice().sort((a,b)=>(a._d==null?999:a._d)-(b._d==null?999:b._d));
     return list.slice().sort((a,b)=>b.ev-a.ev);
