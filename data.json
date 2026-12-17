@@ -26,7 +26,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "visitbusan-warm",
@@ -53,7 +56,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ai4all-praise-2026",
@@ -80,7 +86,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mcst-policy-k-vote-2026",
@@ -107,7 +116,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busan-police-2027",
@@ -134,7 +146,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-14",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "yeosu-youth-center-2026",
@@ -161,7 +176,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "reb-tech-quiz",
@@ -188,7 +206,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "hyundai-tucson-roulette-2026",
@@ -215,7 +236,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mphr-first-sentence-2026",
@@ -242,7 +266,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "timeetf",
@@ -269,7 +296,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "skb-bworld-renewal-2026",
@@ -296,7 +326,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "hf",
@@ -323,7 +356,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "tax-tribunal-vote",
@@ -350,7 +386,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-15",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busan-bukgu-hope",
@@ -377,7 +416,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-15",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kofst",
@@ -404,7 +446,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busan-bisco",
@@ -461,7 +506,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "chungnam-tv-award-2026",
@@ -488,7 +536,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "pmo",
@@ -545,7 +596,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ips",
@@ -572,7 +626,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "bando-thanks-2026",
@@ -599,7 +656,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kmrb-media-2026",
@@ -626,7 +686,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ebs-survey",
@@ -653,7 +716,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "edu-facility-survey-2026",
@@ -680,7 +746,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mogef-survey",
@@ -707,7 +776,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-15",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "fire",
@@ -734,7 +806,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busan-bpa",
@@ -761,7 +836,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mpb-mvp-vote-2026",
@@ -788,7 +866,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seoul-junggu-sunsin-2026",
@@ -815,7 +896,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "rice-quiz",
@@ -842,7 +926,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "rapa",
@@ -869,7 +956,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mois-sse",
@@ -896,7 +986,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nk-hana-goldbar-2026",
@@ -923,7 +1016,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seoul",
@@ -950,7 +1046,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "befm-kids-survey",
@@ -977,7 +1076,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "eomeoni-egg-survey",
@@ -1004,7 +1106,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kiep-worldeconomy-quiz",
@@ -1031,7 +1136,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "cb-itv-survey-2026",
@@ -1058,7 +1166,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "semiconductor-cluster-sns",
@@ -1085,7 +1196,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gyeyang-tour",
@@ -1112,7 +1226,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "sjcu",
@@ -1139,7 +1256,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "jejunolda",
@@ -1166,7 +1286,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "tp-survey",
@@ -1193,7 +1316,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "airkorea-survey-2026",
@@ -1220,7 +1346,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mois-safety-vote",
@@ -1247,7 +1376,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "dreammaru",
@@ -1274,7 +1406,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "reb-tech-tip",
@@ -1301,7 +1436,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "uwon-univ-ipad-2026",
@@ -1328,7 +1466,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nabo-fiscal-quiz-2026-12",
@@ -1355,7 +1496,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "flashh",
@@ -1382,7 +1526,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nids-sns-survey",
@@ -1409,7 +1556,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kangbuk",
@@ -1436,7 +1586,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mcf-publicdesign",
@@ -1463,7 +1616,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "arte-survey",
@@ -1490,7 +1646,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-15",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ybm",
@@ -1517,7 +1676,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nonghyup-delivery-2026",
@@ -1544,7 +1706,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kvic",
@@ -1571,7 +1736,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "namwon-ic",
@@ -1598,7 +1766,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seodaemun-madang",
@@ -1625,7 +1796,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ulsan-moa-quiz-2026",
@@ -1652,7 +1826,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nhcard",
@@ -1679,7 +1856,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "incheon-pa",
@@ -1706,7 +1886,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "sh-factchecker-quiz-2026",
@@ -1733,7 +1916,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nia-winone",
@@ -1760,7 +1946,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "grtc-humanrights-2026",
@@ -1787,7 +1976,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "jiyuk-n",
@@ -1814,7 +2006,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busan-knn-ai-video",
@@ -1841,7 +2036,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "smartcity",
@@ -1868,7 +2066,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "junggu-plaza-2026",
@@ -1895,7 +2096,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busan-youth-online",
@@ -1922,7 +2126,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-15",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "bcgf",
@@ -1949,7 +2156,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "togetherschool-survey",
@@ -1976,7 +2186,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kwdi-2026",
@@ -2003,7 +2216,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "moedu-shine-youth-2026",
@@ -2030,7 +2246,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ggcouncil-survey",
@@ -2057,7 +2276,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-15",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "daegu-donggu-sns",
@@ -2084,7 +2306,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "customs-eval-2026",
@@ -2111,7 +2336,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "busanai",
@@ -2138,7 +2366,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "koddi-awareness",
@@ -2165,7 +2396,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-14",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seoul-foundation-culture",
@@ -2192,7 +2426,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "food-history",
@@ -2219,7 +2456,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kinac-newsletter",
@@ -2246,7 +2486,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gbdc-vote-2026",
@@ -2273,7 +2516,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "daejeon-donggu-sns",
@@ -2300,7 +2546,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "isaac-toast-game-2026",
@@ -2327,7 +2576,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "paju-sns-survey",
@@ -2354,7 +2606,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "mois-goodprice-2026",
@@ -2381,7 +2636,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "pyeongtaek-crossword-2026-12",
@@ -2408,7 +2666,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "chungbuk-tour",
@@ -2435,7 +2696,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "saemangeum-sns-2026",
@@ -2462,7 +2726,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "aviation-museum-sns",
@@ -2489,7 +2756,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gg-newsletter-quiz-w4-2026",
@@ -2516,7 +2786,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seocho-newsletter-wish-2026",
@@ -2543,7 +2816,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "saemangeum-homepage-2026",
@@ -2570,7 +2846,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "bohun-values-quiz-2026",
@@ -2597,7 +2876,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "incheon-tour-sns-2026",
@@ -2624,7 +2906,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "anyang-news",
@@ -2651,7 +2936,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "ksdc",
@@ -2678,7 +2966,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gwangju",
@@ -2705,7 +2996,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "fira-content-survey-2026",
@@ -2732,7 +3026,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "eochon-2nd",
@@ -2759,7 +3056,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "jworks-cherry-keyboard-2026",
@@ -2786,7 +3086,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "inmun-network-survey-2026",
@@ -2813,7 +3116,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "grtc-homepage-2026h2",
@@ -2840,7 +3146,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "jpdc-samdaso",
@@ -2867,7 +3176,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "haenam-council-sns",
@@ -2894,7 +3206,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seongnam-sangkwon-survey-2026",
@@ -2921,7 +3236,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "motie-monthly-trade-quiz-2026-12",
@@ -2948,7 +3266,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kofice-homepage-2026",
@@ -2975,7 +3296,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "kma",
@@ -3002,7 +3326,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gjcity-vote",
@@ -3029,7 +3356,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "catholic-poll",
@@ -3056,7 +3386,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "seven",
@@ -3083,7 +3416,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "daejeon-facility-vote",
@@ -3110,7 +3446,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gangwon-2027-wish",
@@ -3137,7 +3476,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "langchain",
@@ -3164,7 +3506,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "hira-innovation-eval-2026",
@@ -3191,7 +3536,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "nhis-mobile-coupon-2026",
@@ -3218,7 +3566,10 @@
    },
    "checked": 0,
    "checked_at": null,
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   },
   {
    "id": "gangnam-culture-survey-2026",
@@ -3245,7 +3596,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-17",
-   "won": 0
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
   }
  ]
 }
