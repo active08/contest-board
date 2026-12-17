@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T09:05:00+09:00",
+ "as_of": "2026-12-17T12:05:00+09:00",
  "events": [
   {
    "id": "kbri-bioethics-survey",
@@ -677,6 +677,33 @@
    "won": 0
   },
   {
+   "id": "seoul-junggu-sunsin-2026",
+   "title": "서울 중구 「순신의 동작에 한마디」 이벤트",
+   "org": "서울특별시 중구청",
+   "cat": "auth",
+   "field": "공공·생활",
+   "deadline": "2026-12-20T23:30",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "투썸플레이스 아메리카노 500명",
+   "prize_total": 2250000,
+   "winners": 500,
+   "condition": "보류 — 폼 안내문에 'AI에 의한 자동응모를 금지합니다' 명시. 대리 응모하지 않았으니 직접 응모 필요(무인증 폼). ✔ 12/17 확인",
+   "url": "https://form.naver.com/response/1LECB8YvJHR",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 77.2,
+   "ev_parts": {
+    "amount": 32.7,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 28.0
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "rice-quiz",
    "title": "2026 쌀력고사 듣기평가 이벤트",
    "org": "한국쌀산업연합회",
@@ -1133,6 +1160,33 @@
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "nabo-fiscal-quiz-2026-12",
+   "title": "국회예산정책처 12월 재정 퀴즈",
+   "org": "국회예산정책처",
+   "cat": "free",
+   "field": "정책·퀴즈",
+   "deadline": "2026-12-31T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "모바일 커피쿠폰 30명",
+   "prize_total": 135000,
+   "winners": 30,
+   "condition": "로그인 없음 · 유보통합 완성 목표 시점 문항 정답 ③ 2030년 입력 후 이름·휴대전화 등록. '응모가 완료되었습니다' 확인. ✔ 12/17 제출 완료",
+   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+   "effort": 2,
+   "match": 0.9,
+   "ev": 71.6,
+   "ev_parts": {
+    "amount": 26.4,
+    "effort": 9.9,
+    "match": 19.8,
+    "odds": 15.5
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -1730,6 +1784,33 @@
    "won": 0
   },
   {
+   "id": "moedu-shine-youth-2026",
+   "title": "교육부 「청년의 오늘」 공익캠페인 이벤트",
+   "org": "교육부·다음",
+   "cat": "free",
+   "field": "공공·캠페인",
+   "deadline": "2026-12-27T23:59",
+   "announce": "2026-12-31",
+   "announce_note": "당첨자 개별 연락",
+   "prize": "투썸플레이스 아메리카노 100명",
+   "prize_total": 450000,
+   "winners": 100,
+   "condition": "로그인 없음 · 청년정책 1개 이상 확인 후 이름·연락처 입력. 나이·거주지 제한 문항 없음. ✔ 12/17 제출 완료",
+   "url": "https://campaign.daum-kg.net/shineyouth/",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 66.4,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "ggcouncil-survey",
    "title": "경기도의회 홈페이지 만족도 설문조사",
    "org": "경기도의회",
@@ -2027,6 +2108,33 @@
    "won": 0
   },
   {
+   "id": "pyeongtaek-crossword-2026-12",
+   "title": "굿모닝 평택 12월호 가로세로 낱말퍼즐",
+   "org": "평택시청",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-20T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "평택사랑상품권 2만원 50명",
+   "prize_total": 1000000,
+   "winners": 50,
+   "condition": "로그인 없음 · 가로 5·세로 5 정답 입력 후 이름·연락처·등기 수령지 제출. 참여 대상은 평택시민으로 안내되어 있고 경품이 평택 지역화폐라 부산 거주자는 추첨 제외·사용 불가 가능. ✔ 12/17 제출 완료",
+   "url": "https://walla.my/v/dk2hptOjeqBTBJcON33q",
+   "effort": 4,
+   "match": 0.2,
+   "ev": 62.9,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 17.7
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "chungbuk-tour",
    "title": "C-투어버스 노선은? 퀴즈 이벤트",
    "org": "충청북도 (충북나드리)",
@@ -2135,6 +2243,33 @@
    "won": 0
   },
   {
+   "id": "seocho-newsletter-wish-2026",
+   "title": "서초구 소식지 2027년 새해 소원 이벤트",
+   "org": "서울특별시 서초구청",
+   "cat": "free",
+   "field": "공공·생활",
+   "deadline": "2026-12-20T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "모바일 상품권 2만원 27명",
+   "prize_total": 540000,
+   "winners": 27,
+   "condition": "로그인 없음 · 새해 소원·성명·주소·연락처 입력. 거주지를 '부산광역시'로 정직하게 기재(서초구 주민설문 성격이라 추첨 제외 가능). ✔ 12/17 제출 완료",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250&searchType=S",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 61.0,
+   "ev_parts": {
+    "amount": 29.5,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 15.0
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "saemangeum-homepage-2026",
    "title": "새만금개발공사 2026년 홈페이지 만족도 조사",
    "org": "새만금개발공사",
@@ -2186,6 +2321,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
+   "won": 0
+  },
+  {
+   "id": "incheon-tour-sns-2026",
+   "title": "2026 인천관광공사 SNS 채널 만족도 조사 이벤트",
+   "org": "인천관광공사",
+   "cat": "free",
+   "field": "공공·설문",
+   "deadline": "2026-12-20T23:30",
+   "announce": "",
+   "announce_note": "당첨자 개별 연락",
+   "prize": "메가커피 아메리카노 50명",
+   "prize_total": 100000,
+   "winners": 50,
+   "condition": "로그인 없음 · 11단계 설문(약 10~15분) · 거주지 '그 외 지역' 선택 가능. 마케팅 동의 없이 필수 동의만. ✔ 12/17 제출 완료",
+   "url": "https://form.naver.com/response/ATYFIGQHErI",
+   "effort": 12,
+   "match": 0.3,
+   "ev": 59.6,
+   "ev_parts": {
+    "amount": 25.7,
+    "effort": 9.6,
+    "match": 6.6,
+    "odds": 17.7
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -2270,6 +2432,33 @@
    "won": 0
   },
   {
+   "id": "fira-content-survey-2026",
+   "title": "한국수산자원공단(FIRA) 콘텐츠 만족도 조사",
+   "org": "한국수산자원공단",
+   "cat": "free",
+   "field": "공공·설문",
+   "deadline": "2026-12-27T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "커피 기프티콘 30명",
+   "prize_total": 135000,
+   "winners": 30,
+   "condition": "로그인 없음(구글폼, 이메일 미수집) · 6단계 약 12문항. ✔ 12/17 응답 기록 확인",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
+   "effort": 8,
+   "match": 0.3,
+   "ev": 58.2,
+   "ev_parts": {
+    "amount": 26.4,
+    "effort": 9.7,
+    "match": 6.6,
+    "odds": 15.5
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "eochon-2nd",
    "title": "국가어항 2차 인식도 설문조사",
    "org": "한국어촌어항공단",
@@ -2321,6 +2510,33 @@
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "inmun-network-survey-2026",
+   "title": "인문 네트워크 사용자 편의성 만족도 조사",
+   "org": "한국문화예술교육진흥원",
+   "cat": "free",
+   "field": "공공·설문",
+   "deadline": "2026-12-20T18:00",
+   "announce": "",
+   "announce_note": "조사 종료 후 일괄 발송",
+   "prize": "커피 기프티콘 5천원 25명",
+   "prize_total": 125000,
+   "winners": 25,
+   "condition": "로그인 없음 · 4단계 약 25문항(10분 내외) · 만 14세 이상. ✔ 12/17 제출 완료",
+   "url": "https://form.naver.com/response/FZMiiZpMAaY",
+   "effort": 12,
+   "match": 0.3,
+   "ev": 57.1,
+   "ev_parts": {
+    "amount": 26.2,
+    "effort": 9.6,
+    "match": 6.6,
+    "odds": 14.7
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -2402,6 +2618,33 @@
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "motie-monthly-trade-quiz-2026-12",
+   "title": "월간 통상 12월호 퀴즈 이벤트",
+   "org": "산업통상부",
+   "cat": "free",
+   "field": "정책·퀴즈",
+   "deadline": "2026-12-31T23:59",
+   "announce": "",
+   "announce_note": "당첨자 개별 발송",
+   "prize": "커피 기프티콘 10명",
+   "prize_total": 45000,
+   "winners": 10,
+   "condition": "로그인 없음(구글폼) · 낱말퍼즐 가로 탄소국경조정제도·세로 탄소누출, 4지선다 ➍(캐나다의 미국산 철강·알루미늄 수입 확대 정책 — 배경이 아닌 것). ✔ 12/17 응답 기록 확인",
+   "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
+   "effort": 5,
+   "match": 0.4,
+   "ev": 53.3,
+   "ev_parts": {
+    "amount": 23.9,
+    "effort": 9.8,
+    "match": 8.8,
+    "odds": 10.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -2564,6 +2807,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-16",
+   "won": 0
+  },
+  {
+   "id": "gangwon-2027-wish",
+   "title": "도민과 함께 여는 2027년 정미년, 강원특별자치도에 바란다",
+   "org": "강원특별자치도",
+   "cat": "auth",
+   "field": "공공·설문",
+   "deadline": "2026-12-20T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "강원더몰 상품권·치킨 기프티콘 등 41명 (상세 미확인)",
+   "prize_total": 0,
+   "winners": 41,
+   "condition": "제외 — 거주지역 문항 선택지가 강원 18개 시군뿐(부산·기타 선택지 없음). 도민 대상으로 판단해 대리 응모하지 않음. ✔ 12/17 확인",
+   "url": "https://form.naver.com/response/16Lc6DKwgBD",
+   "effort": 3,
+   "match": 0.2,
+   "ev": 31.1,
+   "ev_parts": {
+    "amount": 0.0,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 16.8
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
