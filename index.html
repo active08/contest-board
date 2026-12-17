@@ -22,6 +22,7 @@
   --green:#17724B; --green-soft:#E3F0E8;
   --blue:#2B57C9; --blue-soft:#E7ECFA;
   --gold:#94641A; --gold-soft:#F6EDD9;
+  --lost:#6F6759; --lost-soft:#EFE9DE; --lost-on:#FFFFFF;
   --shadow:0 1px 2px rgba(60,45,20,.06),0 8px 22px -18px rgba(60,45,20,.45);
   --r:16px;
 }
@@ -33,6 +34,7 @@
     --green:#5BCB95; --green-soft:#16301F;
     --blue:#87A6FF; --blue-soft:#1A2242;
     --gold:#E0B264; --gold-soft:#33270F;
+    --lost:#C0B7A7; --lost-soft:#2B2721; --lost-on:#171A0F;
     --shadow:0 1px 2px rgba(0,0,0,.5),0 10px 30px -22px rgba(0,0,0,.9);
   }
 }
@@ -79,7 +81,7 @@ h1 .tr{font-size:19px;flex:0 0 auto;filter:saturate(1.1)}
 .search .clr{border:none;background:var(--paper-2);color:var(--ink-2);border-radius:12px;padding:0 14px;font-family:inherit;font-size:13px;cursor:pointer}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:8px 0 14px}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:8px 0 14px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 5px 8px;
   text-align:center;min-width:0;box-shadow:var(--shadow);position:relative;overflow:hidden;
   display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;font-family:inherit;
@@ -91,10 +93,11 @@ h1 .tr{font-size:19px;flex:0 0 auto;filter:saturate(1.1)}
 .stat span.lbl{display:block;font-size:10px;line-height:1.25;color:var(--ink-2);white-space:normal;word-break:keep-all}
 .stat em{display:block;font-size:9px;color:var(--ink-3);font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
 .stat.hot{border-color:rgba(219,74,30,.38);background:linear-gradient(180deg,var(--hot-soft),var(--card) 70%)}
-#s-total{color:var(--ink)} #s-won{color:var(--green)} #s-dead{color:var(--hot)}
+#s-total{color:var(--ink)} #s-won{color:var(--green)} #s-lost{color:var(--lost)}
+#s-dead{color:var(--hot)}
 #s-ann{color:var(--blue)} #s-rec{color:var(--hot)}
 @media (min-width:760px){ .stat b{font-size:24px} .stat span.lbl{font-size:11.5px} }
-@media (max-width:339px){ .stats{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (max-width:460px){ .stats{grid-template-columns:repeat(3,minmax(0,1fr))} }
 
 /* tabs */
 .tabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;min-width:0;
@@ -147,6 +150,8 @@ main{display:grid;gap:10px}
 .card[data-cat="auth"]::before{background:var(--blue);opacity:.7}
 .card.done{border-color:rgba(219,74,30,.4);background:linear-gradient(180deg,var(--hot-soft),var(--card) 46%)}
 .card.done::before{background:var(--hot);opacity:1;width:4px}
+.card.lost{border-color:rgba(111,103,89,.45);background:linear-gradient(180deg,var(--lost-soft),var(--card) 46%)}
+.card.lost::before{background:var(--lost);opacity:.95;width:4px}
 
 .card-top{display:flex;gap:10px;align-items:flex-start}
 .tick{flex:0 0 auto;width:26px;height:26px;border-radius:8px;border:1.5px solid var(--line-2);
@@ -162,6 +167,20 @@ main{display:grid;gap:10px}
   border-radius:8px;padding:5px 8px;font-size:10.5px;font-family:inherit;font-weight:700;cursor:pointer}
 .won-btn[aria-pressed="true"]{background:var(--green-soft);border-color:rgba(23,114,75,.45);color:var(--green)}
 
+/* 결과 기록: 대기 · 당첨 · 미당첨 */
+.resbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px}
+.resbar .rlbl{font-size:10.5px;font-weight:700;color:var(--ink-3);flex:0 0 auto}
+.resbar .rdate{font-size:10.5px;color:var(--ink-3);margin-left:auto}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:9px;overflow:hidden;background:var(--card)}
+.seg button{border:none;background:var(--card);color:var(--ink-3);font-family:inherit;font-size:10.5px;
+  font-weight:700;padding:5px 9px;cursor:pointer;line-height:1.3}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[data-result="pending"][aria-pressed="true"]{background:var(--paper-2);color:var(--ink)}
+.seg button[data-result="won"][aria-pressed="true"]{background:var(--green);color:#fff;border-left-color:transparent}
+.seg button[data-result="lost"][aria-pressed="true"]{background:var(--lost);color:var(--lost-on)}
+.lostnote{margin:7px 0 0;font-size:11px;color:var(--ink-2);line-height:1.45;
+  border-left:2px solid rgba(111,103,89,.55);padding-left:7px}
+
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0 0}
 .tag{font-size:10.5px;font-weight:700;border-radius:7px;padding:3px 7px;line-height:1.3;
   background:var(--paper-2);color:var(--ink-2);white-space:nowrap}
@@ -174,6 +193,10 @@ main{display:grid;gap:10px}
 .tag.money{background:var(--paper-2);color:var(--ink)}
 .tag.ev{background:var(--card);border:1px solid var(--line);color:var(--ink-2);font-family:"Barlow Condensed",Pretendard;font-size:11.5px}
 .tag.applied{background:var(--green);color:#fff;font-weight:800;letter-spacing:.01em;padding:3px 8px}
+.tag.win{background:var(--green-soft);color:var(--green);font-weight:800}
+.tag.lost{background:var(--lost-soft);color:var(--lost);font-weight:800;
+  border:1px solid rgba(111,103,89,.4)}
+.tag.wait{background:var(--card);border:1px dashed var(--line-2);color:var(--ink-3)}
 
 .prize{margin:9px 0 0;font-size:13px;font-weight:650;color:var(--ink);display:flex;gap:6px;align-items:flex-start}
 .prize i{font-style:normal;flex:0 0 auto}
@@ -228,6 +251,7 @@ details.about b{color:var(--ink)}
   <section class="stats" aria-label="요약">
     <button type="button" class="stat" data-tab="checked"><span class="lbl">응모 체크</span><b class="num" id="s-total">0</b><em id="s-total-sub">기록 전</em></button>
     <button type="button" class="stat" data-tab="won"><span class="lbl">당첨·수상</span><b class="num" id="s-won">0</b><em id="s-won-sub">결과 기록</em></button>
+    <button type="button" class="stat" data-tab="lost"><span class="lbl">미당첨</span><b class="num" id="s-lost">0</b><em id="s-lost-sub">기록 전</em></button>
     <button type="button" class="stat" data-tab="dead"><span class="lbl">오늘 마감</span><b class="num" id="s-dead">0</b><em id="s-dead-sub">마감 도래</em></button>
     <button type="button" class="stat" data-tab="ann"><span class="lbl">오늘 발표</span><b class="num" id="s-ann">0</b><em id="s-ann-sub">결과 확인</em></button>
     <button type="button" class="stat hot" data-tab="rec"><span class="lbl">🔥 신청 추천</span><b class="num" id="s-rec">0</b><em id="s-rec-sub">D-3 이내 0건</em></button>
@@ -238,6 +262,7 @@ details.about b{color:var(--ink)}
   <div class="listhead"><span class="t" id="listTitle">불러오는 중…</span><span class="n" id="listCount"></span></div>
 
   <div class="chips" id="cats"></div>
+  <div class="chips" id="reschips" hidden></div>
   <div class="sorts">
     <span class="lbl">정렬</span>
     <button class="sort on" data-sort="ev">EV·추천순</button>
@@ -259,6 +284,7 @@ details.about b{color:var(--ink)}
     <p><b>EV = 100 × (0.40·금액 + 0.28·당첨확률 + 0.22·관심매칭 + 0.10·시간효율)</b><br>
     금액은 상금·경품 총액(6,000만원 만점), 당첨확률은 당첨 인원(500명 만점), 관심매칭은 금융·AI·데이터·부산 관련도, 시간효율은 참여 소요 시간(5시간에서 0점)으로 계산했습니다.</p>
     <p>무인증은 로그인·회원가입·본인인증 없이 참여되는 것, 인증 필요는 회원가입·앱 설치·이용 이력이 필요한 것입니다. 마감·경품은 주최 측 공고가 우선이니 원문에서 한 번 더 확인하세요.</p>
+    <p><b>결과 기록</b> — 카드의 <b>대기 / 당첨 / 미당첨</b>으로 결과를 남깁니다. 당첨·미당첨은 서로 배타적이며, 미당첨은 확인 날짜·근거와 함께 <b>미당첨</b> 탭에 모입니다.</p>
   </details>
 
   <p class="foot">원문 링크는 주최 기관 공고로 이어집니다.<br>새 목록은 매일 오전 자동 수집되어 이 페이지에 반영됩니다. 열어 둔 화면은 🔄 로 새로 고침하세요.</p>
@@ -278,13 +304,20 @@ details.about b{color:var(--ink)}
     {id:"dead", label:"오늘 마감"},
     {id:"checked", label:"응모 완료"},
     {id:"won", label:"당첨·수상"},
+    {id:"lost", label:"미당첨"},
     {id:"all", label:"전체"}
+  ];
+  const RES = [
+    {id:"all", label:"결과 전체"},
+    {id:"pending", label:"⏳ 결과 대기"},
+    {id:"won", label:"🏆 당첨"},
+    {id:"lost", label:"❌ 미당첨"}
   ];
   const KEY = "contestBoard.v1.";
   let events = [];
   let rawEvents = [];
   let asOf = "";
-  const state = {tab:"rec", cat:"all", sort:"ev", q:""};
+  const state = {tab:"rec", cat:"all", sort:"ev", q:"", res:"all"};
 
   /* ---------- helpers ---------- */
   const $ = (s)=>document.querySelector(s);
@@ -339,6 +372,17 @@ details.about b{color:var(--ink)}
     catch(e){ const m = String(url||"").match(/^https?:\/\/([^\/]+)/); return m ? m[1].replace(/^www\./,"") : "원문"; }
   }
   function isOpen(e){ const d = dday(e); return d !== null && d >= 0 && !e.expired; }
+  function resultOf(e){ return e.won ? "won" : (e.lost ? "lost" : "pending"); }
+  function resMatch(e, r){
+    if(r==="pending") return !e.won && !e.lost;
+    if(r==="won") return !!e.won;
+    if(r==="lost") return !!e.lost;
+    return true;
+  }
+  function fmtResultDate(e){
+    const m = String(e.result_checked_at||"").match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? m[2]+"-"+m[3]+" 확인" : "";
+  }
   function esc(s){
     return String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   }
@@ -380,13 +424,19 @@ details.about b{color:var(--ink)}
     events = events.map(e=>{
       const lw = store.getRaw(e.id, "won");
       const lc = store.getRaw(e.id, "checked");
+      const ll = store.getRaw(e.id, "lost");
       let won = lw === null ? (e.won ? 1 : 0) : (lw === "1" ? 1 : 0);
+      let lost = ll === null ? (e.lost ? 1 : 0) : (ll === "1" ? 1 : 0);
       let checked = lc === null ? (e.checked ? 1 : 0) : (lc === "1" ? 1 : 0);
-      if(won) checked = 1;
+      if(won){ checked = 1; lost = 0; }
+      if(lost) checked = 1;
       let checked_at = store.getRaw(e.id, "checked_at") || e.checked_at || null;
       if(checked && !checked_at) checked_at = todayKST();
-      if(!checked) checked_at = null;
-      return {...e, checked, won, checked_at};
+      if(!checked){ checked_at = null; won = 0; lost = 0; }
+      let result_checked_at = store.getRaw(e.id, "result_checked_at") || e.result_checked_at || null;
+      if(!won && !lost) result_checked_at = null;
+      const lost_note = lost ? (store.getRaw(e.id, "lost_note") || e.lost_note || null) : null;
+      return {...e, checked, won, lost, checked_at, result_checked_at, lost_note};
     });
   }
 
@@ -399,8 +449,15 @@ details.about b{color:var(--ink)}
     if(id==="dday") return list.filter(e=>e._d<=7).sort((a,b)=>a._d-b._d || b.ev-a.ev);
     if(id==="ann") return events.filter(e=>dateOnly(e.announce)===todayKST()).map(e=>({...e, _d: dday(e)})).sort((a,b)=>b.ev-a.ev);
     if(id==="dead") return list.filter(e=>e._d===0).sort((a,b)=>b.ev-a.ev);
-    if(id==="checked") return events.filter(e=>e.checked).map(e=>({...e, _d: dday(e)})).sort((a,b)=>String(b.checked_at||"").localeCompare(String(a.checked_at||"")) || b.ev-a.ev);
-    if(id==="won") return events.filter(e=>e.won).sort((a,b)=>b.ev-a.ev);
+    if(id==="checked"){
+      const g = (e)=> (e.won || e.lost) ? 1 : 0;
+      return events.filter(e=>e.checked).map(e=>({...e, _d: dday(e)}))
+        .sort((a,b)=>g(a)-g(b) || String(b.checked_at||"").localeCompare(String(a.checked_at||"")) || b.ev-a.ev);
+    }
+    if(id==="won") return events.filter(e=>e.won).map(e=>({...e, _d: dday(e)}))
+      .sort((a,b)=>String(b.result_checked_at||"").localeCompare(String(a.result_checked_at||"")) || b.ev-a.ev);
+    if(id==="lost") return events.filter(e=>e.lost).map(e=>({...e, _d: dday(e)}))
+      .sort((a,b)=>String(b.result_checked_at||"").localeCompare(String(a.result_checked_at||"")) || b.ev-a.ev);
     return list.slice();
   }
 
@@ -409,6 +466,7 @@ details.about b{color:var(--ink)}
     const list = derived();
     const checked = events.filter(e=>e.checked);
     const won = events.filter(e=>e.won);
+    const lost = events.filter(e=>e.lost);
     const dead = list.filter(e=>e._d===0);
     const ann = events.filter(e=>dateOnly(e.announce)===todayKST());
     const rec = recommended(list);
@@ -418,6 +476,8 @@ details.about b{color:var(--ink)}
     $("#s-total-sub").textContent = checked.length? "체크 "+checked.length+"건" : "기록 전";
     $("#s-won").textContent = won.length;
     $("#s-won-sub").textContent = won.length? "당첨 "+won.length+"건" : "결과 기록";
+    $("#s-lost").textContent = lost.length;
+    $("#s-lost-sub").textContent = lost.length? "명단 대조" : "기록 전";
     $("#s-dead").textContent = dead.length;
     $("#s-dead-sub").textContent = dead.length? "오늘 자정" : "오늘 없음";
     $("#s-ann").textContent = ann.length;
@@ -444,6 +504,19 @@ details.about b{color:var(--ink)}
     );
     $("#cats").innerHTML = defs.map(d=>
       `<button class="chip${state.cat===d.id?" on":""}" data-cat="${d.id}">${d.label} <span style="opacity:.6;font-weight:500">${d.n}</span></button>`
+    ).join("");
+  }
+
+  /* 결과 칩은 '응모 완료' 탭에서만 보인다 */
+  function renderResChips(){
+    const wrap = $("#reschips");
+    if(state.tab!=="checked"){ wrap.hidden = true; wrap.innerHTML = ""; return; }
+    const done = events.filter(e=>e.checked);
+    const n = {all: done.length, pending: done.filter(e=>resMatch(e,"pending")).length,
+               won: done.filter(e=>resMatch(e,"won")).length, lost: done.filter(e=>resMatch(e,"lost")).length};
+    wrap.hidden = false;
+    wrap.innerHTML = RES.map(d=>
+      `<button class="chip${state.res===d.id?" on":""}" data-res="${d.id}">${d.label} <span style="opacity:.6;font-weight:500">${n[d.id]}</span></button>`
     ).join("");
   }
 
@@ -475,17 +548,22 @@ details.about b{color:var(--ink)}
     const dcls = d<0 ? "soon" : (d<=1 ? "dday" : (d<=3 ? "dsoon" : "soon"));
     const moneyTag = Number(e.prize_total)>0 ? "💰 "+moneyWon(e.prize_total) : "💰 상금 미정";
     const safeUrl = esc(e.url||"#");
-    return `<article class="card${e.checked?" done":""}" data-cat="${esc(e.cat)}" data-id="${esc(e.id)}">
+    const res = resultOf(e);
+    const resTag = !e.checked ? ""
+      : (res==="won" ? `<span class="tag win">🏆 당첨</span>`
+      : res==="lost" ? `<span class="tag lost">❌ 미당첨${e.result_checked_at?" "+esc(fmtResultDate(e).replace(" 확인","")):""}</span>`
+      : `<span class="tag wait">⏳ 결과 대기</span>`);
+    return `<article class="card${e.checked?" done":""}${e.lost?" lost":""}" data-cat="${esc(e.cat)}" data-id="${esc(e.id)}">
       <div class="card-top">
         <button class="tick" data-toggle="checked" aria-pressed="${e.checked?"true":"false"}" aria-label="응모 체크">✓</button>
         <div class="card-title">
           <h3>${esc(e.title)}</h3>
           <p class="org">${esc(e.org)}</p>
         </div>
-        <button class="won-btn" data-toggle="won" aria-pressed="${e.won?"true":"false"}">당첨</button>
       </div>
       <div class="tags">
         <span class="tag applied" data-applied${e.checked?"":" hidden"}>${esc(fmtChecked(e))}</span>
+        ${resTag}
         <span class="tag ${dcls}">${dl}</span>
         <span class="tag cat-${esc(e.cat)}">${CAT[e.cat]?CAT[e.cat].short:""}</span>
         <span class="tag">${esc(e.field||"")}</span>
@@ -494,9 +572,19 @@ details.about b{color:var(--ink)}
       </div>
       <p class="prize"><i>🎁</i><span>${esc(e.prize||"")}</span></p>
       <p class="cond">${esc(e.condition||"")}</p>
+      ${e.lost && e.lost_note ? `<p class="lostnote">${esc(e.lost_note)}</p>` : ""}
       <div class="card-foot">
         <a class="src" href="${safeUrl}" target="_blank" rel="noopener noreferrer">원문 바로가기 ↗<small>${esc(hostOf(e.url))}</small></a>
         <span class="ann">${e.announce?'<b>'+esc(fmtAnnounce(e))+'</b>':esc(fmtAnnounce(e))}</span>
+      </div>
+      <div class="resbar">
+        <span class="rlbl">결과</span>
+        <div class="seg" role="group" aria-label="결과 기록">
+          <button type="button" data-result="pending" aria-pressed="${res==="pending"?"true":"false"}">대기</button>
+          <button type="button" data-result="won" aria-pressed="${res==="won"?"true":"false"}">🏆 당첨</button>
+          <button type="button" data-result="lost" aria-pressed="${res==="lost"?"true":"false"}">❌ 미당첨</button>
+        </div>
+        ${e.result_checked_at? `<span class="rdate">${esc(fmtResultDate(e))}</span>`: ""}
       </div>
     </article>`;
   }
@@ -504,12 +592,14 @@ details.about b{color:var(--ink)}
   function renderList(){
     const list = derived();
     let arr = tabList(state.tab, list);
+    if(state.tab==="checked" && state.res!=="all") arr = arr.filter(e=>resMatch(e, state.res));
     if(state.cat!=="all") arr = arr.filter(e=>e.cat===state.cat);
     if(state.q) arr = arr.filter(e=>matches(e,state.q));
     arr = sortList(arr);
 
     const tabLabel = (TABS.find(t=>t.id===state.tab)||{}).label || "전체";
-    $("#listTitle").textContent = (state.tab==="rec" ? "🔥 신청 추천 — EV·경력 매칭순" : tabLabel);
+    const resLabel = (state.tab==="checked" && state.res!=="all") ? " · " + ((RES.find(r=>r.id===state.res)||{}).label||"") : "";
+    $("#listTitle").textContent = (state.tab==="rec" ? "🔥 신청 추천 — EV·경력 매칭순" : tabLabel + resLabel);
     $("#listCount").textContent = arr.length+"건";
 
     if(!arr.length){
@@ -518,11 +608,17 @@ details.about b{color:var(--ink)}
     }
     $("#cards").innerHTML = arr.map(cardHTML).join("");
   }
-  function emptyIcon(){ return state.tab==="won" ? "🏅" : (state.q ? "🔍" : "🗓"); }
+  function emptyIcon(){ return state.tab==="won" ? "🏅" : (state.tab==="lost" ? "📭" : (state.q ? "🔍" : "🗓")); }
   function emptyText(list){
     if(state.q) return `"${esc(state.q)}"에 맞는 항목이 없어요.<br>검색어를 짧게 바꿔 보세요.`;
-    if(state.tab==="won") return "아직 기록한 당첨이 없어요.<br>카드 오른쪽 <b>당첨</b> 버튼을 누르면 여기에 쌓입니다.";
-    if(state.tab==="checked") return "아직 체크한 응모 내역이 없어요.<br>카드 왼쪽 <b>✓</b> 버튼을 누르면 여기에 모입니다.";
+    if(state.tab==="won") return "아직 기록한 당첨이 없어요.<br>카드의 <b>🏆 당첨</b>을 누르면 여기에 쌓입니다.";
+    if(state.tab==="lost") return "아직 기록한 미당첨이 없어요.<br>당첨자 명단을 대조해 본 결과를 카드의 <b>❌ 미당첨</b>으로 남기면 여기에 모입니다.";
+    if(state.tab==="checked"){
+      if(state.res==="pending") return "결과를 기다리는 응모가 없어요.<br>기록한 결과는 <b>당첨·수상</b>·<b>미당첨</b> 탭에서 볼 수 있어요.";
+      if(state.res==="won") return "이 목록에 당첨 기록이 없어요.<br>결과 전체로 바꿔 보세요.";
+      if(state.res==="lost") return "이 목록에 미당첨 기록이 없어요.<br>결과 전체로 바꿔 보세요.";
+      return "아직 체크한 응모 내역이 없어요.<br>카드 왼쪽 <b>✓</b> 버튼을 누르면 여기에 모입니다.";
+    }
     if(state.tab==="ann"){
       const next = events.filter(e=>e.announce && dateOnly(e.announce)>todayKST())
                          .sort((a,b)=>String(a.announce).localeCompare(String(b.announce)))[0];
@@ -534,19 +630,34 @@ details.about b{color:var(--ink)}
   }
 
   function renderAll(){
-    renderStats(); renderTabs(); renderChips(); renderBar(); renderList();
+    renderStats(); renderTabs(); renderChips(); renderResChips(); renderBar(); renderList();
   }
 
   /* ---------- events ---------- */
   document.addEventListener("click", (ev)=>{
     const t = ev.target.closest("[data-tab]");
-    if(t){ state.tab = t.dataset.tab; renderAll(); window.scrollTo({top:0,behavior:"smooth"}); return; }
+    if(t){ state.tab = t.dataset.tab; if(state.tab!=="checked") state.res = "all";
+      renderAll(); window.scrollTo({top:0,behavior:"smooth"}); return; }
     const c = ev.target.closest(".chip[data-cat]");
     if(c){ state.cat = c.dataset.cat; renderChips(); renderList(); return; }
+    const rc = ev.target.closest(".chip[data-res]");
+    if(rc){ state.res = rc.dataset.res; renderResChips(); renderList(); return; }
     const s = ev.target.closest("[data-sort]");
     if(s){ state.sort = s.dataset.sort;
       document.querySelectorAll(".sort").forEach(b=>b.classList.toggle("on", b===s));
       renderList(); return; }
+    /* 결과 전환: 대기 / 당첨 / 미당첨 (같은 것을 다시 누르면 대기로) */
+    const rb = ev.target.closest("[data-result]");
+    if(rb){
+      const card = rb.closest(".card"); if(!card) return;
+      const id = card.dataset.id;
+      const item = events.find(x=>x.id===id); if(!item) return;
+      const want = rb.dataset.result;
+      const next = (resultOf(item)===want) ? "pending" : want;
+      applyResultLocal(item, id, next);
+      paintAfter(id);
+      return;
+    }
     const b = ev.target.closest("[data-toggle]");
     if(b){
       const card = b.closest(".card"); if(!card) return;
@@ -555,41 +666,63 @@ details.about b{color:var(--ink)}
       const next = !cur;
       const item = events.find(x=>x.id===id);
       if(item){
-        item[field] = next?1:0;
-        if(field==="won" && next){
-          item.checked = 1;
-          if(!item.checked_at){
-            item.checked_at = todayKST();
-            store.setText(id, "checked_at", item.checked_at);
-          }
-        }
-        if(field==="won" && !next){
-          item.checked = 0; store.set(id, "checked", false);
-          item.checked_at = null; store.setText(id, "checked_at", null);
-        }
         if(field==="checked"){
+          item.checked = next?1:0;
           store.set(id, "checked", next);
-          item.checked_at = next ? todayKST() : null;
+          item.checked_at = next ? (item.checked_at || todayKST()) : null;
           store.setText(id, "checked_at", item.checked_at);
-          if(!next && item.won){ item.won = 0; store.set(id, "won", false); }
+          if(!next){
+            item.won = 0; item.lost = 0; item.lost_note = null; item.result_checked_at = null;
+            store.set(id, "won", false); store.set(id, "lost", false);
+            store.setText(id, "lost_note", null); store.setText(id, "result_checked_at", null);
+          }
+        }else if(field==="won"){
+          applyResultLocal(item, id, next ? "won" : "pending");
+        }else{
+          applyResultLocal(item, id, next ? "lost" : "pending");
         }
-        if(field==="won") store.set(id, "won", next);
-        applyCardState(card, item);
+        paintAfter(id);
       }
-      renderStats(); renderTabs();
-      if(state.tab==="won" && field==="won") renderList();
       return;
     }
   });
 
-  function applyCardState(card, item){
-    card.classList.toggle("done", !!item.checked);
-    const tk = card.querySelector('[data-toggle="checked"]');
-    const wn = card.querySelector('[data-toggle="won"]');
-    const ap = card.querySelector("[data-applied]");
-    if(tk) tk.setAttribute("aria-pressed", item.checked?"true":"false");
-    if(wn) wn.setAttribute("aria-pressed", item.won?"true":"false");
-    if(ap){ ap.hidden = !item.checked; ap.textContent = fmtChecked(item); }
+  function applyResultLocal(item, id, next){
+    if(next==="won" || next==="lost"){
+      item.won = next==="won" ? 1 : 0;
+      item.lost = next==="lost" ? 1 : 0;
+      item.checked = 1;
+      if(!item.checked_at) item.checked_at = todayKST();
+      item.lost_note = next==="lost" ? (item.lost_note || null) : null;
+      item.result_checked_at = todayKST();
+      store.set(id, "checked", true);
+      store.setText(id, "checked_at", item.checked_at);
+      store.set(id, "won", next==="won");
+      store.set(id, "lost", next==="lost");
+      store.setText(id, "result_checked_at", item.result_checked_at);
+      if(next==="won") store.setText(id, "lost_note", null);
+    }else{
+      item.won = 0; item.lost = 0; item.lost_note = null; item.result_checked_at = null;
+      store.set(id, "won", false); store.set(id, "lost", false);
+      store.setText(id, "lost_note", null); store.setText(id, "result_checked_at", null);
+    }
+  }
+
+  function refreshCard(item){
+    if(!item) return;
+    const el = document.querySelector('.card[data-id="'+String(item.id).replace(/["\\]/g,"")+'"]');
+    if(!el) return;
+    const tmp = document.createElement("div");
+    tmp.innerHTML = cardHTML({...item, _d: dday(item)});
+    const fresh = tmp.firstElementChild;
+    if(fresh) el.replaceWith(fresh);
+  }
+
+  function paintAfter(id){
+    const item = events.find(x=>x.id===id);
+    renderStats(); renderTabs(); renderResChips();
+    if(["checked","won","lost"].includes(state.tab)) renderList();
+    else refreshCard(item);
   }
 
   $("#searchBtn").addEventListener("click", ()=>{

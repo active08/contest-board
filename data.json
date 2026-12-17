@@ -431,7 +431,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 1,
+   "lost_note": "@bisco_ig 당첨자 100명 명단 대조 — '조O훈 1277'만 있고 6468 없음",
+   "result_checked_at": "2026-12-17"
   },
   {
    "id": "hanafund-1q-etf-quiz-2026",
@@ -512,7 +515,10 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
-   "won": 0
+   "won": 0,
+   "lost": 1,
+   "lost_note": "국무총리실 블로그 이벤트 카테고리 당첨자 550명 명단 대조 — 이름·뒷자리 6468 없음",
+   "result_checked_at": "2026-12-16"
   },
   {
    "id": "busan-oda-naming-2026",

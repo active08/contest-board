@@ -16,7 +16,8 @@ import sys
 
 KEEP = ["id", "title", "org", "cat", "field", "deadline", "announce", "announce_note",
         "prize", "prize_total", "winners", "condition", "url", "effort", "match",
-        "ev", "ev_parts", "checked", "checked_at", "won"]
+        "ev", "ev_parts", "checked", "checked_at", "won", "lost", "lost_note",
+        "result_checked_at"]
 
 
 def unwrap(obj):
