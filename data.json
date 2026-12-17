@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T12:05:00+09:00",
+ "as_of": "2026-12-17T16:15:00+09:00",
  "events": [
   {
    "id": "kbri-bioethics-survey",
@@ -53,6 +53,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "ai4all-praise-2026",
+   "title": "「모두의 AI 칭찬왕」 신청 (우수 활용 사례)",
+   "org": "과학기술정보통신부·NIA",
+   "cat": "ai",
+   "field": "AI·데이터",
+   "deadline": "2026-12-30T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "3만원 상품권 150건",
+   "prize_total": 4500000,
+   "winners": 150,
+   "condition": "보류 — A.LL·이음큐브·톡톡박사 중 실제 사용 사례와 프롬프트·답변을 적어야 하고, 사실과 다른 응모는 선정 제외. 사용자 사용 경험 확인 안 됨(12/17).",
+   "url": "https://form.naver.com/response/6Fgizf0uFa7",
+   "effort": 10,
+   "match": 1.0,
+   "ev": 88.5,
+   "ev_parts": {
+    "amount": 34.2,
+    "effort": 9.7,
+    "match": 22.0,
+    "odds": 22.6
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -407,6 +434,33 @@
    "won": 0
   },
   {
+   "id": "hanafund-1q-etf-quiz-2026",
+   "title": "하나자산운용 1Q 200커버드콜액티브 ETF 신규상장 퀴즈",
+   "org": "하나자산운용",
+   "cat": "free",
+   "field": "금융",
+   "deadline": "2026-12-20T23:59",
+   "announce": "2027-01-08",
+   "announce_note": "",
+   "prize": "이디야커피 딸기주스 100명",
+   "prize_total": 450000,
+   "winners": 100,
+   "condition": "무인증 네이버폼·정답 주도산업/주주환원. 12/17 15:32 제출 완료.",
+   "url": "https://form.naver.com/response/BHYVR6InSQX",
+   "effort": 2,
+   "match": 0.9,
+   "ev": 79.6,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.9,
+    "match": 19.8,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "chungnam-tv-award-2026",
    "title": "2026 충남TV 콘텐츠 어워드 BEST 콘텐츠 투표",
    "org": "충청남도 (충남TV)",
@@ -458,6 +512,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "busan-oda-naming-2026",
+   "title": "부산 ODA 인큐베이팅 사업 네이밍 이벤트",
+   "org": "부산광역시(추정)",
+   "cat": "free",
+   "field": "금융",
+   "deadline": "2026-12-20T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "기프티콘 1만원 선착순 100명",
+   "prize_total": 1000000,
+   "winners": 100,
+   "condition": "제외 — 12/17 15:50 확인 시 구글폼이 \"더 이상 응답을 받지 않습니다\"(선착순 조기 마감).",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfovYamavahvv5wXF4fvmXcNPArgIclPdlf3kGgktFIBJO_9Q/viewform",
+   "effort": 3,
+   "match": 0.8,
+   "ev": 79.1,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.9,
+    "match": 17.6,
+    "odds": 20.8
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0
   },
   {
@@ -563,6 +644,33 @@
     "effort": 9.8,
     "match": 8.8,
     "odds": 26.9
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "edu-facility-survey-2026",
+   "title": "2026년도 교육시설 이용자 만족도 조사",
+   "org": "교육부 대학시설지원과",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-26T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "모바일 쿠폰 1,000명",
+   "prize_total": 3000000,
+   "winners": 1000,
+   "condition": "제외 — 대학(원)생·교원·직원 대상이고 학교·캠퍼스·신분 기재가 필수라 은행원인 사용자에게 해당 없음(12/17 확인).",
+   "url": "https://forms.gle/TDAKVjyeWMfMhgnXA",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 77.8,
+   "ev_parts": {
+    "amount": 33.3,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 28.0
    },
    "checked": 0,
    "checked_at": null,
@@ -920,6 +1028,33 @@
    "won": 0
   },
   {
+   "id": "cb-itv-survey-2026",
+   "title": "2026 충북인터넷방송(CBITV) 만족도 조사",
+   "org": "충청북도",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-22",
+   "announce_note": "",
+   "prize": "모바일상품권 1만원 200명",
+   "prize_total": 2000000,
+   "winners": 200,
+   "condition": "무인증 설문 21문항. 12/17 15:23 제출 완료(\"설문등록이 완료되었습니다\").",
+   "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32",
+   "effort": 4,
+   "match": 0.4,
+   "ev": 75.0,
+   "ev_parts": {
+    "amount": 32.4,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 23.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "semiconductor-cluster-sns",
    "title": "반도체 메가클러스터 SNS 이벤트 (궁금증 질문)",
    "org": "전남광주통합특별시",
@@ -1052,6 +1187,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "airkorea-survey-2026",
+   "title": "2026년 에어코리아 고객만족도 조사",
+   "org": "한국환경공단",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-31T23:59",
+   "announce": "",
+   "announce_note": "설문기간 12/16~12/31, 당첨자 개별 안내",
+   "prize": "GS25 모바일 5,000원권 200명",
+   "prize_total": 1000000,
+   "winners": 200,
+   "condition": "무인증 웹 설문 15문항. 12/17 15:52 제출 완료(\"설문에 참여해 주셔서 감사합니다\").",
+   "url": "https://airkorea.or.kr/web/eventPopup",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 73.4,
+   "ev_parts": {
+    "amount": 30.9,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 23.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -1460,6 +1622,33 @@
    "won": 0
   },
   {
+   "id": "ulsan-moa-quiz-2026",
+   "title": "울산광역시 「울산모아 예약 개편 1주년 퀴즈」",
+   "org": "울산광역시",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-17T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "모바일상품권 5,000원 100명",
+   "prize_total": 500000,
+   "winners": 100,
+   "condition": "무인증 구글폼·정답 ⑤ KTX. 12/17 15:20 제출 완료.",
+   "url": "https://forms.gle/fFzkndgT4qhXqRv49",
+   "effort": 1,
+   "match": 0.4,
+   "ev": 68.9,
+   "ev_parts": {
+    "amount": 29.3,
+    "effort": 10.0,
+    "match": 8.8,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
+   "won": 0
+  },
+  {
    "id": "nhcard",
    "title": "NH농협카드 유튜브 영상 시청 소감 댓글 이벤트",
    "org": "NH농협카드",
@@ -1511,6 +1700,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "sh-factchecker-quiz-2026",
+   "title": "SH 청렴일보 「도전! 시민 팩트체커」 퀴즈",
+   "org": "서울주택도시개발공사",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-24T18:00",
+   "announce": "",
+   "announce_note": "",
+   "prize": "메가커피 카페라떼 기프티콘 100명",
+   "prize_total": 450000,
+   "winners": 100,
+   "condition": "무인증 네이버폼·정답 ①통합인증 ②모바일 청렴 클린콜 ③퇴직자 윤리적 행동지침. 12/17 15:26 제출 완료.",
+   "url": "https://form.naver.com/response/IMG7wP92VsG",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 68.6,
+   "ev_parts": {
+    "amount": 29.1,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 20.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -1865,6 +2081,33 @@
    "won": 0
   },
   {
+   "id": "customs-eval-2026",
+   "title": "2026년 관세청 자체평가 과제 국민체감도 평가",
+   "org": "관세청",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-21T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "커피 쿠폰 50명",
+   "prize_total": 225000,
+   "winners": 50,
+   "condition": "보류 — 소통24(modu.go.kr) 로그인·본인인증 필요(12/17 확인).",
+   "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=e73de7a30af4484e94ee84ad683c275f",
+   "effort": 3,
+   "match": 0.5,
+   "ev": 66.1,
+   "ev_parts": {
+    "amount": 27.5,
+    "effort": 9.9,
+    "match": 11.0,
+    "odds": 17.7
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "busanai",
    "title": "2026 부산 미래 직업·평생교육 AI 영상 공모전",
    "org": "부산과학기술대 ANCHOR사업단 · KNN",
@@ -1997,6 +2240,33 @@
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0
+  },
+  {
+   "id": "gbdc-vote-2026",
+   "title": "2026 경상북도개발공사 경영혁신 우수사례 경진대회 국민투표",
+   "org": "경상북도개발공사",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-20T23:00",
+   "announce": "",
+   "announce_note": "",
+   "prize": "커피 쿠폰 50명",
+   "prize_total": 225000,
+   "winners": 50,
+   "condition": "무인증 네이버폼. 12/17 15:29 제출 완료.",
+   "url": "https://form.naver.com/response/60VSVfSEzyU",
+   "effort": 2,
+   "match": 0.4,
+   "ev": 64.0,
+   "ev_parts": {
+    "amount": 27.5,
+    "effort": 9.9,
+    "match": 8.8,
+    "odds": 17.7
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   },
   {
@@ -2621,6 +2891,33 @@
    "won": 0
   },
   {
+   "id": "seongnam-sangkwon-survey-2026",
+   "title": "성남시상권활성화재단 SNS 채널 만족도 조사",
+   "org": "성남시상권활성화재단",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-17T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "메가MGC커피 아이스 아메리카노 20명",
+   "prize_total": 90000,
+   "winners": 20,
+   "condition": "제외 — 참여 대상이 성남시민으로 명시(거주지 부산).",
+   "url": "https://forms.gle/Q1HEkMdmvPN8x64p7",
+   "effort": 2,
+   "match": 0.2,
+   "ev": 53.5,
+   "ev_parts": {
+    "amount": 25.5,
+    "effort": 9.9,
+    "match": 4.4,
+    "odds": 13.7
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
    "id": "motie-monthly-trade-quiz-2026-12",
    "title": "월간 통상 12월호 퀴즈 이벤트",
    "org": "산업통상부",
@@ -2861,6 +3158,87 @@
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "hira-innovation-eval-2026",
+   "title": "HIRA 혁신 실행과제 국민평가 (5천원 쿠폰)",
+   "org": "건강보험심사평가원",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-21T23:59",
+   "announce": "",
+   "announce_note": "",
+   "prize": "5,000원 쿠폰",
+   "prize_total": 0,
+   "winners": 0,
+   "condition": "보류 — 소통24(modu.go.kr) 설문은 로그인·본인인증 필요(12/17 확인).",
+   "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=a76c3fe050274ce6962951b26b834675",
+   "effort": 3,
+   "match": 0.5,
+   "ev": 20.9,
+   "ev_parts": {
+    "amount": 0.0,
+    "effort": 9.9,
+    "match": 11.0,
+    "odds": 0.0
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "nhis-mobile-coupon-2026",
+   "title": "국민건강보험공단 모바일쿠폰 이벤트",
+   "org": "국민건강보험공단",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-25T00:00",
+   "announce": "",
+   "announce_note": "",
+   "prize": "모바일 쿠폰",
+   "prize_total": 0,
+   "winners": 0,
+   "condition": "보류 — 회원가입 필요(프리티켓 표기 requires_signup).",
+   "url": "https://freeticket.co.kr",
+   "effort": 5,
+   "match": 0.5,
+   "ev": 20.8,
+   "ev_parts": {
+    "amount": 0.0,
+    "effort": 9.8,
+    "match": 11.0,
+    "odds": 0.0
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0
+  },
+  {
+   "id": "gangnam-culture-survey-2026",
+   "title": "2026년 12월 강남문화재단 홍보 이벤트 만족도 조사",
+   "org": "강남문화재단",
+   "cat": "free",
+   "field": "생활·소비",
+   "deadline": "2026-12-27T23:59",
+   "announce": "2026-12-28",
+   "announce_note": "",
+   "prize": "모바일 기프티콘 추첨(인원 미표기)",
+   "prize_total": 0,
+   "winners": 0,
+   "condition": "무인증 네이버폼 13문항. 12/17 15:38 제출 완료.",
+   "url": "https://form.naver.com/response/JWE3vkc5d1B",
+   "effort": 4,
+   "match": 0.3,
+   "ev": 16.5,
+   "ev_parts": {
+    "amount": 0.0,
+    "effort": 9.9,
+    "match": 6.6,
+    "odds": 0.0
+   },
+   "checked": 1,
+   "checked_at": "2026-12-17",
    "won": 0
   }
  ]
