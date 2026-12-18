@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T09:00:00+09:00",
+ "as_of": "2026-12-18T15:00:00+09:00",
  "events": [
   {
    "id": "kbri-bioethics-survey",
@@ -20,9 +20,9 @@
    "ev": 89.2,
    "ev_parts": {
     "amount": 38.5,
-    "effort": 9.5,
+    "odds": 28.0,
     "match": 13.2,
-    "odds": 28.0
+    "effort": 9.5
    },
    "checked": 0,
    "checked_at": null,
@@ -50,9 +50,9 @@
    "ev": 88.5,
    "ev_parts": {
     "amount": 34.2,
-    "effort": 9.8,
+    "odds": 22.5,
     "match": 22.0,
-    "odds": 22.5
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -80,9 +80,9 @@
    "ev": 88.5,
    "ev_parts": {
     "amount": 34.2,
-    "effort": 9.7,
+    "odds": 22.6,
     "match": 22.0,
-    "odds": 22.6
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -140,9 +140,9 @@
    "ev": 87.4,
    "ev_parts": {
     "amount": 34.2,
-    "effort": 9.9,
+    "odds": 25.7,
     "match": 17.6,
-    "odds": 25.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-14",
@@ -170,9 +170,9 @@
    "ev": 86.7,
    "ev_parts": {
     "amount": 30.3,
-    "effort": 9.7,
+    "odds": 40.1,
     "match": 6.6,
-    "odds": 40.1
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -200,9 +200,9 @@
    "ev": 85.3,
    "ev_parts": {
     "amount": 33.7,
-    "effort": 9.9,
+    "odds": 26.3,
     "match": 15.4,
-    "odds": 26.3
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -230,9 +230,9 @@
    "ev": 85.2,
    "ev_parts": {
     "amount": 33.8,
-    "effort": 9.5,
+    "odds": 26.5,
     "match": 15.4,
-    "odds": 26.5
+    "effort": 9.5
    },
    "checked": 0,
    "checked_at": null,
@@ -260,9 +260,9 @@
    "ev": 84.8,
    "ev_parts": {
     "amount": 31.5,
-    "effort": 9.8,
+    "odds": 34.7,
     "match": 8.8,
-    "odds": 34.7
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -290,12 +290,42 @@
    "ev": 84.5,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.9,
+    "odds": 23.9,
     "match": 19.8,
-    "odds": 23.9
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "hanafund-fund-award-quiz-2026",
+   "title": "2026 대한민국 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 이벤트",
+   "org": "하나자산운용",
+   "cat": "free",
+   "field": "금융·퀴즈",
+   "deadline": "2026-12-18T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "메가MGC커피 아메리카노 200명",
+   "prize_total": 1000000,
+   "winners": 200,
+   "condition": "네이버폼(로그인 불필요). 정답: ①(2025년 1Q 미국메디컬AI ETF → 2026년 1Q 코스닥150채권혼합50액티브). ✔ 12/18 15:19 제출 완료.",
+   "url": "https://form.naver.com/response/A6zFJ0uUTg3",
+   "effort": 3,
+   "match": 0.9,
+   "ev": 84.4,
+   "ev_parts": {
+    "amount": 30.9,
+    "odds": 23.9,
+    "match": 19.8,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -320,9 +350,9 @@
    "ev": 84.0,
    "ev_parts": {
     "amount": 32.9,
-    "effort": 9.9,
+    "odds": 23.6,
     "match": 17.6,
-    "odds": 23.6
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -350,9 +380,9 @@
    "ev": 83.8,
    "ev_parts": {
     "amount": 30.6,
-    "effort": 9.9,
+    "odds": 25.7,
     "match": 17.6,
-    "odds": 25.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -380,9 +410,9 @@
    "ev": 83.4,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.9,
+    "odds": 21.3,
     "match": 19.8,
-    "odds": 21.3
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-15",
@@ -410,9 +440,9 @@
    "ev": 82.4,
    "ev_parts": {
     "amount": 39.1,
-    "effort": 8.0,
+    "odds": 13.3,
     "match": 22.0,
-    "odds": 13.3
+    "effort": 8.0
    },
    "checked": 0,
    "checked_at": null,
@@ -440,9 +470,9 @@
    "ev": 82.2,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.8,
+    "odds": 23.9,
     "match": 17.6,
-    "odds": 23.9
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-15",
@@ -470,9 +500,9 @@
    "ev": 80.1,
    "ev_parts": {
     "amount": 34.1,
-    "effort": 9.9,
+    "odds": 25.0,
     "match": 11.0,
-    "odds": 25.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -500,9 +530,9 @@
    "ev": 80.0,
    "ev_parts": {
     "amount": 31.8,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 17.6,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -530,9 +560,9 @@
    "ev": 79.6,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 19.8,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -560,9 +590,9 @@
    "ev": 79.3,
    "ev_parts": {
     "amount": 31.9,
-    "effort": 9.7,
+    "odds": 24.5,
     "match": 13.2,
-    "odds": 24.5
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -590,9 +620,9 @@
    "ev": 79.1,
    "ev_parts": {
     "amount": 34.7,
-    "effort": 9.8,
+    "odds": 28.0,
     "match": 6.6,
-    "odds": 28.0
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -620,9 +650,9 @@
    "ev": 79.1,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 17.6,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -650,9 +680,9 @@
    "ev": 78.9,
    "ev_parts": {
     "amount": 34.5,
-    "effort": 9.8,
+    "odds": 28.0,
     "match": 6.6,
-    "odds": 28.0
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -680,9 +710,9 @@
    "ev": 78.8,
    "ev_parts": {
     "amount": 30.7,
-    "effort": 9.7,
+    "odds": 20.8,
     "match": 17.6,
-    "odds": 20.8
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -710,9 +740,9 @@
    "ev": 78.2,
    "ev_parts": {
     "amount": 32.5,
-    "effort": 9.9,
+    "odds": 24.0,
     "match": 11.0,
-    "odds": 24.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -740,9 +770,9 @@
    "ev": 77.9,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.8,
+    "odds": 26.9,
     "match": 8.8,
-    "odds": 26.9
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -770,9 +800,9 @@
    "ev": 77.8,
    "ev_parts": {
     "amount": 33.3,
-    "effort": 9.9,
+    "odds": 28.0,
     "match": 6.6,
-    "odds": 28.0
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -800,9 +830,9 @@
    "ev": 77.7,
    "ev_parts": {
     "amount": 33.3,
-    "effort": 9.9,
+    "odds": 25.7,
     "match": 8.8,
-    "odds": 25.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-15",
@@ -830,9 +860,9 @@
    "ev": 77.4,
    "ev_parts": {
     "amount": 33.0,
-    "effort": 9.8,
+    "odds": 28.0,
     "match": 6.6,
-    "odds": 28.0
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -860,9 +890,9 @@
    "ev": 77.4,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 17.6,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -890,9 +920,9 @@
    "ev": 77.2,
    "ev_parts": {
     "amount": 31.6,
-    "effort": 9.9,
+    "odds": 24.7,
     "match": 11.0,
-    "odds": 24.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -920,9 +950,9 @@
    "ev": 77.2,
    "ev_parts": {
     "amount": 32.7,
-    "effort": 9.9,
+    "odds": 28.0,
     "match": 6.6,
-    "odds": 28.0
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -950,9 +980,9 @@
    "ev": 76.8,
    "ev_parts": {
     "amount": 34.5,
-    "effort": 9.9,
+    "odds": 28.0,
     "match": 4.4,
-    "odds": 28.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -980,9 +1010,9 @@
    "ev": 76.5,
    "ev_parts": {
     "amount": 40.0,
-    "effort": 0.0,
+    "odds": 14.5,
     "match": 22.0,
-    "odds": 14.5
+    "effort": 0.0
    },
    "checked": 0,
    "checked_at": null,
@@ -1010,9 +1040,9 @@
    "ev": 76.3,
    "ev_parts": {
     "amount": 33.7,
-    "effort": 9.5,
+    "odds": 26.5,
     "match": 6.6,
-    "odds": 26.5
+    "effort": 9.5
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -1040,9 +1070,9 @@
    "ev": 76.1,
    "ev_parts": {
     "amount": 30.2,
-    "effort": 9.7,
+    "odds": 20.8,
     "match": 15.4,
-    "odds": 20.8
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -1070,9 +1100,9 @@
    "ev": 76.0,
    "ev_parts": {
     "amount": 33.1,
-    "effort": 9.9,
+    "odds": 26.4,
     "match": 6.6,
-    "odds": 26.4
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -1100,9 +1130,9 @@
    "ev": 75.4,
    "ev_parts": {
     "amount": 31.8,
-    "effort": 9.8,
+    "odds": 16.1,
     "match": 17.6,
-    "odds": 16.1
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1130,9 +1160,9 @@
    "ev": 75.4,
    "ev_parts": {
     "amount": 33.3,
-    "effort": 9.7,
+    "odds": 28.0,
     "match": 4.4,
-    "odds": 28.0
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -1160,9 +1190,9 @@
    "ev": 75.1,
    "ev_parts": {
     "amount": 27.8,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 19.8,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -1190,9 +1220,9 @@
    "ev": 75.0,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.9,
+    "odds": 23.9,
     "match": 8.8,
-    "odds": 23.9
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1220,9 +1250,9 @@
    "ev": 74.9,
    "ev_parts": {
     "amount": 33.3,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 11.0,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -1250,9 +1280,9 @@
    "ev": 74.4,
    "ev_parts": {
     "amount": 32.3,
-    "effort": 9.8,
+    "odds": 25.7,
     "match": 6.6,
-    "odds": 25.7
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -1280,9 +1310,9 @@
    "ev": 74.2,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.0,
+    "odds": 10.8,
     "match": 22.0,
-    "odds": 10.8
+    "effort": 9.0
    },
    "checked": 0,
    "checked_at": null,
@@ -1310,9 +1340,9 @@
    "ev": 74.1,
    "ev_parts": {
     "amount": 36.9,
-    "effort": 0.0,
+    "odds": 15.2,
     "match": 22.0,
-    "odds": 15.2
+    "effort": 0.0
    },
    "checked": 0,
    "checked_at": null,
@@ -1340,9 +1370,9 @@
    "ev": 73.7,
    "ev_parts": {
     "amount": 31.2,
-    "effort": 9.8,
+    "odds": 15.1,
     "match": 17.6,
-    "odds": 15.1
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1370,9 +1400,9 @@
    "ev": 73.6,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.8,
+    "odds": 27.0,
     "match": 4.4,
-    "odds": 27.0
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -1400,9 +1430,9 @@
    "ev": 73.5,
    "ev_parts": {
     "amount": 31.5,
-    "effort": 9.7,
+    "odds": 25.7,
     "match": 6.6,
-    "odds": 25.7
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -1430,9 +1460,9 @@
    "ev": 73.4,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.9,
+    "odds": 23.9,
     "match": 8.8,
-    "odds": 23.9
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1460,12 +1490,42 @@
    "ev": 73.3,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.7,
+    "odds": 23.9,
     "match": 8.8,
-    "odds": 23.9
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-17",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "kif-2027-keyword-quiz-2026",
+   "title": "2027년 경제전망 키워드 십자말풀이 퀴즈",
+   "org": "한국금융연구원(KIF)",
+   "cat": "auth",
+   "field": "금융·퀴즈",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-22",
+   "announce_note": "개별 연락",
+   "prize": "네이버페이 포인트 1만원 30명",
+   "prize_total": 300000,
+   "winners": 30,
+   "condition": "보류 — KIF 유튜브 채널 구독·알림 설정 후 십자말 정답 3개와 개인정보를 구글폼에 제출(구독 취소 시 제외).",
+   "url": "https://forms.gle/gt3tcTMWWMAEUtSRA",
+   "effort": 4,
+   "match": 0.9,
+   "ev": 73.3,
+   "ev_parts": {
+    "amount": 28.2,
+    "odds": 15.5,
+    "match": 19.8,
+    "effort": 9.9
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -1490,12 +1550,42 @@
    "ev": 72.7,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.9,
+    "odds": 23.8,
     "match": 6.6,
-    "odds": 23.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "yangpyeong-pr-survey-2026",
+   "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
+   "org": "양평군",
+   "cat": "free",
+   "field": "지자체·설문",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-23",
+   "announce_note": "",
+   "prize": "모바일 편의점 상품권 1만원 200명",
+   "prize_total": 2000000,
+   "winners": 200,
+   "condition": "네이버폼(로그인 불필요). 11문항 설문, 휴대전화·동의. ✔ 12/18 15:21 제출 완료.",
+   "url": "https://form.naver.com/response/AXwqcHBrOdW",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 72.7,
+   "ev_parts": {
+    "amount": 32.4,
+    "odds": 23.9,
+    "match": 6.6,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -1520,9 +1610,9 @@
    "ev": 72.4,
    "ev_parts": {
     "amount": 31.8,
-    "effort": 9.7,
+    "odds": 24.4,
     "match": 6.6,
-    "odds": 24.4
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -1550,12 +1640,42 @@
    "ev": 72.4,
    "ev_parts": {
     "amount": 31.8,
-    "effort": 9.8,
+    "odds": 17.6,
     "match": 13.2,
-    "odds": 17.6
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "arte-library-renovation-survey-2026",
+   "title": "arte라이브러리 디지털도서관 개편 만족도 조사",
+   "org": "한국문화예술교육진흥원",
+   "cat": "free",
+   "field": "문화·설문",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-22",
+   "announce_note": "",
+   "prize": "메가커피 아메리카노 100명 · 네이버페이 5,000원 50명 · 1만원 15명",
+   "prize_total": 850000,
+   "winners": 165,
+   "condition": "네이버폼(로그인 불필요). 5단계 만족도 설문, 이름·휴대전화·동의. ✔ 12/18 15:24 제출 완료.",
+   "url": "https://form.naver.com/response/GBYgnFB5Gql",
+   "effort": 5,
+   "match": 0.4,
+   "ev": 72.2,
+   "ev_parts": {
+    "amount": 30.5,
+    "odds": 23.0,
+    "match": 8.8,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -1580,9 +1700,9 @@
    "ev": 71.6,
    "ev_parts": {
     "amount": 31.8,
-    "effort": 9.8,
+    "odds": 14.6,
     "match": 15.4,
-    "odds": 14.6
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -1610,9 +1730,9 @@
    "ev": 71.6,
    "ev_parts": {
     "amount": 26.4,
-    "effort": 9.9,
+    "odds": 15.5,
     "match": 19.8,
-    "odds": 15.5
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1640,9 +1760,9 @@
    "ev": 71.5,
    "ev_parts": {
     "amount": 31.6,
-    "effort": 9.7,
+    "odds": 25.9,
     "match": 4.4,
-    "odds": 25.9
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -1670,9 +1790,9 @@
    "ev": 70.9,
    "ev_parts": {
     "amount": 30.6,
-    "effort": 9.8,
+    "odds": 23.9,
     "match": 6.6,
-    "odds": 23.9
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -1700,9 +1820,9 @@
    "ev": 70.6,
    "ev_parts": {
     "amount": 32.4,
-    "effort": 9.9,
+    "odds": 23.9,
     "match": 4.4,
-    "odds": 23.9
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -1730,9 +1850,9 @@
    "ev": 70.6,
    "ev_parts": {
     "amount": 31.4,
-    "effort": 9.8,
+    "odds": 22.9,
     "match": 6.6,
-    "odds": 22.9
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1760,9 +1880,9 @@
    "ev": 70.5,
    "ev_parts": {
     "amount": 30.2,
-    "effort": 9.8,
+    "odds": 12.9,
     "match": 17.6,
-    "odds": 12.9
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1790,9 +1910,9 @@
    "ev": 70.4,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 8.8,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-15",
@@ -1820,9 +1940,9 @@
    "ev": 70.1,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 11.2,
     "match": 19.8,
-    "odds": 11.2
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -1850,9 +1970,9 @@
    "ev": 70.0,
    "ev_parts": {
     "amount": 27.8,
-    "effort": 9.9,
+    "odds": 14.7,
     "match": 17.6,
-    "odds": 14.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -1880,9 +2000,9 @@
    "ev": 69.7,
    "ev_parts": {
     "amount": 34.5,
-    "effort": 2.0,
+    "odds": 13.5,
     "match": 19.8,
-    "odds": 13.5
+    "effort": 2.0
    },
    "checked": 0,
    "checked_at": null,
@@ -1910,9 +2030,9 @@
    "ev": 69.5,
    "ev_parts": {
     "amount": 32.6,
-    "effort": 9.7,
+    "odds": 14.0,
     "match": 13.2,
-    "odds": 14.0
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -1940,9 +2060,9 @@
    "ev": 69.3,
    "ev_parts": {
     "amount": 34.5,
-    "effort": 2.0,
+    "odds": 10.8,
     "match": 22.0,
-    "odds": 10.8
+    "effort": 2.0
    },
    "checked": 0,
    "checked_at": null,
@@ -1970,9 +2090,9 @@
    "ev": 69.3,
    "ev_parts": {
     "amount": 30.1,
-    "effort": 9.9,
+    "odds": 22.7,
     "match": 6.6,
-    "odds": 22.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2000,9 +2120,9 @@
    "ev": 68.9,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.8,
+    "odds": 23.8,
     "match": 4.4,
-    "odds": 23.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -2030,9 +2150,9 @@
    "ev": 68.9,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 10.0,
+    "odds": 20.8,
     "match": 8.8,
-    "odds": 20.8
+    "effort": 10.0
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2060,9 +2180,9 @@
    "ev": 68.7,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 8.8,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2090,9 +2210,9 @@
    "ev": 68.7,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 8.8,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-18",
@@ -2120,9 +2240,9 @@
    "ev": 68.6,
    "ev_parts": {
     "amount": 30.6,
-    "effort": 9.7,
+    "odds": 23.9,
     "match": 4.4,
-    "odds": 23.9
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -2150,9 +2270,9 @@
    "ev": 68.6,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 8.8,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2180,12 +2300,42 @@
    "ev": 68.5,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.7,
+    "odds": 20.7,
     "match": 8.8,
-    "odds": 20.7
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-13",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "kca-innovation-survey-2026",
+   "title": "2026년 KCA 혁신과제 국민 체감도 조사",
+   "org": "한국소비자원",
+   "cat": "free",
+   "field": "소비자·설문",
+   "deadline": "2026-12-23T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "온누리상품권 2만원 60명",
+   "prize_total": 1200000,
+   "winners": 60,
+   "condition": "네이버폼(로그인 불필요). 7페이지 설문(만족도 5점 척도·의견), 이름·휴대전화·동의. ✔ 12/18 15:42 제출 완료.",
+   "url": "https://form.naver.com/response/78Jo0sCkMwQ",
+   "effort": 8,
+   "match": 0.4,
+   "ev": 68.3,
+   "ev_parts": {
+    "amount": 31.3,
+    "odds": 18.5,
+    "match": 8.8,
+    "effort": 9.7
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -2210,9 +2360,9 @@
    "ev": 68.1,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2240,9 +2390,9 @@
    "ev": 68.0,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.9,
+    "odds": 14.0,
     "match": 13.2,
-    "odds": 14.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2270,9 +2420,9 @@
    "ev": 67.8,
    "ev_parts": {
     "amount": 28.9,
-    "effort": 9.8,
+    "odds": 24.7,
     "match": 4.4,
-    "odds": 24.7
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2300,9 +2450,9 @@
    "ev": 67.7,
    "ev_parts": {
     "amount": 30.2,
-    "effort": 9.8,
+    "odds": 21.1,
     "match": 6.6,
-    "odds": 21.1
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -2330,12 +2480,42 @@
    "ev": 67.7,
    "ev_parts": {
     "amount": 32.5,
-    "effort": 6.0,
+    "odds": 7.2,
     "match": 22.0,
-    "odds": 7.2
+    "effort": 6.0
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "thesool-survey-2026",
+   "title": "2026 더술닷컴 채널 이용자 만족도 조사",
+   "org": "한국농수산식품유통공사(aT)",
+   "cat": "free",
+   "field": "농수산·설문",
+   "deadline": "2026-12-21T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "네이버페이 5,000원 120명",
+   "prize_total": 600000,
+   "winners": 120,
+   "condition": "구글폼(로그인 불필요). 8페이지 설문·의견, 이름·연락처·동의. ✔ 12/18 15:37 제출 완료.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform",
+   "effort": 6,
+   "match": 0.3,
+   "ev": 67.7,
+   "ev_parts": {
+    "amount": 29.7,
+    "odds": 21.6,
+    "match": 6.6,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -2360,9 +2540,9 @@
    "ev": 67.6,
    "ev_parts": {
     "amount": 32.8,
-    "effort": 4.0,
+    "odds": 8.8,
     "match": 22.0,
-    "odds": 8.8
+    "effort": 4.0
    },
    "checked": 0,
    "checked_at": null,
@@ -2390,9 +2570,9 @@
    "ev": 67.6,
    "ev_parts": {
     "amount": 28.8,
-    "effort": 9.7,
+    "odds": 24.7,
     "match": 4.4,
-    "odds": 24.7
+    "effort": 9.7
    },
    "checked": 0,
    "checked_at": null,
@@ -2420,9 +2600,9 @@
    "ev": 66.9,
    "ev_parts": {
     "amount": 25.7,
-    "effort": 9.9,
+    "odds": 13.7,
     "match": 17.6,
-    "odds": 13.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-15",
@@ -2450,9 +2630,9 @@
    "ev": 66.7,
    "ev_parts": {
     "amount": 28.5,
-    "effort": 9.8,
+    "odds": 10.8,
     "match": 17.6,
-    "odds": 10.8
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2480,9 +2660,9 @@
    "ev": 66.6,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-18",
@@ -2510,12 +2690,42 @@
    "ev": 66.5,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "korad-homepage-survey-2026h2",
+   "title": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사",
+   "org": "한국원자력환경공단",
+   "cat": "free",
+   "field": "에너지·설문",
+   "deadline": "2026-12-18T23:59",
+   "announce": "",
+   "announce_note": "12월 중 누리집 공지 예정",
+   "prize": "투썸플레이스 아메리카노 100명",
+   "prize_total": 500000,
+   "winners": 100,
+   "condition": "네이버폼(로그인 불필요). 응답자 정보·만족도 문항, 이름·휴대전화·동의. ✔ 12/18 15:17 제출 완료.",
+   "url": "https://form.naver.com/response/F4WAPuqiNFq",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 66.5,
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -2540,9 +2750,9 @@
    "ev": 66.4,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 20.7,
     "match": 6.6,
-    "odds": 20.7
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2570,9 +2780,9 @@
    "ev": 66.4,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2600,9 +2810,9 @@
    "ev": 66.3,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-15",
@@ -2630,9 +2840,9 @@
    "ev": 66.3,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2660,9 +2870,9 @@
    "ev": 66.3,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.8,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2690,9 +2900,9 @@
    "ev": 66.2,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.8,
+    "odds": 20.7,
     "match": 6.6,
-    "odds": 20.7
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -2720,9 +2930,9 @@
    "ev": 66.1,
    "ev_parts": {
     "amount": 27.5,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 11.0,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -2750,9 +2960,9 @@
    "ev": 65.8,
    "ev_parts": {
     "amount": 32.5,
-    "effort": 4.0,
+    "odds": 7.2,
     "match": 22.0,
-    "odds": 7.2
+    "effort": 4.0
    },
    "checked": 0,
    "checked_at": null,
@@ -2780,12 +2990,72 @@
    "ev": 65.7,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 8.8,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-14",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "jeju-tourism-data-quiz-2026",
+   "title": "2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기",
+   "org": "제주관광공사·제주관광빅데이터플랫폼",
+   "cat": "free",
+   "field": "관광·퀴즈",
+   "deadline": "2026-12-27T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "네이버페이 포인트 1만원 50명",
+   "prize_total": 500000,
+   "winners": 50,
+   "condition": "네이버폼(로그인 불필요). 5문항 정답: ③자연경관 감상 · ①가족/친지 · ④일반 렌터카 · ②3.75일 · ③산/오름/올레길 트레킹. ✔ 12/18 15:13 제출 완료.",
+   "url": "https://form.naver.com/response/6HNYBNx9kx1",
+   "effort": 5,
+   "match": 0.4,
+   "ev": 65.7,
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 17.7,
+    "match": 8.8,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "mofa-publicdata-survey-2026",
+   "title": "2026년 외교부 공공데이터 대국민 수요조사",
+   "org": "외교부",
+   "cat": "free",
+   "field": "정책·설문",
+   "deadline": "2026-12-31T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "기프티콘 1만원 50명",
+   "prize_total": 500000,
+   "winners": 50,
+   "condition": "구글폼(로그인 불필요). 15단계 수요조사, 연락처 입력. ✔ 12/18 15:56 제출 완료.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform",
+   "effort": 6,
+   "match": 0.4,
+   "ev": 65.6,
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 17.7,
+    "match": 8.8,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -2810,9 +3080,9 @@
    "ev": 65.1,
    "ev_parts": {
     "amount": 29.5,
-    "effort": 9.9,
+    "odds": 21.3,
     "match": 4.4,
-    "odds": 21.3
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -2840,9 +3110,9 @@
    "ev": 64.6,
    "ev_parts": {
     "amount": 27.3,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -2870,9 +3140,9 @@
    "ev": 64.2,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 4.4,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -2900,9 +3170,9 @@
    "ev": 64.2,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.7,
+    "odds": 19.2,
     "match": 4.4,
-    "odds": 19.2
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -2930,9 +3200,9 @@
    "ev": 64.0,
    "ev_parts": {
     "amount": 27.5,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 8.8,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -2960,9 +3230,9 @@
    "ev": 63.6,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.8,
+    "odds": 20.3,
     "match": 4.4,
-    "odds": 20.3
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -2990,9 +3260,9 @@
    "ev": 63.5,
    "ev_parts": {
     "amount": 31.8,
-    "effort": 9.5,
+    "odds": 11.2,
     "match": 11.0,
-    "odds": 11.2
+    "effort": 9.5
    },
    "checked": 0,
    "checked_at": null,
@@ -3020,9 +3290,9 @@
    "ev": 63.5,
    "ev_parts": {
     "amount": 30.1,
-    "effort": 9.9,
+    "odds": 19.2,
     "match": 4.4,
-    "odds": 19.2
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -3050,9 +3320,9 @@
    "ev": 63.5,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 11.2,
     "match": 13.2,
-    "odds": 11.2
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -3080,9 +3350,9 @@
    "ev": 63.3,
    "ev_parts": {
     "amount": 29.4,
-    "effort": 9.8,
+    "odds": 20.9,
     "match": 8.8,
-    "odds": 20.9
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -3110,9 +3380,9 @@
    "ev": 63.1,
    "ev_parts": {
     "amount": 28.2,
-    "effort": 9.8,
+    "odds": 18.5,
     "match": 6.6,
-    "odds": 18.5
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-18",
@@ -3140,9 +3410,9 @@
    "ev": 62.9,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 4.4,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3170,9 +3440,9 @@
    "ev": 62.4,
    "ev_parts": {
     "amount": 29.7,
-    "effort": 9.8,
+    "odds": 18.5,
     "match": 4.4,
-    "odds": 18.5
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -3200,12 +3470,102 @@
    "ev": 61.9,
    "ev_parts": {
     "amount": 26.9,
-    "effort": 9.8,
+    "odds": 17.2,
     "match": 8.8,
-    "odds": 17.2
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-16",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "ggaf-top10-survey-2026",
+   "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+   "org": "경기도농수산진흥원",
+   "cat": "free",
+   "field": "농수산·설문",
+   "deadline": "2026-12-21T23:59",
+   "announce": "2026-12-23",
+   "announce_note": "",
+   "prize": "메가MGC커피 아메리카노 50명",
+   "prize_total": 250000,
+   "winners": 50,
+   "condition": "구글폼(로그인 불필요). 사업 선택·이유·의견, 연령·성별·거주지·이름·연락처·동의. ✔ 12/18 15:30 제출 완료.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+   "effort": 4,
+   "match": 0.3,
+   "ev": 61.9,
+   "ev_parts": {
+    "amount": 27.8,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "bundang-olympic-survey-2026",
+   "title": "2026년 하반기 올림픽스포츠센터 홍보효과성 설문조사",
+   "org": "분당올림픽스포츠센터",
+   "cat": "free",
+   "field": "체육·설문",
+   "deadline": "2026-12-21T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "배달의민족 1만원 40명",
+   "prize_total": 400000,
+   "winners": 40,
+   "condition": "네이버폼(로그인 불필요). 10페이지 설문(비이용자 분기), 이름·연락처·동의. ✔ 12/18 15:46 제출 완료.",
+   "url": "https://form.naver.com/response/JP2bBVAwEOb",
+   "effort": 8,
+   "match": 0.3,
+   "ev": 61.9,
+   "ev_parts": {
+    "amount": 28.8,
+    "odds": 16.7,
+    "match": 6.6,
+    "effort": 9.7
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "seoulmetro-care-survey-2026",
+   "title": "따뜻한 서울 지하철을 위한 「교통약자 배려문화 및 임산부 배려석」 설문조사",
+   "org": "서울교통공사",
+   "cat": "free",
+   "field": "교통·설문",
+   "deadline": "2026-12-20T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "올리브영 기프티콘 5,000원 50명",
+   "prize_total": 250000,
+   "winners": 50,
+   "condition": "네이버폼(로그인 불필요). 14문항 설문, 연락처 입력. ✔ 12/18 16:01 제출 완료.",
+   "url": "https://form.naver.com/response/ILvbAn4zlZu",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 61.9,
+   "ev_parts": {
+    "amount": 27.8,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -3230,9 +3590,9 @@
    "ev": 61.3,
    "ev_parts": {
     "amount": 29.3,
-    "effort": 9.8,
+    "odds": 17.7,
     "match": 4.4,
-    "odds": 17.7
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -3260,9 +3620,9 @@
    "ev": 61.2,
    "ev_parts": {
     "amount": 28.4,
-    "effort": 9.9,
+    "odds": 9.7,
     "match": 13.2,
-    "odds": 9.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3290,9 +3650,9 @@
    "ev": 61.0,
    "ev_parts": {
     "amount": 27.5,
-    "effort": 9.9,
+    "odds": 17.0,
     "match": 6.6,
-    "odds": 17.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -3320,9 +3680,9 @@
    "ev": 61.0,
    "ev_parts": {
     "amount": 29.5,
-    "effort": 9.9,
+    "odds": 15.0,
     "match": 6.6,
-    "odds": 15.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3350,12 +3710,42 @@
    "ev": 61.0,
    "ev_parts": {
     "amount": 28.5,
-    "effort": 9.9,
+    "odds": 11.6,
     "match": 11.0,
-    "odds": 11.6
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "mois-earthquake-quiz-2026-12",
+   "title": "2026 지진안전 누리집 12월 퀴즈 EVENT",
+   "org": "행정안전부",
+   "cat": "free",
+   "field": "재난안전·퀴즈",
+   "deadline": "2026-12-22T23:59",
+   "announce": "2026-12-24",
+   "announce_note": "지진안전 누리집 공지",
+   "prize": "모바일 상품권 5,000원 30명",
+   "prize_total": 150000,
+   "winners": 30,
+   "condition": "구글폼(로그인 불필요). OX 3문항(정답 O·X·O), 이름·연락처·동의. ✔ 12/18 15:38 제출 완료.",
+   "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
+   "effort": 2,
+   "match": 0.4,
+   "ev": 60.8,
+   "ev_parts": {
+    "amount": 26.6,
+    "odds": 15.5,
+    "match": 8.8,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -3380,9 +3770,9 @@
    "ev": 60.7,
    "ev_parts": {
     "amount": 26.6,
-    "effort": 9.8,
+    "odds": 15.5,
     "match": 8.8,
-    "odds": 15.5
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -3410,9 +3800,9 @@
    "ev": 60.3,
    "ev_parts": {
     "amount": 27.6,
-    "effort": 9.8,
+    "odds": 18.5,
     "match": 4.4,
-    "odds": 18.5
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -3440,12 +3830,42 @@
    "ev": 60.2,
    "ev_parts": {
     "amount": 28.9,
-    "effort": 9.9,
+    "odds": 17.0,
     "match": 4.4,
-    "odds": 17.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-16",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "nps-webzine-206-ox-quiz-2026",
+   "title": "<내 곁에 국민연금> 2026년 하반기호 OX 퀴즈",
+   "org": "국민연금공단",
+   "cat": "free",
+   "field": "연금·퀴즈",
+   "deadline": "2026-12-25T23:30",
+   "announce": "2026-12-31",
+   "announce_note": "",
+   "prize": "편의점 기프티콘 1만원 15명",
+   "prize_total": 150000,
+   "winners": 15,
+   "condition": "네이버폼(로그인 불필요). OX 3문항 정답 O·O·O, 이름·연락처·이메일·동의. ✔ 12/18 15:49 제출 완료.",
+   "url": "https://form.naver.com/response/GPydxAZDVPH",
+   "effort": 3,
+   "match": 0.5,
+   "ev": 60.0,
+   "ev_parts": {
+    "amount": 26.6,
+    "odds": 12.5,
+    "match": 11.0,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -3470,9 +3890,9 @@
    "ev": 59.6,
    "ev_parts": {
     "amount": 25.7,
-    "effort": 9.6,
+    "odds": 17.7,
     "match": 6.6,
-    "odds": 17.7
+    "effort": 9.6
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3500,9 +3920,9 @@
    "ev": 59.4,
    "ev_parts": {
     "amount": 27.5,
-    "effort": 9.9,
+    "odds": 17.6,
     "match": 4.4,
-    "odds": 17.6
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -3530,12 +3950,42 @@
    "ev": 59.3,
    "ev_parts": {
     "amount": 31.3,
-    "effort": 6.0,
+    "odds": 0.0,
     "match": 22.0,
-    "odds": 0.0
+    "effort": 6.0
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "komir-mining-quiz-2026",
+   "title": "광업인의 날 제정 기념 ‘도전! 광업 골든벨’ 퀴즈",
+   "org": "한국광해광업공단",
+   "cat": "free",
+   "field": "자원·퀴즈",
+   "deadline": "2026-12-18T23:59",
+   "announce": "",
+   "announce_note": "당첨자 개별 연락",
+   "prize": "커피 쿠폰 1만원 25명",
+   "prize_total": 250000,
+   "winners": 25,
+   "condition": "구글폼(로그인 불필요). 정답: 1) O 2) X 3) 석회석 4) 핵심광물 5) 광업법. ✔ 12/18 15:26 제출 완료.",
+   "url": "https://forms.gle/hfq8ZMkPV4eq1f8r6",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 58.9,
+   "ev_parts": {
+    "amount": 27.8,
+    "odds": 14.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -3560,9 +4010,9 @@
    "ev": 58.2,
    "ev_parts": {
     "amount": 27.3,
-    "effort": 9.8,
+    "odds": 16.7,
     "match": 4.4,
-    "odds": 16.7
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -3590,9 +4040,9 @@
    "ev": 58.2,
    "ev_parts": {
     "amount": 26.4,
-    "effort": 9.7,
+    "odds": 15.5,
     "match": 6.6,
-    "odds": 15.5
+    "effort": 9.7
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3620,9 +4070,9 @@
    "ev": 58.1,
    "ev_parts": {
     "amount": 26.4,
-    "effort": 9.8,
+    "odds": 15.3,
     "match": 6.6,
-    "odds": 15.3
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -3650,9 +4100,9 @@
    "ev": 58.1,
    "ev_parts": {
     "amount": 26.6,
-    "effort": 9.9,
+    "odds": 6.2,
     "match": 15.4,
-    "odds": 6.2
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3680,9 +4130,9 @@
    "ev": 57.4,
    "ev_parts": {
     "amount": 25.7,
-    "effort": 9.9,
+    "odds": 10.8,
     "match": 11.0,
-    "odds": 10.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -3710,9 +4160,9 @@
    "ev": 57.3,
    "ev_parts": {
     "amount": 29.7,
-    "effort": 9.9,
+    "odds": 4.5,
     "match": 13.2,
-    "odds": 4.5
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -3740,12 +4190,42 @@
    "ev": 57.1,
    "ev_parts": {
     "amount": 26.2,
-    "effort": 9.6,
+    "odds": 14.7,
     "match": 6.6,
-    "odds": 14.7
+    "effort": 9.6
    },
    "checked": 1,
    "checked_at": "2026-12-17",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "korail-webzine-ox-quiz-2026",
+   "title": "국가철도공단 웹진 <철길로 미래로> 11+12월호 OX 퀴즈",
+   "org": "국가철도공단",
+   "cat": "auth",
+   "field": "철도·퀴즈",
+   "deadline": "2026-12-31T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "네이버페이 2만원 10명",
+   "prize_total": 200000,
+   "winners": 10,
+   "condition": "보류 — 5문항 OX 퀴즈 정답 입력 후 5자리 숫자 보안문자(캡차) 입력이 필수라 자동 제출 불가. 정답 X·O·X·O·X.",
+   "url": "https://kr.enewsstory.com/131/sub3_7.html",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 56.8,
+   "ev_parts": {
+    "amount": 27.3,
+    "odds": 10.8,
+    "match": 8.8,
+    "effort": 9.9
+   },
+   "checked": 0,
+   "checked_at": null,
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -3770,9 +4250,9 @@
    "ev": 56.6,
    "ev_parts": {
     "amount": 27.0,
-    "effort": 9.8,
+    "odds": 15.5,
     "match": 4.4,
-    "odds": 15.5
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -3800,9 +4280,9 @@
    "ev": 54.4,
    "ev_parts": {
     "amount": 26.5,
-    "effort": 9.8,
+    "odds": 11.5,
     "match": 6.6,
-    "odds": 11.5
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -3830,9 +4310,9 @@
    "ev": 54.3,
    "ev_parts": {
     "amount": 26.8,
-    "effort": 9.8,
+    "odds": 4.5,
     "match": 13.2,
-    "odds": 4.5
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3860,9 +4340,9 @@
    "ev": 53.7,
    "ev_parts": {
     "amount": 25.7,
-    "effort": 9.9,
+    "odds": 13.7,
     "match": 4.4,
-    "odds": 13.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -3890,9 +4370,9 @@
    "ev": 53.5,
    "ev_parts": {
     "amount": 25.5,
-    "effort": 9.9,
+    "odds": 13.7,
     "match": 4.4,
-    "odds": 13.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -3920,9 +4400,9 @@
    "ev": 53.3,
    "ev_parts": {
     "amount": 23.9,
-    "effort": 9.8,
+    "odds": 10.8,
     "match": 8.8,
-    "odds": 10.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -3950,9 +4430,9 @@
    "ev": 52.7,
    "ev_parts": {
     "amount": 25.5,
-    "effort": 9.8,
+    "odds": 10.8,
     "match": 6.6,
-    "odds": 10.8
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -3980,12 +4460,42 @@
    "ev": 52.6,
    "ev_parts": {
     "amount": 27.8,
-    "effort": 9.9,
+    "odds": 8.3,
     "match": 6.6,
-    "odds": 8.3
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "daegu-quiz-383-2026",
+   "title": "대구광역시 금주의 퀴즈 제383회",
+   "org": "대구광역시",
+   "cat": "free",
+   "field": "지자체·퀴즈",
+   "deadline": "2026-12-20T23:59",
+   "announce": "2026-12-21",
+   "announce_note": "",
+   "prize": "모바일 상품권 5,000원 10명",
+   "prize_total": 50000,
+   "winners": 10,
+   "condition": "무인증 퀴즈(정답 '핫'). 타지역 '기타' 선택 후 부산 입력. ✔ 12/18 15:07 제출 완료.",
+   "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
+   "effort": 2,
+   "match": 0.3,
+   "ev": 51.5,
+   "ev_parts": {
+    "amount": 24.2,
+    "odds": 10.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -4010,9 +4520,9 @@
    "ev": 51.4,
    "ev_parts": {
     "amount": 29.7,
-    "effort": 9.9,
+    "odds": 7.4,
     "match": 4.4,
-    "odds": 7.4
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -4040,9 +4550,9 @@
    "ev": 49.3,
    "ev_parts": {
     "amount": 24.2,
-    "effort": 9.9,
+    "odds": 10.8,
     "match": 4.4,
-    "odds": 10.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4070,9 +4580,9 @@
    "ev": 48.8,
    "ev_parts": {
     "amount": 24.2,
-    "effort": 9.9,
+    "odds": 10.3,
     "match": 4.4,
-    "odds": 10.3
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4100,9 +4610,9 @@
    "ev": 48.1,
    "ev_parts": {
     "amount": 25.7,
-    "effort": 9.8,
+    "odds": 1.6,
     "match": 11.0,
-    "odds": 1.6
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -4130,9 +4640,9 @@
    "ev": 45.6,
    "ev_parts": {
     "amount": 29.1,
-    "effort": 9.9,
+    "odds": 0.0,
     "match": 6.6,
-    "odds": 0.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-13",
@@ -4160,9 +4670,39 @@
    "ev": 44.3,
    "ev_parts": {
     "amount": 30.9,
-    "effort": 9.0,
+    "odds": 0.0,
     "match": 4.4,
-    "odds": 0.0
+    "effort": 9.0
+   },
+   "checked": 0,
+   "checked_at": null,
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "mediastat-ox-quiz-2026-12",
+   "title": "방송통계포털 12월 OX 퀴즈 이벤트",
+   "org": "방송미디어통신위원회·정보통신정책연구원",
+   "cat": "auth",
+   "field": "방송·퀴즈",
+   "deadline": "2026-12-21T23:59",
+   "announce": "2026-12-23",
+   "announce_note": "",
+   "prize": "상품권·치킨·커피 기프티콘 204명(가액 미공지)",
+   "prize_total": 0,
+   "winners": 204,
+   "condition": "보류 — 자동화 프로그램 접속 차단(대리 응모 금지 안내 페이지). 본인이 직접 응모 필요. 정답 O.",
+   "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+   "effort": 2,
+   "match": 0.4,
+   "ev": 42.7,
+   "ev_parts": {
+    "amount": 0,
+    "odds": 24.0,
+    "match": 8.8,
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4190,9 +4730,9 @@
    "ev": 40.4,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 23.9,
     "match": 6.6,
-    "odds": 23.9
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-18",
@@ -4220,9 +4760,9 @@
    "ev": 37.3,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 20.8,
     "match": 6.6,
-    "odds": 20.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4250,9 +4790,9 @@
    "ev": 34.2,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 6.6,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -4280,9 +4820,9 @@
    "ev": 34.2,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 6.6,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4310,9 +4850,9 @@
    "ev": 34.2,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 17.7,
     "match": 6.6,
-    "odds": 17.7
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4340,9 +4880,9 @@
    "ev": 34.1,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.8,
+    "odds": 15.5,
     "match": 8.8,
-    "odds": 15.5
+    "effort": 9.8
    },
    "checked": 1,
    "checked_at": "2026-12-17",
@@ -4370,9 +4910,9 @@
    "ev": 34.1,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.8,
+    "odds": 17.7,
     "match": 6.6,
-    "odds": 17.7
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -4400,12 +4940,42 @@
    "ev": 34.1,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.8,
+    "odds": 17.7,
     "match": 6.6,
-    "odds": 17.7
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "nps-webzine-206-cho-quiz-2026",
+   "title": "<내 곁에 국민연금> 2026년 하반기호 초성 퀴즈",
+   "org": "국민연금공단",
+   "cat": "free",
+   "field": "연금·퀴즈",
+   "deadline": "2026-12-25T23:30",
+   "announce": "2026-12-31",
+   "announce_note": "",
+   "prize": "커피 기프티콘 15명(가액 미공지)",
+   "prize_total": 0,
+   "winners": 15,
+   "condition": "네이버폼(로그인 불필요). 초성 퀴즈 정답 '치매안심 재산관리서비스'. ✔ 12/18 15:51 제출 완료.",
+   "url": "https://form.naver.com/response/85CTF0wqK8r",
+   "effort": 3,
+   "match": 0.5,
+   "ev": 33.4,
+   "ev_parts": {
+    "amount": 0,
+    "odds": 12.5,
+    "match": 11.0,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -4430,9 +5000,9 @@
    "ev": 33.1,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 16.6,
     "match": 6.6,
-    "odds": 16.6
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-16",
@@ -4460,12 +5030,42 @@
    "ev": 31.1,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 16.8,
     "match": 4.4,
-    "odds": 16.8
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "seoul-council-webzine-quiz-2026",
+   "title": "월간 <서울의회> 독자 이벤트 — 낱말퀴즈 (vol.290)",
+   "org": "서울특별시의회",
+   "cat": "free",
+   "field": "지방의회·퀴즈",
+   "deadline": "2026-12-30T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 10명(가액 미공지)",
+   "prize_total": 0,
+   "winners": 10,
+   "condition": "무인증 웹 폼(이름·연락처·동의). 정답: 가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력. ✔ 12/18 15:05 제출 완료.",
+   "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+   "effort": 3,
+   "match": 0.4,
+   "ev": 29.5,
+   "ev_parts": {
+    "amount": 0,
+    "odds": 10.8,
+    "match": 8.8,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
@@ -4490,9 +5090,9 @@
    "ev": 28.2,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 0.0,
+    "odds": 6.2,
     "match": 22.0,
-    "odds": 6.2
+    "effort": 0.0
    },
    "checked": 0,
    "checked_at": null,
@@ -4520,9 +5120,9 @@
    "ev": 20.9,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 0.0,
     "match": 11.0,
-    "odds": 0.0
+    "effort": 9.9
    },
    "checked": 0,
    "checked_at": null,
@@ -4550,9 +5150,9 @@
    "ev": 20.8,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.8,
+    "odds": 0.0,
     "match": 11.0,
-    "odds": 0.0
+    "effort": 9.8
    },
    "checked": 0,
    "checked_at": null,
@@ -4580,12 +5180,72 @@
    "ev": 16.5,
    "ev_parts": {
     "amount": 0.0,
-    "effort": 9.9,
+    "odds": 0.0,
     "match": 6.6,
-    "odds": 0.0
+    "effort": 9.9
    },
    "checked": 1,
    "checked_at": "2026-12-17",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "seocho-stat-quiz-2026-12",
+   "title": "2026년 12월호 서초구 통계 퀴즈",
+   "org": "서초여성가족플라자 잠원센터",
+   "cat": "free",
+   "field": "지자체·퀴즈",
+   "deadline": "2026-12-18T23:59",
+   "announce": "2026-12-21",
+   "announce_note": "문자 개별 안내",
+   "prize": "커피 기프티콘(당첨 인원 미공지)",
+   "prize_total": 0,
+   "winners": 0,
+   "condition": "네이버폼(로그인 불필요). OX 2문항 정답 O·X, 이름·연락처·동의. 폼은 12/19 0시 마감. ✔ 12/18 15:15 제출 완료.",
+   "url": "https://form.naver.com/response/85YnVNpouhk",
+   "effort": 3,
+   "match": 0.3,
+   "ev": 16.5,
+   "ev_parts": {
+    "amount": 0,
+    "odds": 0,
+    "match": 6.6,
+    "effort": 9.9
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
+   "won": 0,
+   "lost": 0,
+   "lost_note": null,
+   "result_checked_at": null
+  },
+  {
+   "id": "gwangmyeong-homepage-survey-2026",
+   "title": "2026년 광명시 대표홈페이지 만족도 조사",
+   "org": "경기도 광명시",
+   "cat": "free",
+   "field": "지자체·설문",
+   "deadline": "2026-12-24T23:59",
+   "announce": "",
+   "announce_note": "공고에서 확인 필요",
+   "prize": "공고에서 확인 필요",
+   "prize_total": 0,
+   "winners": 0,
+   "condition": "네이버폼(로그인 불필요). 23문항 설문, 이름·연락처·동의. ✔ 12/18 15:59 제출 완료. 경품·마감은 공고에서 확인 필요.",
+   "url": "https://form.naver.com/response/1IPjRH3zNb5",
+   "effort": 5,
+   "match": 0.3,
+   "ev": 16.4,
+   "ev_parts": {
+    "amount": 0,
+    "odds": 0,
+    "match": 6.6,
+    "effort": 9.8
+   },
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
