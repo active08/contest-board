@@ -4194,8 +4194,8 @@
     "match": 6.6,
     "odds": 23.9
    },
-   "checked": 0,
-   "checked_at": null,
+   "checked": 1,
+   "checked_at": "2026-12-18",
    "won": 0,
    "lost": 0,
    "lost_note": null,
