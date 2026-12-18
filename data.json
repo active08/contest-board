@@ -1188,7 +1188,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 75.4,
-   "ev_parts": "{\"amount\": 33.3, \"odds\": 25.7, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 33.3,
+    "odds": 25.7,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -1333,7 +1338,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 74.2,
-   "ev_parts": "{\"amount\": 32.9, \"odds\": 24.9, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 32.9,
+    "odds": 24.9,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -2708,7 +2718,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 66.6,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-18",
    "won": 0,
@@ -3393,7 +3408,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 63.5,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-18",
    "won": 0,
@@ -3748,7 +3768,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 61.1,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -5183,7 +5208,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 30.2,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 13.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 13.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -5268,7 +5298,12 @@
    "effort": 180,
    "match": 1.0,
    "ev": 26.0,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 22.0, \"effort\": 4.0}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 22.0,
+    "effort": 4.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
