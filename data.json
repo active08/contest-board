@@ -2307,9 +2307,9 @@
    "checked": 1,
    "checked_at": "2026-12-13",
    "won": 0,
-   "lost": 0,
-   "lost_note": null,
-   "result_checked_at": null
+   "lost": 1,
+   "lost_note": "2026-12-18 지역문화포털 공지사항(nttId=225) 110명 명단 내 6468 없음 (조*훈 7976만 있음)",
+   "result_checked_at": "2026-12-18"
   },
   {
    "id": "busan-knn-ai-video",
