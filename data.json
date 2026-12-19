@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19T12:04:37+09:00",
+ "as_of": "2026-12-19T12:16:16+09:00",
  "events": [
   {
    "id": "kbri-bioethics-survey",
@@ -477,9 +477,9 @@
    "checked": 1,
    "checked_at": "2026-12-15",
    "won": 0,
-   "lost": 0,
-   "lost_note": null,
-   "result_checked_at": null
+   "lost": 1,
+   "lost_note": "2026-12-18 @bsbukgu_insta 당첨자 200명 명단(https://www.instagram.com/p/DhF3PqYj1HF/) 대조 — 조○훈/6468 없음",
+   "result_checked_at": "2026-12-19"
   },
   {
    "id": "kofst",
