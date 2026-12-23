@@ -2838,7 +2838,12 @@
    "effort": 10,
    "match": 0.2,
    "ev": 75.4,
-   "ev_parts": "{\"amount\": 33.3, \"odds\": 28.0, \"match\": 4.4, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 33.3,
+    "odds": 28.0,
+    "match": 4.4,
+    "effort": 9.7
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -4852,9 +4857,9 @@
    "checked": 1,
    "checked_at": "2026-12-18",
    "won": 0,
-   "lost": 0,
-   "lost_note": null,
-   "result_checked_at": null
+   "lost": 1,
+   "lost_note": "2026-12-23 경기도농수산진흥원 카카오채널 당첨자 발표 이미지 50명(뒷자리 4자리 10행×5열) 전수 대조: 6468 없음",
+   "result_checked_at": "2026-12-23"
   },
   {
    "id": "thesool-survey-2026",
@@ -7093,7 +7098,12 @@
    "effort": 6,
    "match": 0.3,
    "ev": 55.6,
-   "ev_parts": "{\"amount\": 25.5, \"odds\": 13.7, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 25.5,
+    "odds": 13.7,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7118,7 +7128,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 69.6,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 23.9, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 23.9,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7143,7 +7158,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 70.6,
-   "ev_parts": "{\"amount\": 31.1, \"odds\": 23.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 31.1,
+    "odds": 23.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7168,7 +7188,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 70.1,
-   "ev_parts": "{\"amount\": 30.6, \"odds\": 23.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 30.6,
+    "odds": 23.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7193,7 +7218,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 70.5,
-   "ev_parts": "{\"amount\": 31.0, \"odds\": 23.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 31.0,
+    "odds": 23.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7218,7 +7248,12 @@
    "effort": 5,
    "match": 0.25,
    "ev": 50.3,
-   "ev_parts": "{\"amount\": 24.2, \"odds\": 10.8, \"match\": 5.5, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 24.2,
+    "odds": 10.8,
+    "match": 5.5,
+    "effort": 9.8
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7243,7 +7278,12 @@
    "effort": 10,
    "match": 0.25,
    "ev": 15.2,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 5.5, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 5.5,
+    "effort": 9.7
+   },
    "checked": 1,
    "checked_at": "2026-12-19",
    "won": 0,
@@ -7268,7 +7308,12 @@
    "effort": 5,
    "match": 0.4,
    "ev": 78.7,
-   "ev_parts": "{\"amount\": 33.7, \"odds\": 26.4, \"match\": 8.8, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 33.7,
+    "odds": 26.4,
+    "match": 8.8,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7293,7 +7338,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 60.2,
-   "ev_parts": "{\"amount\": 27.0, \"odds\": 16.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.0,
+    "odds": 16.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7318,7 +7368,12 @@
    "effort": 8,
    "match": 0.25,
    "ev": 58.7,
-   "ev_parts": "{\"amount\": 29.7, \"odds\": 13.7, \"match\": 5.5, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 29.7,
+    "odds": 13.7,
+    "match": 5.5,
+    "effort": 9.7
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -7343,7 +7398,12 @@
    "effort": 7,
    "match": 0.25,
    "ev": 65.1,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 20.8, \"match\": 5.5, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 20.8,
+    "match": 5.5,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7368,7 +7428,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 31.9,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7393,7 +7458,12 @@
    "effort": 5,
    "match": 0.25,
    "ev": 60.0,
-   "ev_parts": "{\"amount\": 27.0, \"odds\": 17.7, \"match\": 5.5, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 27.0,
+    "odds": 17.7,
+    "match": 5.5,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7418,7 +7488,12 @@
    "effort": 3,
    "match": 0.25,
    "ev": 36.2,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 20.8, \"match\": 5.5, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 20.8,
+    "match": 5.5,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7443,7 +7518,12 @@
    "effort": 4,
    "match": 0.25,
    "ev": 59.0,
-   "ev_parts": "{\"amount\": 28.2, \"odds\": 15.5, \"match\": 5.5, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.2,
+    "odds": 15.5,
+    "match": 5.5,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7468,7 +7548,12 @@
    "effort": 7,
    "match": 0.2,
    "ev": 62.7,
-   "ev_parts": "{\"amount\": 30.9, \"odds\": 17.7, \"match\": 4.4, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.9,
+    "odds": 17.7,
+    "match": 4.4,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7493,7 +7578,12 @@
    "effort": 7,
    "match": 0.2,
    "ev": 64.0,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 20.8, \"match\": 4.4, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 20.8,
+    "match": 4.4,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7518,7 +7608,12 @@
    "effort": 8,
    "match": 0.25,
    "ev": 65.3,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 20.8, \"match\": 5.5, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 5.5,
+    "effort": 9.7
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -7543,7 +7638,12 @@
    "effort": 8,
    "match": 0.3,
    "ev": 77.5,
-   "ev_parts": "{\"amount\": 33.2, \"odds\": 28.0, \"match\": 6.6, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 33.2,
+    "odds": 28.0,
+    "match": 6.6,
+    "effort": 9.7
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -7568,7 +7668,12 @@
    "effort": 10,
    "match": 0.3,
    "ev": 16.3,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.7
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8253,7 +8358,12 @@
    "effort": 3,
    "match": 0.4,
    "ev": 59.7,
-   "ev_parts": "{\"amount\": 27.3, \"odds\": 13.7, \"match\": 8.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.3,
+    "odds": 13.7,
+    "match": 8.8,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -8278,7 +8388,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 16.5,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -8303,7 +8418,12 @@
    "effort": 3,
    "match": 0.8,
    "ev": 72.1,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 15.5, \"match\": 17.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 15.5,
+    "match": 17.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -8328,7 +8448,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 58.8,
-   "ev_parts": "{\"amount\": 28.2, \"odds\": 14.1, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.2,
+    "odds": 14.1,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -8353,7 +8478,12 @@
    "effort": 6,
    "match": 0.5,
    "ev": 65.2,
-   "ev_parts": "{\"amount\": 30.7, \"odds\": 13.7, \"match\": 11.0, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.7,
+    "odds": 13.7,
+    "match": 11.0,
+    "effort": 9.8
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -8378,7 +8508,12 @@
    "effort": 8,
    "match": 0.3,
    "ev": 58.4,
-   "ev_parts": "{\"amount\": 26.6, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 26.6,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.7
+   },
    "checked": 1,
    "checked_at": "2026-12-20",
    "won": 0,
@@ -8403,7 +8538,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 68.2,
-   "ev_parts": "{\"amount\": 30.9, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 30.9,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8428,7 +8568,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 66.4,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8453,7 +8598,12 @@
    "effort": 5,
    "match": 0.2,
    "ev": 52.5,
-   "ev_parts": "{\"amount\": 24.6, \"odds\": 13.7, \"match\": 4.4, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 24.6,
+    "odds": 13.7,
+    "match": 4.4,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8478,7 +8628,12 @@
    "effort": 4,
    "match": 0.2,
    "ev": 61.3,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 17.7, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 17.7,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8503,7 +8658,12 @@
    "effort": 5,
    "match": 0.4,
    "ev": 67.4,
-   "ev_parts": "{\"amount\": 29.9, \"odds\": 18.9, \"match\": 8.8, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.9,
+    "odds": 18.9,
+    "match": 8.8,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8528,7 +8688,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 63.5,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8553,7 +8718,12 @@
    "effort": 600,
    "match": 1.0,
    "ev": 62.0,
-   "ev_parts": "{\"amount\": 33.8, \"odds\": 6.2, \"match\": 22.0, \"effort\": 0.0}",
+   "ev_parts": {
+    "amount": 33.8,
+    "odds": 6.2,
+    "match": 22.0,
+    "effort": 0.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8578,7 +8748,12 @@
    "effort": 480,
    "match": 1.0,
    "ev": 76.3,
-   "ev_parts": "{\"amount\": 39.6, \"odds\": 14.7, \"match\": 22.0, \"effort\": 0.0}",
+   "ev_parts": {
+    "amount": 39.6,
+    "odds": 14.7,
+    "match": 22.0,
+    "effort": 0.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8603,7 +8778,12 @@
    "effort": 180,
    "match": 1.0,
    "ev": 71.7,
-   "ev_parts": "{\"amount\": 34.5, \"odds\": 11.2, \"match\": 22.0, \"effort\": 4.0}",
+   "ev_parts": {
+    "amount": 34.5,
+    "odds": 11.2,
+    "match": 22.0,
+    "effort": 4.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8628,7 +8808,12 @@
    "effort": 900,
    "match": 1.0,
    "ev": 70.5,
-   "ev_parts": "{\"amount\": 36.0, \"odds\": 12.5, \"match\": 22.0, \"effort\": 0.0}",
+   "ev_parts": {
+    "amount": 36.0,
+    "odds": 12.5,
+    "match": 22.0,
+    "effort": 0.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -8653,7 +8838,12 @@
    "effort": 360,
    "match": 1.0,
    "ev": 67.9,
-   "ev_parts": "{\"amount\": 36.0, \"odds\": 9.9, \"match\": 22.0, \"effort\": 0.0}",
+   "ev_parts": {
+    "amount": 36.0,
+    "odds": 9.9,
+    "match": 22.0,
+    "effort": 0.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -9728,7 +9918,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 63.5,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-22",
    "won": 0,
@@ -10023,7 +10218,12 @@
    "effort": 1,
    "match": 0.4,
    "ev": 55.3,
-   "ev_parts": "{\"amount\": 25.7, \"odds\": 10.8, \"match\": 8.8, \"effort\": 10.0}",
+   "ev_parts": {
+    "amount": 25.7,
+    "odds": 10.8,
+    "match": 8.8,
+    "effort": 10.0
+   },
    "checked": 1,
    "checked_at": "2026-12-21",
    "won": 0,
@@ -10048,7 +10248,12 @@
    "effort": 3,
    "match": 0.4,
    "ev": 67.7,
-   "ev_parts": "{\"amount\": 28.2, \"odds\": 20.8, \"match\": 8.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.2,
+    "odds": 20.8,
+    "match": 8.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10073,7 +10278,12 @@
    "effort": 3,
    "match": 0.9,
    "ev": 70.7,
-   "ev_parts": "{\"amount\": 27.3, \"odds\": 13.7, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.3,
+    "odds": 13.7,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10098,7 +10308,12 @@
    "effort": 4,
    "match": 0.5,
    "ev": 55.9,
-   "ev_parts": "{\"amount\": 24.2, \"odds\": 10.8, \"match\": 11.0, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 24.2,
+    "odds": 10.8,
+    "match": 11.0,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10123,7 +10338,12 @@
    "effort": 3,
    "match": 0.9,
    "ev": 55.4,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 25.7, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 25.7,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10148,7 +10368,12 @@
    "effort": 3,
    "match": 0.8,
    "ev": 64.0,
-   "ev_parts": "{\"amount\": 25.7, \"odds\": 10.8, \"match\": 17.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 25.7,
+    "odds": 10.8,
+    "match": 17.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10173,7 +10398,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 55.7,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 9.9, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 9.9,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10198,7 +10428,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 78.5,
-   "ev_parts": "{\"amount\": 34.0, \"odds\": 28.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 34.0,
+    "odds": 28.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10223,7 +10458,12 @@
    "effort": 3,
    "match": 0.2,
    "ev": 67.8,
-   "ev_parts": "{\"amount\": 32.7, \"odds\": 20.8, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 32.7,
+    "odds": 20.8,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10248,7 +10488,12 @@
    "effort": 3,
    "match": 0.2,
    "ev": 58.0,
-   "ev_parts": "{\"amount\": 28.2, \"odds\": 15.5, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.2,
+    "odds": 15.5,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10273,7 +10518,12 @@
    "effort": 3,
    "match": 0.2,
    "ev": 51.7,
-   "ev_parts": "{\"amount\": 23.7, \"odds\": 13.7, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 23.7,
+    "odds": 13.7,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10298,7 +10548,12 @@
    "effort": 3,
    "match": 0.9,
    "ev": 57.4,
-   "ev_parts": "{\"amount\": 21.5, \"odds\": 6.2, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 21.5,
+    "odds": 6.2,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10323,7 +10578,12 @@
    "effort": 3,
    "match": 0.2,
    "ev": 49.7,
-   "ev_parts": "{\"amount\": 24.6, \"odds\": 10.8, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 24.6,
+    "odds": 10.8,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10348,7 +10608,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 64.4,
-   "ev_parts": "{\"amount\": 30.2, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 30.2,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10373,7 +10638,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 27.3,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 10.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 10.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10398,7 +10668,12 @@
    "effort": 180,
    "match": 1.0,
    "ev": 73.9,
-   "ev_parts": "{\"amount\": 37.5, \"odds\": 10.4, \"match\": 22.0, \"effort\": 4.0}",
+   "ev_parts": {
+    "amount": 37.5,
+    "odds": 10.4,
+    "match": 22.0,
+    "effort": 4.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10423,7 +10698,12 @@
    "effort": 240,
    "match": 1.0,
    "ev": 77.4,
-   "ev_parts": "{\"amount\": 37.7, \"odds\": 15.7, \"match\": 22.0, \"effort\": 2.0}",
+   "ev_parts": {
+    "amount": 37.7,
+    "odds": 15.7,
+    "match": 22.0,
+    "effort": 2.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10448,7 +10728,12 @@
    "effort": 1,
    "match": 0.3,
    "ev": 66.4,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 20.8, \"match\": 6.6, \"effort\": 10.0}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 10.0
+   },
    "checked": 1,
    "checked_at": "2026-12-22",
    "won": 0,
@@ -10473,7 +10758,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 66.6,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 1,
    "checked_at": "2026-12-22",
    "won": 0,
@@ -10498,7 +10788,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 64.7,
-   "ev_parts": "{\"amount\": 27.9, \"odds\": 20.3, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.9,
+    "odds": 20.3,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10523,7 +10818,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 47.2,
-   "ev_parts": "{\"amount\": 22.6, \"odds\": 8.1, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 22.6,
+    "odds": 8.1,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10548,7 +10848,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 56.9,
-   "ev_parts": "{\"amount\": 27.9, \"odds\": 12.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.9,
+    "odds": 12.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10573,7 +10878,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 61.0,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10598,7 +10908,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 57.5,
-   "ev_parts": "{\"amount\": 27.3, \"odds\": 13.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.3,
+    "odds": 13.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10623,7 +10938,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 47.8,
-   "ev_parts": "{\"amount\": 25.1, \"odds\": 6.2, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 25.1,
+    "odds": 6.2,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10648,7 +10968,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 71.1,
-   "ev_parts": "{\"amount\": 30.7, \"odds\": 23.9, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.7,
+    "odds": 23.9,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10673,7 +10998,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 75.7,
-   "ev_parts": "{\"amount\": 38.5, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 38.5,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10698,7 +11028,12 @@
    "effort": 3,
    "match": 0.2,
    "ev": 53.1,
-   "ev_parts": "{\"amount\": 28.0, \"odds\": 10.8, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.0,
+    "odds": 10.8,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10723,7 +11058,12 @@
    "effort": 3,
    "match": 0.2,
    "ev": 32.0,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 17.7, \"match\": 4.4, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 17.7,
+    "match": 4.4,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10748,7 +11088,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 49.4,
-   "ev_parts": "{\"amount\": 26.6, \"odds\": 6.2, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 26.6,
+    "odds": 6.2,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10773,7 +11118,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 65.1,
-   "ev_parts": "{\"amount\": 29.8, \"odds\": 18.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.8,
+    "odds": 18.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10798,7 +11148,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 56.8,
-   "ev_parts": "{\"amount\": 27.8, \"odds\": 12.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.8,
+    "odds": 12.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10823,7 +11178,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 66.6,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10848,7 +11208,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 19.7,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 3.1, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 3.1,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10873,7 +11238,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 16.5,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10898,7 +11268,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 55.9,
-   "ev_parts": "{\"amount\": 25.7, \"odds\": 13.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 25.7,
+    "odds": 13.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10923,7 +11298,12 @@
    "effort": 2,
    "match": 0.5,
    "ev": 70.8,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 20.8, \"match\": 11.0, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 20.8,
+    "match": 11.0,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10948,7 +11328,12 @@
    "effort": 180,
    "match": 1.0,
    "ev": 75.2,
-   "ev_parts": "{\"amount\": 35.5, \"odds\": 13.7, \"match\": 22.0, \"effort\": 4.0}",
+   "ev_parts": {
+    "amount": 35.5,
+    "odds": 13.7,
+    "match": 22.0,
+    "effort": 4.0
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10973,7 +11358,12 @@
    "effort": 10,
    "match": 1.0,
    "ev": 78.5,
-   "ev_parts": "{\"amount\": 36.0, \"odds\": 10.8, \"match\": 22.0, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 36.0,
+    "odds": 10.8,
+    "match": 22.0,
+    "effort": 9.7
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -10998,7 +11388,12 @@
    "effort": 10,
    "match": 0.3,
    "ev": 61.7,
-   "ev_parts": "{\"amount\": 27.8, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.7}",
+   "ev_parts": {
+    "amount": 27.8,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.7
+   },
    "checked": 1,
    "checked_at": "2026-12-22",
    "won": 0,
@@ -11023,7 +11418,12 @@
    "effort": 6,
    "match": 0.3,
    "ev": 16.4,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 1,
    "checked_at": "2026-12-22",
    "won": 0,
@@ -11048,7 +11448,12 @@
    "effort": 5,
    "match": 0.9,
    "ev": 74.8,
-   "ev_parts": "{\"amount\": 29.7, \"odds\": 15.5, \"match\": 19.8, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.7,
+    "odds": 15.5,
+    "match": 19.8,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11073,7 +11478,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 66.5,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11098,7 +11508,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 16.4,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11123,7 +11538,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 37.3,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11148,7 +11568,12 @@
    "effort": 2,
    "match": 0.3,
    "ev": 58.6,
-   "ev_parts": "{\"amount\": 26.6, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 26.6,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11173,7 +11598,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 62.0,
-   "ev_parts": "{\"amount\": 27.8, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.8,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11198,7 +11628,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 73.0,
-   "ev_parts": "{\"amount\": 32.4, \"odds\": 24.1, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 32.4,
+    "odds": 24.1,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11223,7 +11658,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 60.3,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 14.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 14.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11248,7 +11688,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 66.3,
-   "ev_parts": "{\"amount\": 29.1, \"odds\": 20.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.1,
+    "odds": 20.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11273,7 +11718,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 61.2,
-   "ev_parts": "{\"amount\": 28.5, \"odds\": 16.1, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.5,
+    "odds": 16.1,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11298,7 +11748,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 66.6,
-   "ev_parts": "{\"amount\": 30.4, \"odds\": 19.8, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.4,
+    "odds": 19.8,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11323,7 +11778,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 61.7,
-   "ev_parts": "{\"amount\": 27.5, \"odds\": 17.7, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 27.5,
+    "odds": 17.7,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11348,7 +11808,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 66.6,
-   "ev_parts": "{\"amount\": 30.7, \"odds\": 19.4, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.7,
+    "odds": 19.4,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11373,7 +11838,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 31.9,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11398,7 +11868,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 58.4,
-   "ev_parts": "{\"amount\": 26.4, \"odds\": 15.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 26.4,
+    "odds": 15.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11423,7 +11898,12 @@
    "effort": 5,
    "match": 0.8,
    "ev": 74.5,
-   "ev_parts": "{\"amount\": 30.4, \"odds\": 16.7, \"match\": 17.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.4,
+    "odds": 16.7,
+    "match": 17.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11448,7 +11928,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 38.4,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 22.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 22.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11473,7 +11958,12 @@
    "effort": 4,
    "match": 0.9,
    "ev": 79.8,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 20.8, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 20.8,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11498,7 +11988,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 51.2,
-   "ev_parts": "{\"amount\": 23.9, \"odds\": 10.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 23.9,
+    "odds": 10.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11523,7 +12018,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 29.0,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 12.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 12.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11548,7 +12048,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 51.5,
-   "ev_parts": "{\"amount\": 24.2, \"odds\": 10.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 24.2,
+    "odds": 10.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11573,7 +12078,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 26.4,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 9.9, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 9.9,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11598,7 +12108,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 57.0,
-   "ev_parts": "{\"amount\": 26.6, \"odds\": 13.9, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 26.6,
+    "odds": 13.9,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11623,7 +12138,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 27.3,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 10.8, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 10.8,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11648,7 +12168,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 67.7,
-   "ev_parts": "{\"amount\": 29.3, \"odds\": 22.0, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 29.3,
+    "odds": 22.0,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11673,7 +12198,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 54.7,
-   "ev_parts": "{\"amount\": 25.7, \"odds\": 12.5, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 25.7,
+    "odds": 12.5,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11698,7 +12228,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 32.9,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 16.4, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 16.4,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11723,7 +12258,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 60.5,
-   "ev_parts": "{\"amount\": 27.3, \"odds\": 16.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.3,
+    "odds": 16.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11748,7 +12288,12 @@
    "effort": 4,
    "match": 0.3,
    "ev": 60.8,
-   "ev_parts": "{\"amount\": 27.6, \"odds\": 16.7, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 27.6,
+    "odds": 16.7,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11773,7 +12318,12 @@
    "effort": 3,
    "match": 0.9,
    "ev": 72.2,
-   "ev_parts": "{\"amount\": 28.8, \"odds\": 13.7, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 28.8,
+    "odds": 13.7,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11798,7 +12348,12 @@
    "effort": 3,
    "match": 0.9,
    "ev": 75.2,
-   "ev_parts": "{\"amount\": 30.1, \"odds\": 15.5, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 30.1,
+    "odds": 15.5,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11823,7 +12378,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 16.4,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11848,7 +12408,12 @@
    "effort": 5,
    "match": 0.2,
    "ev": 31.0,
-   "ev_parts": "{\"amount\": 0.0, \"odds\": 16.7, \"match\": 4.4, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 0.0,
+    "odds": 16.7,
+    "match": 4.4,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11873,7 +12438,12 @@
    "effort": 15,
    "match": 0.4,
    "ev": 73.5,
-   "ev_parts": "{\"amount\": 30.7, \"odds\": 24.5, \"match\": 8.8, \"effort\": 9.5}",
+   "ev_parts": {
+    "amount": 30.7,
+    "odds": 24.5,
+    "match": 8.8,
+    "effort": 9.5
+   },
    "checked": 1,
    "checked_at": "2026-12-22",
    "won": 0,
@@ -11898,7 +12468,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 70.4,
-   "ev_parts": "{\"amount\": 32.7, \"odds\": 21.2, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 32.7,
+    "odds": 21.2,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11923,7 +12498,12 @@
    "effort": 3,
    "match": 0.9,
    "ev": 69.1,
-   "ev_parts": "{\"amount\": 25.7, \"odds\": 13.7, \"match\": 19.8, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 25.7,
+    "odds": 13.7,
+    "match": 19.8,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11948,7 +12528,12 @@
    "effort": 3,
    "match": 0.3,
    "ev": 39.5,
-   "ev_parts": "{\"amount\": 23.0, \"odds\": 0.0, \"match\": 6.6, \"effort\": 9.9}",
+   "ev_parts": {
+    "amount": 23.0,
+    "odds": 0.0,
+    "match": 6.6,
+    "effort": 9.9
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
@@ -11973,7 +12558,12 @@
    "effort": 5,
    "match": 0.3,
    "ev": 68.4,
-   "ev_parts": "{\"amount\": 30.4, \"odds\": 21.6, \"match\": 6.6, \"effort\": 9.8}",
+   "ev_parts": {
+    "amount": 30.4,
+    "odds": 21.6,
+    "match": 6.6,
+    "effort": 9.8
+   },
    "checked": 0,
    "checked_at": null,
    "won": 0,
