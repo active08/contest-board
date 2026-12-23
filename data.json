@@ -5187,9 +5187,9 @@
    "checked": 1,
    "checked_at": "2026-12-18",
    "won": 0,
-   "lost": 0,
-   "lost_note": null,
-   "result_checked_at": null
+   "lost": 1,
+   "lost_note": "2026-12-23 방송통계포털 EventWinnerDetail.html 204명(1·2·3위) 명단 대조: 조*훈/6468 없음(유사 조*영 6330·조*근 4293·조*아 1493·조*재 3766·조*규 5426·조*민 0970)",
+   "result_checked_at": "2026-12-23"
   },
   {
    "id": "korail-webzine-ox-quiz-2026",
