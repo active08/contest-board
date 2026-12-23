@@ -2577,9 +2577,9 @@
    "checked": 1,
    "checked_at": "2026-12-17",
    "won": 0,
-   "lost": 0,
-   "lost_note": null,
-   "result_checked_at": null
+   "lost": 1,
+   "lost_note": "2026-12-23 함께학교 공지(pstId=97441) 당첨자 100명 휴대전화 번호 전수 대조: 010-8***-6468 없음",
+   "result_checked_at": "2026-12-23"
   },
   {
    "id": "semiconductor-cluster-sns",
