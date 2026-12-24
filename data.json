@@ -1677,9 +1677,9 @@
       "checked": 1,
       "checked_at": "2026-12-15",
       "won": 0,
-      "lost": 0,
-      "lost_note": null,
-      "result_checked_at": null
+      "lost": 1,
+      "lost_note": "2026-12-24 성평등가족부 당첨자 발표 이미지 300명(전화번호 XXX*-XXX* 마스킹) 전수 대조 결과 854*-646* 없음 (85* 대역: 851/853/859/852/858/859/856, 646* 없음)",
+      "result_checked_at": "2026-12-24"
     },
     {
       "id": "tax-tribunal-vote",
@@ -5032,9 +5032,9 @@
       "checked": 1,
       "checked_at": "2026-12-18",
       "won": 0,
-      "lost": 0,
-      "lost_note": null,
-      "result_checked_at": null
+      "lost": 1,
+      "lost_note": "2026-12-24 지진안전 누리집 당첨자 발표 이미지 30명(이름+뒷자리 4자리) 전수 대조 결과 조*훈·6468 없음 (유사: 조*아 7290, 조*희 0137, 조*우 9977, 이*명 0468, 최*훈 0426)",
+      "result_checked_at": "2026-12-24"
     },
     {
       "id": "nps-webzine-206-cho-quiz-2026",
